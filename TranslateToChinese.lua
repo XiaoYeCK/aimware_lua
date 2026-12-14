@@ -13,9 +13,9 @@ https://aimware.net/forum/thread/179941
 https://github.com/XiaoYeCK/aimware_lua
 ]]
 
-callbacks.Register("Draw", function() end)-- 为了随参数加载脚本, 保持脚本加载
+callbacks.Register("Draw", function() end)-- 保持脚本加载，为了参数保存“随参数加载脚本”
 
-UpdateInfo = "2026-12-14 (UTC+8) test-3"
+UpdateInfo = "2026-12-14 (UTC+8) test-4"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
 Branches = {
@@ -55,7 +55,6 @@ if ScriptName ~= TargetName then
     NewPrint("请刷新脚本列表后手动重载")
 end
 
---<->
 RF=gui.Reference
 
 function SN(RF,Name)
@@ -82,7 +81,6 @@ function FCR(RF, Name)
         end
     end
 end
---<->
 
 function DumpGUI()
     output = ""
@@ -96,23 +94,19 @@ function DumpGUI()
 
     traverse(RF(), "")
 
-    return "--<START>\n" .. output .. "--<END>"
+    return "--<START>" .. Enter .. output .. Enter .. "--<END>"
 end
 
 DumpOutput = DumpGUI()
 
-local function HasValidBoundaries(data)
-    if type(data) ~= "string" then
-        return false
-    end
+function HasValidBoundaries(data)
 
-    local startMarker = "--<START>"
-    local startIndex = data:find(startMarker, 1, true)
-    if not startIndex then
-        return false
-    end
+        if data:find("--<START>") and data:find("--<END>") then
+            return true
+        else
+            return false
+        end
 
-    return data:find("--<END>", startIndex + #startMarker, true) ~= nil
 end
 
 function FetchURL(urlOrLines, path)
@@ -121,9 +115,18 @@ function FetchURL(urlOrLines, path)
             local requestURL = line .. path
             local fetchData = http.Get(requestURL)
 
-            if HasValidBoundaries(fetchData) then
-                return fetchData
+            if fetchData then
+
+                if HasValidBoundaries(fetchData) then
+                    return fetchData
+                else
+                    NewPrint("完整性检查失败: " .. requestURL)
+                    return false
+                end
+            else 
+                NewPrint("请求失败: " .. requestURL)
             end
+
         end
 
         NewPrint("所有请求线路均失败")
@@ -131,26 +134,19 @@ function FetchURL(urlOrLines, path)
     end
 
     local fetchData = http.Get(urlOrLines)
-    if not HasValidBoundaries(fetchData) then
-        NewPrint("请求失败")
+
+    if fetchData then
+        
+        if HasValidBoundaries(fetchData) then
+            return fetchData
+        else
+            NewPrint("完整性检查失败: " .. urlOrLines)
+            return false
+        end
+    else
+        NewPrint("请求失败: " .. urlOrLines)
         return false
     end
-
-    return fetchData
-end
-
-function NonASCII(str)
-    for i = 1, #str do
-        byteVal = string.byte(str, i)
-        if byteVal > 127 then
-            return true
-        end
-    end
-    return false
-end
-
-function CheckTranslated()
-    return NonASCII(DumpOutput)
 end
 
 function CompareWithOnline(localText, urlOrLines, path)
@@ -167,35 +163,43 @@ function CompareWithOnline(localText, urlOrLines, path)
     if cleanRemote ~= cleanLocal then
         return false
     end
-    return true
 end
 
 function ValidateOnline()
+
     localScript = file.Read(ScriptName)
 
     LuaResult = CompareWithOnline(localScript, Lines, LuaCheckPath)
+
     if LuaResult == "Skip" then
         return false
     elseif LuaResult == false then
+
         NewPrint("同步在线脚本")
+
         LuaData = FetchURL(Lines, LuaCheckPath)
+
         if not LuaData then
             return false
         end
+
             file.Write(ScriptName, LuaData)
             LoadScript(ScriptName)
+
     end
 
     UpdateResult = CompareWithOnline(DumpOutput, Lines, UpdateCheckPath)
+
     if UpdateResult == "Skip" then
         return false
     elseif UpdateResult == false then
-        NewPrint("检查未通过")
 
+        NewPrint("检查未通过")
         NewPrint("若是AimWare更新, 请等待汉化更新, 催更请发送电子邮件至 update@xiaoyecloud.asia (仅限催更), 论坛发布页不常看")
         NewPrint("也可能是在此之前加载的其它脚本导致, 影响检查结果的脚本通常包含\"gui.Reference\"")
 
         UpdateData = FetchURL(Lines, UpdateCheckPath)
+
         if not UpdateData then
             return false
         end
@@ -205,12 +209,13 @@ function ValidateOnline()
 
         return false
     end
-        return true
+
+    return true
+
 end
 
 function TranslateToChinese()
 
---<->
     WeaponList={"Shared",-- 全局共享
             "Zeus",-- 电击枪
             "Pistol",-- 手枪
@@ -940,9 +945,9 @@ function TranslateToChinese()
         SN(RF("Lua脚本", "Other"), "其它")
                 SN(RF("Lua脚本", "其它", "Load With Configurations"), "随参数加载")
                         SD(RF("Lua脚本", "其它", "随参数加载"), "开启后在脚本加载时保存参数, 加载参数时自动加载脚本")
---<->
 
     NewPrint("版本:" .. Space .. UpdateInfo)
+
     if Notice ~= "" then
         NewPrint("公告:" .. Enter .. Tab .. Notice)
     end
@@ -953,6 +958,16 @@ function TranslateToChinese()
     gui.SetValue("lua.savecfg", true)
 
     file.Write("CN.txt", DumpGUI())
+end
+
+function CheckTranslated()
+    for i = 1, #DumpOutput do
+        byteVal = string.byte(DumpOutput, i)
+        if byteVal > 127 then
+            return true
+        end
+    end
+    return false
 end
 
 if not CheckTranslated() and ValidateOnline() then
