@@ -1,3 +1,4 @@
+--<START>
 --[[
 AimWare V6 CS2 汉化
 
@@ -14,7 +15,7 @@ https://github.com/XiaoYeCK/aimware_lua
 
 callbacks.Register("Draw", function() end)-- 为了随参数加载脚本, 保持脚本加载
 
-UpdateInfo = "2026-11-15 (UTC+8) test-3"
+UpdateInfo = "2026-12-14 (UTC+8) test-1"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
 Branches = {
@@ -95,10 +96,24 @@ function DumpGUI()
 
     traverse(RF(), "")
 
-    return output
+    return "--<START>\n" .. output .. "--<END>"
 end
 
 DumpOutput = DumpGUI()
+
+local function HasValidBoundaries(data)
+    if type(data) ~= "string" then
+        return false
+    end
+
+    local startMarker = "--<START>"
+    local startIndex = data:find(startMarker, 1, true)
+    if not startIndex then
+        return false
+    end
+
+    return data:find("--<END>", startIndex + #startMarker, true) ~= nil
+end
 
 function FetchURL(urlOrLines, path)
     if path then
@@ -106,7 +121,7 @@ function FetchURL(urlOrLines, path)
             local requestURL = line .. path
             local fetchData = http.Get(requestURL)
 
-            if fetchData then
+            if HasValidBoundaries(fetchData) then
                 return fetchData
             end
         end
@@ -116,7 +131,7 @@ function FetchURL(urlOrLines, path)
     end
 
     local fetchData = http.Get(urlOrLines)
-    if not fetchData then
+    if not HasValidBoundaries(fetchData) then
         NewPrint("请求失败")
         return false
     end
@@ -945,3 +960,4 @@ if not CheckTranslated() and ValidateOnline() then
 else
     NewPrint("汉化已阻止")
 end
+--<END>
