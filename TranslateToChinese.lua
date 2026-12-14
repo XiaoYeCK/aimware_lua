@@ -15,10 +15,10 @@ https://github.com/XiaoYeCK/aimware_lua
 
 callbacks.Register("Draw", function() end)--保持脚本加载, 为了参数保存“随参数加载脚本”
 
-UpdateInfo = "2026-12-14 (UTC+8) test-8"
+UpdateInfo = "2026-12-14 (UTC+8) test-9"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
---后续可切换分支
+--后续可切换分支, 可使用汉化脚本和适配汉化的其它脚本的测试版
 Branches = {
     "main",
     "test"
