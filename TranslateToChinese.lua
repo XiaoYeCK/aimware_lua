@@ -1,4 +1,4 @@
---<START>
+
 --[[
 AimWare V6 CS2 汉化
 
@@ -15,7 +15,7 @@ https://github.com/XiaoYeCK/aimware_lua
 
 callbacks.Register("Draw", function() end)-- 为了随参数加载脚本, 保持脚本加载
 
-UpdateInfo = "2026-12-14 (UTC+8) test-2"
+UpdateInfo = "2026-12-14 (UTC+8) test-3"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
 Branches = {
@@ -26,7 +26,7 @@ Branches = {
 ThisBranch = "test"
 
 Lines = {
-    --"https://raw.githubusercontent.com",
+    "https://raw.githubusercontent.com",
     "https://raw.githubusercontent.proxy.unkhax.top"
 }
 
@@ -960,4 +960,3 @@ if not CheckTranslated() and ValidateOnline() then
 else
     NewPrint("汉化已阻止")
 end
---<END>
