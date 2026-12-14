@@ -7,17 +7,18 @@ AimWare V6 CS2 汉化
 本项目仅利用闲暇时间无偿维护, 纯属兴趣驱动, 并无商业收益, 因此更新 / 回复可能不及时, 本人没有义务提供及时支持
 
 本项目基于 GNU Affero General Public License v3.0 (AGPL‑v3.0) 开源
-您可以自由地使用、修改、分发源代码，但必须遵守 AGPL‑v3.0 协议的条款
+您可以自由地使用、修改、分发源代码, 但必须遵守 AGPL‑v3.0 协议的条款
 
 https://aimware.net/forum/thread/179941
 https://github.com/XiaoYeCK/aimware_lua
 ]]
 
-callbacks.Register("Draw", function() end)-- 保持脚本加载，为了参数保存“随参数加载脚本”
+callbacks.Register("Draw", function() end)--保持脚本加载, 为了参数保存“随参数加载脚本”
 
-UpdateInfo = "2026-12-14 (UTC+8) test-6"
+UpdateInfo = "2026-12-14 (UTC+8) test-7"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
+--后续可切换分支
 Branches = {
     "main",
     "test"
@@ -33,10 +34,6 @@ Lines = {
 LuaCheckPath = "/XiaoYeCK/aimware_lua/" .. ThisBranch .. "/TranslateToChinese.lua"
 UpdateCheckPath = "/XiaoYeCK/aimware_lua/" .. ThisBranch .. "/Check.en"
 
-ScriptName = GetScriptName()
-
-TargetName = "!汉化.lua"
-
 Space = " "
 Enter = "\n"
 Tab = "\t"
@@ -45,14 +42,6 @@ function NewPrint(...)
     gui.SetValue("misc.master", true)
     gui.SetValue("misc.log.console", true)
     print(..., Enter)
-end
-
-if ScriptName ~= TargetName then
-    CurrentScript = file.Read(ScriptName)
-    file.Write(TargetName, CurrentScript)
-    file.Delete(ScriptName)
-    NewPrint("脚本已重命名为:" .. Space .. TargetName .. Space .. "(使用感叹号是为了优先加载)")
-    NewPrint("请刷新脚本列表后手动重载")
 end
 
 RF=gui.Reference
@@ -98,122 +87,6 @@ function DumpGUI()
 end
 
 DumpOutput = DumpGUI()
-
-function HasValidBoundaries(data)
-
-    local cleanedData = data:gsub("[\r\n\t ]", "")
-    local startMarker = "--<START>"
-    local endMarker = "--<END>"
-
-    return cleanedData:sub(1, #startMarker) == startMarker
-        and cleanedData:sub(-#endMarker) == endMarker
-
-end
-
-function FetchURL(urlOrLines, path)
-    if path then
-        for _, line in ipairs(urlOrLines) do
-            local requestURL = line .. path
-            local fetchData = http.Get(requestURL)
-
-            if fetchData then
-
-                if HasValidBoundaries(fetchData) then
-                    return fetchData
-                else
-                    NewPrint("完整性检查失败: " .. requestURL)
-                    return false
-                end
-            else 
-                NewPrint("请求失败: " .. requestURL)
-            end
-
-        end
-
-        NewPrint("所有请求线路均失败")
-        return false
-    end
-
-    local fetchData = http.Get(urlOrLines)
-
-    if fetchData then
-        
-        if HasValidBoundaries(fetchData) then
-            return fetchData
-        else
-            NewPrint("完整性检查失败: " .. urlOrLines)
-            return false
-        end
-    else
-        NewPrint("请求失败: " .. urlOrLines)
-        return false
-    end
-end
-
-function CompareWithOnline(localText, urlOrLines, path)
-    remote = FetchURL(urlOrLines, path)
-
-    if not remote then
-        return "Skip"
-    end
-
-    -- 移除换行和空格再检查一致性
-    cleanLocal = localText:gsub("[\n\r\t ]", "")
-    cleanRemote = remote:gsub("[\n\r\t ]", "")
-    
-    if cleanRemote ~= cleanLocal then
-        return false
-    end
-end
-
-function ValidateOnline()
-
-    localScript = file.Read(ScriptName)
-
-    LuaResult = CompareWithOnline(localScript, Lines, LuaCheckPath)
-
-    if LuaResult == "Skip" then
-        return false
-    elseif LuaResult == false then
-
-        NewPrint("同步在线脚本")
-
-        LuaData = FetchURL(Lines, LuaCheckPath)
-
-        if not LuaData then
-            return false
-        end
-
-            file.Write(ScriptName, LuaData)
-            LoadScript(ScriptName)
-
-    end
-
-    UpdateResult = CompareWithOnline(DumpOutput, Lines, UpdateCheckPath)
-
-    if UpdateResult == "Skip" then
-        return false
-    elseif UpdateResult == false then
-
-        NewPrint("检查未通过")
-        NewPrint("若是AimWare更新, 请等待汉化更新, 催更请发送电子邮件至 update@xiaoyecloud.asia (仅限催更), 论坛发布页不常看")
-        NewPrint("也可能是在此之前加载的其它脚本导致, 影响检查结果的脚本通常包含\"gui.Reference\"")
-
-        UpdateData = FetchURL(Lines, UpdateCheckPath)
-
-        if not UpdateData then
-            return false
-        end
-
-        file.Write("EN.txt", DumpOutput)
-        file.Write("EN_Old.txt", UpdateData)
-
-        return false
-    end
-
-    return true
-
-end
 
 function TranslateToChinese()
 
@@ -959,6 +832,134 @@ function TranslateToChinese()
     gui.SetValue("lua.savecfg", true)
 
     file.Write("CN.txt", DumpGUI())
+end
+
+ScriptName = GetScriptName()
+
+TargetName = "!汉化.lua"
+
+if ScriptName ~= TargetName then
+    CurrentScript = file.Read(ScriptName)
+    file.Write(TargetName, CurrentScript)
+    file.Delete(ScriptName)
+    NewPrint("脚本已重命名为:" .. Space .. TargetName .. Space .. "(使用感叹号是为了优先加载)")
+    NewPrint("请刷新脚本列表后手动重载")
+    return
+end
+
+function HasValidBoundaries(data)
+
+    local cleanedData = data:gsub("[\n\r\t ]", "")
+    local startMarker = "--<START>"
+    local endMarker = "--<END>"
+
+    return cleanedData:sub(1, #startMarker) == startMarker
+        and cleanedData:sub(-#endMarker) == endMarker
+
+end
+
+function FetchURL(urlOrLines, path)
+
+    if path then
+        for _, line in ipairs(urlOrLines) do
+            local requestURL = line .. path
+            local fetchData = http.Get(requestURL)
+
+            if fetchData then
+
+                if HasValidBoundaries(fetchData) then
+                    return fetchData
+                else
+                    NewPrint("完整性检查未通过: " .. requestURL)
+                    return false
+                end
+            else 
+                --NewPrint("请求失败: " .. requestURL)
+            end
+
+        end
+
+        NewPrint("所有线路均请求失败")
+        return false
+    end
+
+    local fetchData = http.Get(urlOrLines)
+
+    if fetchData then
+        
+        if HasValidBoundaries(fetchData) then
+            return fetchData
+        else
+            NewPrint("完整性检查未通过: " .. urlOrLines)
+            return false
+        end
+    else
+        NewPrint("请求失败: " .. urlOrLines)
+        return false
+    end
+end
+
+function CompareWithOnline(localText, urlOrLines, path)
+    remote = FetchURL(urlOrLines, path)
+
+    if not remote then
+        return "Skip"
+    end
+
+    cleanLocal = localText:gsub("[\n\r\t ]", "")
+    cleanRemote = remote:gsub("[\n\r\t ]", "")
+    
+    if cleanRemote ~= cleanLocal then
+        return false
+    end
+end
+
+function ValidateOnline()
+
+    localScript = file.Read(ScriptName)
+
+    LuaResult = CompareWithOnline(localScript, Lines, LuaCheckPath)
+
+    if LuaResult == "Skip" then
+        return false
+    elseif LuaResult == false then
+
+        NewPrint("脚本更新")
+
+        LuaData = FetchURL(Lines, LuaCheckPath)
+
+        if not LuaData then
+            return false
+        end
+            NewPrint("脚本重载")
+            file.Write(ScriptName, LuaData)
+            LoadScript(ScriptName)
+
+    end
+
+    UpdateResult = CompareWithOnline(DumpOutput, Lines, UpdateCheckPath)
+
+    if UpdateResult == "Skip" then
+        return false
+    elseif UpdateResult == false then
+
+        NewPrint("更新检查未通过")
+        NewPrint("若是AimWare更新, 请等待汉化更新, 催更请发送电子邮件至 update@xiaoyecloud.asia (仅限催更), 论坛发布页不常看")
+        NewPrint("也可能是在此之前加载的其它脚本导致, 影响检查结果的脚本通常包含\"gui.Reference\"")
+
+        UpdateData = FetchURL(Lines, UpdateCheckPath)
+
+        file.Write("EN.txt", DumpOutput)
+
+        if UpdateData then
+            file.Write("EN_Old.txt", UpdateData)
+        end
+
+        return false
+    end
+
+    return true
+
 end
 
 function CheckTranslated()
