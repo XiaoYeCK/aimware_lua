@@ -15,7 +15,7 @@ https://github.com/XiaoYeCK/aimware_lua
 
 callbacks.Register("Draw", function() end)--保持脚本加载, 为了参数保存“随参数加载脚本”
 
-UpdateInfo = "2026-12-14 (UTC+8) test-7"
+UpdateInfo = "2026-12-14 (UTC+8) test-8"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
 --后续可切换分支
@@ -858,56 +858,38 @@ function HasValidBoundaries(data)
 
 end
 
-function FetchURL(urlOrLines, path)
+function FetchURL(Lines, path)
 
-    if path then
-        for _, line in ipairs(urlOrLines) do
-            local requestURL = line .. path
-            local fetchData = http.Get(requestURL)
+    for _, line in ipairs(Lines) do
 
-            if fetchData then
+        local requestURL = line .. path
+        local fetchData = http.Get(requestURL)
 
-                if HasValidBoundaries(fetchData) then
-                    return fetchData
-                else
-                    NewPrint("完整性检查未通过: " .. requestURL)
-                    return false
-                end
-            else 
-                --NewPrint("请求失败: " .. requestURL)
+        if fetchData then
+
+            if HasValidBoundaries(fetchData) then
+                return fetchData
+            else
+                NewPrint("完整性检查未通过")
+                return false
             end
 
         end
 
-        NewPrint("所有线路均请求失败")
-        return false
     end
 
-    local fetchData = http.Get(urlOrLines)
+    NewPrint("所有线路均请求失败")
+    return false
 
-    if fetchData then
-        
-        if HasValidBoundaries(fetchData) then
-            return fetchData
-        else
-            NewPrint("完整性检查未通过: " .. urlOrLines)
-            return false
-        end
-    else
-        NewPrint("请求失败: " .. urlOrLines)
-        return false
-    end
 end
 
-function CompareWithOnline(localText, urlOrLines, path)
-    remote = FetchURL(urlOrLines, path)
-
-    if not remote then
+function CompareWithOnline(localText, remoteText)
+    if not remoteText then
         return "Skip"
     end
 
     cleanLocal = localText:gsub("[\n\r\t ]", "")
-    cleanRemote = remote:gsub("[\n\r\t ]", "")
+    cleanRemote = remoteText:gsub("[\n\r\t ]", "")
     
     if cleanRemote ~= cleanLocal then
         return false
@@ -918,44 +900,37 @@ function ValidateOnline()
 
     localScript = file.Read(ScriptName)
 
-    LuaResult = CompareWithOnline(localScript, Lines, LuaCheckPath)
+    NewPrint("检查脚本更新")
+    LuaData = FetchURL(Lines, LuaCheckPath)
+    LuaResult = CompareWithOnline(localScript, LuaData)
 
     if LuaResult == "Skip" then
         return false
     elseif LuaResult == false then
 
-        NewPrint("脚本更新")
-
-        LuaData = FetchURL(Lines, LuaCheckPath)
-
-        if not LuaData then
-            return false
-        end
-            NewPrint("脚本重载")
-            file.Write(ScriptName, LuaData)
-            LoadScript(ScriptName)
+        NewPrint("更新并重载")
+        file.Write(ScriptName, LuaData)
+        LoadScript(ScriptName)
 
     end
 
-    UpdateResult = CompareWithOnline(DumpOutput, Lines, UpdateCheckPath)
+    NewPrint("检查软件更新")
+    UpdateData = FetchURL(Lines, UpdateCheckPath)
+    UpdateResult = CompareWithOnline(DumpOutput, UpdateData)
 
     if UpdateResult == "Skip" then
         return false
     elseif UpdateResult == false then
 
-        NewPrint("更新检查未通过")
+        NewPrint("检查未通过")
         NewPrint("若是AimWare更新, 请等待汉化更新, 催更请发送电子邮件至 update@xiaoyecloud.asia (仅限催更), 论坛发布页不常看")
         NewPrint("也可能是在此之前加载的其它脚本导致, 影响检查结果的脚本通常包含\"gui.Reference\"")
 
-        UpdateData = FetchURL(Lines, UpdateCheckPath)
-
         file.Write("EN.txt", DumpOutput)
-
-        if UpdateData then
-            file.Write("EN_Old.txt", UpdateData)
-        end
+        file.Write("EN_Old.txt", UpdateData)
 
         return false
+
     end
 
     return true
