@@ -15,7 +15,7 @@ https://github.com/XiaoYeCK/aimware_lua
 
 callbacks.Register("Draw", function() end)--保持脚本加载, 为了参数保存“随参数加载脚本”
 
-UpdateInfo = "2026-12-14 (UTC+8) main-1"
+UpdateInfo = "2026-12-15 (UTC+8) main-1"
 Notice = "汉化脚本在AW官方论坛免费发布, 源代码在GitHub"
 
 --后续可切换分支, 可使用汉化脚本和适配汉化的其它脚本的测试版
@@ -923,7 +923,7 @@ function ValidateOnline()
     elseif UpdateResult == false then
 
         NewPrint("检查未通过")
-        NewPrint("若是AimWare更新, 请等待汉化更新, 催更请发送电子邮件至 update@xiaoyecloud.asia (仅限催更), 论坛发布页不常看")
+        NewPrint("若是AimWare更新, 请等待汉化更新, 催更请发送电子邮件至 update@unkhax.top (仅限催更), 论坛发布页不常看")
         NewPrint("也可能是在此之前加载的其它脚本导致, 影响检查结果的脚本通常包含\"gui.Reference\"")
 
         file.Write("EN.txt", DumpOutput)
