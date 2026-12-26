@@ -11,18 +11,6 @@ end
 
 RF=gui.Reference
 
-function SN(RF,Name)
-    RF:SetName(Name)
-end
-
-function SO(RF, ...)
-    RF:SetOptions(...)
-end
-
-function SD(RF,Description)
-    RF:SetDescription(Description)
-end
-
 function FCR(RF, ...)
     local names = {...}
     if #names == 0 then
@@ -90,6 +78,18 @@ function FCR(RF, ...)
     end
 
     return matches[1]
+end
+
+function SN(RF,Name)
+    RF:SetName(Name)
+end
+
+function SO(RF, ...)
+    RF:SetOptions(...)
+end
+
+function SD(RF,Description)
+    RF:SetDescription(Description)
 end
 
     WeaponList={
