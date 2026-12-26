@@ -86,8 +86,6 @@ function SD(RF,Description)
     RF:SetDescription(Description)
 end
 
---
-
     WeaponList={
             -- 11种武器
             "Shared",-- 全局共享
@@ -115,7 +113,9 @@ end
             SN(FR("自瞄", "*", "瞄准", "Aim Key"), "热键")
             SN(FR("自瞄", "*", "瞄准", "Always On"), "常开")
 
-            for i = 1, 11, 1 do
+            for i = 1, #WeaponList do
                 SN(FR("自瞄", "*", "瞄准", "*", "Smoothing"), "平滑")
-                SN(FR("自瞄", "*", "瞄准", "*", "平滑", "Curve"), "曲线")
+                    SN(FR("自瞄", "*", "瞄准", "*", "平滑", "*", "Curve"), "曲线")
+                SN(FR("自瞄", "*", "瞄准", "*", "Smoothing Method"), "平滑方法")
+                    SO(FR("自瞄", "*", "瞄准", "*", "平滑方法"), "动态", "静态")
             end
