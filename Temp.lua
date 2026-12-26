@@ -128,3 +128,12 @@ end
                 SN(FR("自瞄", "*", "目标", "*", "Target Switch Delay"), "目标切换延迟")
                 SN(FR("自瞄", "*", "目标", "*", "Non-Sticky Target"), "超范围中断自瞄")
             end
+        SN(FR("自瞄", "*", "Accuracy"), "精度")
+            for i = 1, #WeaponList do
+                SN(FR("自瞄", "*", "精度", "*", "Recoil Control"), "压枪")
+                    SO(FR("自瞄", "*", "精度", "*", "压枪"), "禁用", "自瞄时", "开火时")
+                SN(FR("自瞄", "*", "精度", "*", "Horizontal Recoil"), "水平压枪")
+                SN(FR("自瞄", "*", "精度", "*", "Vertical Recoil"), "垂直压枪")
+                SN(FR("自瞄", "*", "精度", "*", "Auto Stop"), "自动急停")
+            end
+        SN(FR("自瞄", "*", "Hitbox"), "部位")
