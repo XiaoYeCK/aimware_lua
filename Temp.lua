@@ -87,7 +87,6 @@ function SD(RF,Description)
 end
 
     WeaponList={
-            -- 11种武器
             "Shared",-- 全局共享
             "Zeus",-- 电击枪
             "Pistol",-- 手枪
@@ -137,3 +136,17 @@ end
                 SN(FR("自瞄", "*", "精度", "*", "Auto Stop"), "自动急停")
             end
         SN(FR("自瞄", "*", "Hitbox"), "部位")
+            for i = 1, #WeaponList do
+                SN(FR("自瞄", "*", "部位", "*", "Minimum Damage"), "最低伤害")
+                SN(FR("自瞄", "*", "部位", "*", "Nearest To Crosshair"), "准星距离优先")
+                SN(FR("自瞄", "*", "部位", "*", "Hitbox Advance Multiplier"), "部位切换速度")
+                SN(FR("自瞄", "*", "部位", "*", "Visibility"), "可见性")
+                    SN(FR("自瞄", "*", "部位", "*", "可见性", "*", "Auto Wall"), "穿墙")
+                    SN(FR("自瞄", "*", "部位", "*", "可见性", "*", "Through Smoke"), "穿烟")
+                SN(FR("自瞄", "*", "部位", "*", "Reaction Time"), "反应时间")
+            end
+        SN(FR("自瞄", "*", "Extra"), "增强")
+            for i = 1, #WeaponList do
+                SN(FR("自瞄", "*", "增强", "*", "Backtrack"), "回溯")
+            end
+            SN(FR("自瞄", "*", "增强", "Auto Pistol Interval"), "手枪连发间隔")
