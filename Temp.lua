@@ -141,8 +141,8 @@ end
                 SN(FR("自瞄", "*", "部位", "*", "Nearest To Crosshair"), "准星距离优先")
                 SN(FR("自瞄", "*", "部位", "*", "Hitbox Advance Multiplier"), "部位切换速度")
                 SN(FR("自瞄", "*", "部位", "*", "Visibility"), "可见性")
-                    SN(FR("自瞄", "*", "部位", "*", "可见性", "*", "Auto Wall"), "穿墙")
-                    SN(FR("自瞄", "*", "部位", "*", "可见性", "*", "Through Smoke"), "穿烟")
+                    SN(FR("自瞄", "*", "部位", "*", "可见性", "Auto Wall"), "穿墙")
+                    SN(FR("自瞄", "*", "部位", "*", "可见性", "Through Smoke"), "穿烟")
                 SN(FR("自瞄", "*", "部位", "*", "Reaction Time"), "反应时间")
             end
         SN(FR("自瞄", "*", "Extra"), "增强")
