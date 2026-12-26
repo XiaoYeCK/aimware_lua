@@ -9,23 +9,17 @@ function NewPrint(...)
     print(..., Enter)
 end
 
-RF=gui.Reference
-
-function FCR(RF, ...)
+function FR(...)
     local names = {...}
     if #names == 0 then
         return
-    end
-
-    if RF == "*" then
-        RF = gui.Reference()
     end
 
     if names[1] ~= "*" then
         table.insert(names, 1, "*")
     end
 
-    local matches = {RF}
+    local matches = {gui.Reference()}
     local wildcard = false
     for _, name in ipairs(names) do
         if name == "*" then
@@ -92,6 +86,8 @@ function SD(RF,Description)
     RF:SetDescription(Description)
 end
 
+--
+
     WeaponList={
             -- 11种武器
             "Shared",-- 全局共享
@@ -107,19 +103,19 @@ end
             "Light Machine Gun"-- 机枪
     }
 
-    SN(RF("Configurations"), "参数")
-        SN(RF("参数", "Local"), "本地")
-            SN(FCR(RF("参数", "本地"), "Create"), "创建")
+    SN(FR("Configurations"), "参数")
+        SN(FR("参数", "Local"), "本地")
+            SN(FR("参数", "本地", "*", "Create"), "创建")
 
-    SN(RF("Legitbot"), "自瞄")
-        SN(FCR(RF("自瞄"), "Aiming"), "瞄准")
-            SN(FCR(RF("自瞄"), "瞄准", "Enabled"), "总开关")
---
-            SN(FCR(RF("自瞄"), "瞄准", "Aim Key"), "热键")
-            SN(FCR(RF("自瞄"), "瞄准", "Always On"), "常开")
+    SN(FR("Legitbot"), "自瞄")
+
+        SN(FR("自瞄", "*", "Aiming"), "瞄准")
+            SN(FR("自瞄", "*", "瞄准", "Enabled"), "总开关")
+
+            SN(FR("自瞄", "*", "瞄准", "Aim Key"), "热键")
+            SN(FR("自瞄", "*", "瞄准", "Always On"), "常开")
 
             for i = 1, 11, 1 do
-                SN(FCR(RF("自瞄"), "瞄准", WeaponList[i], "Smoothing"), "平滑")
-                SN(FCR(RF("自瞄"), "瞄准", WeaponList[i], "Curve"), "曲线")
+                SN(FR("自瞄", "*", "瞄准", "*", "Smoothing"), "平滑")
+                SN(FR("自瞄", "*", "瞄准", "*", "平滑", "Curve"), "曲线")
             end
-
