@@ -1,13 +1,6 @@
 --<START>
 
 	
-		Dpi Scale
-		Theme
-		Menu Key
-		Console Key
-		Show Binds
-		Show UI Hints
-		UI Opacity
 	Configurations
 		Local
 			
@@ -17,1258 +10,1628 @@
 			
 	Legitbot
 		
-		
-		Aimbot
-			Main
-				Enable
-				Aim Key
-				Auto aim
-				Auto Pistol Interval
-			Hitbox Selection
-				Shared
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Zeus
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Pistol
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Heavy Pistol
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Submachine Gun
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Rifle
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Shotgun
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Scout
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Auto Sniper
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Sniper
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-				Light Machine Gun
-					
-					Hitbox Advance Multiplier
-					Min Damage
-					Nearest To Crosshair
-		Triggerbot
-			Main
-				Enable
-				Trigger Key
-				Auto Fire
-				Knife Triggerbot
-			Weapon
-				Shared
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Zeus
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Pistol
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Heavy Pistol
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Submachine Gun
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Rifle
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Shotgun
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Scout
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Auto Sniper
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Sniper
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-				Light Machine Gun
-					Trigger Delay
-					Trigger Burst
-					Reaction Time
-					Hit Chance
-					Max backtrack time
-					Accuracy
-						Anti-Recoil
-					Anti-Spread Type
-			Visibility
-				Shared
-					Auto Wall
-					Through Smoke
-				Zeus
-					Auto Wall
-					Through Smoke
-				Pistol
-					Auto Wall
-					Through Smoke
-				Heavy Pistol
-					Auto Wall
-					Through Smoke
-				Submachine Gun
-					Auto Wall
-					Through Smoke
-				Rifle
-					Auto Wall
-					Through Smoke
-				Shotgun
-					Auto Wall
-					Through Smoke
-				Scout
-					Auto Wall
-					Through Smoke
-				Auto Sniper
-					Auto Wall
-					Through Smoke
-				Sniper
-					Auto Wall
-					Through Smoke
-				Light Machine Gun
-					Auto Wall
-					Through Smoke
-			Hitboxes
-				Shared
-					
-					Min Damage
-				Zeus
-					
-					Min Damage
-				Pistol
-					
-					Min Damage
-				Heavy Pistol
-					
-					Min Damage
-				Submachine Gun
-					
-					Min Damage
-				Rifle
-					
-					Min Damage
-				Shotgun
-					
-					Min Damage
-				Scout
-					
-					Min Damage
-				Auto Sniper
-					
-					Min Damage
-				Sniper
-					
-					Min Damage
-				Light Machine Gun
-					
-					Min Damage
 		Weapon
-			Aiming
+		
+			
 				Shared
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Zeus
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Pistol
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Heavy Pistol
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Submachine Gun
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Rifle
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Shotgun
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Scout
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Auto Sniper
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Sniper
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
 				Light Machine Gun
-					Smooth Factor
-					Smooth Method
-					Randomize Factor
-					Curve Factor
-			Visibility
+		
+			
 				Shared
-					Auto Wall
-					Through Smoke
 				Zeus
-					Auto Wall
-					Through Smoke
 				Pistol
-					Auto Wall
-					Through Smoke
 				Heavy Pistol
-					Auto Wall
-					Through Smoke
 				Submachine Gun
-					Auto Wall
-					Through Smoke
 				Rifle
-					Auto Wall
-					Through Smoke
 				Shotgun
-					Auto Wall
-					Through Smoke
 				Scout
-					Auto Wall
-					Through Smoke
 				Auto Sniper
-					Auto Wall
-					Through Smoke
 				Sniper
-					Auto Wall
-					Through Smoke
 				Light Machine Gun
-					Auto Wall
-					Through Smoke
-			Accuracy
+			
 				Shared
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Zeus
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Pistol
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Heavy Pistol
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Submachine Gun
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Rifle
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Shotgun
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Scout
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Auto Sniper
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Sniper
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
 				Light Machine Gun
-					Recoil Control System
-					Horizontal Recoil
-					Vertical Recoil
-					Max backtrack time
-					Auto Stop
-			Target
+			
 				Shared
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Zeus
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Pistol
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Heavy Pistol
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Submachine Gun
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Rifle
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Shotgun
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Scout
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Auto Sniper
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Sniper
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
 				Light Machine Gun
-					Minimum FOV Range
-					Maximum FOV Range
-					Non-Sticky Target
-					Target Switch Delay
-					First Shot Delay
+			
+				Shared
+				Zeus
+				Pistol
+				Heavy Pistol
+				Submachine Gun
+				Rifle
+				Shotgun
+				Scout
+				Auto Sniper
+				Sniper
+				Light Machine Gun
+		
+			
+				Aiming
+					Enabled
+					Aim Key
+					Always On
+					Shared
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Zeus
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Pistol
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Heavy Pistol
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Submachine Gun
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Rifle
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Shotgun
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Scout
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Auto Sniper
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Sniper
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+					Light Machine Gun
+						Smoothing
+							
+								Curve
+						Smoothing Method
+						Humanize
+				Target
+					Shared
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Zeus
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Pistol
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Heavy Pistol
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Submachine Gun
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Rifle
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Shotgun
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Scout
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Auto Sniper
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Sniper
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+					Light Machine Gun
+						Fov
+							
+								Minimum Fov
+						First Shot Delay
+						Target Switch Delay
+						Non-Sticky Target
+				Accuracy
+					Shared
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Zeus
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Pistol
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Heavy Pistol
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Submachine Gun
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Rifle
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Shotgun
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Scout
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Auto Sniper
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Sniper
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+					Light Machine Gun
+						Recoil Control
+						Horizontal Recoil
+						Vertical Recoil
+						Auto Stop
+			
+				Hitbox
+					Shared
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Zeus
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Pistol
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Heavy Pistol
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Submachine Gun
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Rifle
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Shotgun
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Scout
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Auto Sniper
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Sniper
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+					Light Machine Gun
+						
+						Minimum Damage
+						Nearest To Crosshair
+						Hitbox Advance Multiplier
+						Visibility
+							Auto Wall
+							Through Smoke
+						Reaction Time
+				Extra
+					Shared
+						Backtrack
+					Zeus
+						Backtrack
+					Pistol
+						Backtrack
+					Heavy Pistol
+						Backtrack
+					Submachine Gun
+						Backtrack
+					Rifle
+						Backtrack
+					Shotgun
+						Backtrack
+					Scout
+						Backtrack
+					Auto Sniper
+						Backtrack
+					Sniper
+						Backtrack
+					Light Machine Gun
+						Backtrack
+					Auto Pistol Interval
+	Triggerbot
+		Weapon
+		
+			Shared
+			Zeus
+			Pistol
+			Heavy Pistol
+			Submachine Gun
+			Rifle
+			Shotgun
+			Scout
+			Auto Sniper
+			Sniper
+			Light Machine Gun
+		
+			Shared
+			Zeus
+			Pistol
+			Heavy Pistol
+			Submachine Gun
+			Rifle
+			Shotgun
+			Scout
+			Auto Sniper
+			Sniper
+			Light Machine Gun
+		
+			Shared
+			Zeus
+			Pistol
+			Heavy Pistol
+			Submachine Gun
+			Rifle
+			Shotgun
+			Scout
+			Auto Sniper
+			Sniper
+			Light Machine Gun
+		
+			
+				Main
+					Enabled
+					Trigger Key
+					Auto Fire
+					Knife Triggerbot
+				Accuracy
+					Shared
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Zeus
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Pistol
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Heavy Pistol
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Submachine Gun
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Rifle
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Shotgun
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Scout
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Auto Sniper
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Sniper
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+					Light Machine Gun
+						Hit Chance
+						Reaction Time
+						Trigger Delay
+						Trigger Burst
+						Anti Spread
+						Accuracy
+							Anti-Recoil
+				Extra
+					Shared
+						Backtrack
+					Zeus
+						Backtrack
+					Pistol
+						Backtrack
+					Heavy Pistol
+						Backtrack
+					Submachine Gun
+						Backtrack
+					Rifle
+						Backtrack
+					Shotgun
+						Backtrack
+					Scout
+						Backtrack
+					Auto Sniper
+						Backtrack
+					Sniper
+						Backtrack
+					Light Machine Gun
+						Backtrack
+			
+				Hitbox
+					Shared
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Zeus
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Pistol
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Heavy Pistol
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Submachine Gun
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Rifle
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Shotgun
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Scout
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Auto Sniper
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Sniper
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
+					Light Machine Gun
+						
+						Minimum Damage
+						Visibility
+							Auto Wall
+							Through Smoke
 	Ragebot
 		
-		Main
-			Enabled
-			Refine Shot
-			Double Precision
-			Silent Aim
-			Backtrack
-			Anti-Recoil
-			Anti-Spread Mode
-			Double-Tap
-			Max extrapolation ticks
-			Target Selection
-			FOV
-			Knifebot
-			Duck Peek assist
-		Anti-Aim
-			Enabled
-			Pitch Angle
-			Jitter Range
-			Pitch
-			Yaw Base
-			Yaw Offset
-			Spin Speed
-			Jitter
-				
-					Jitter Style
-					Amount
-			Mouse Override
-				
-					Key
-					Sensitivity
-					Deadzone Color
-					Active Color
-					Yaw Base
-					Allow Jitter
-			Silent Actions
-			Suppress Breathing
-		Accuracy
-			Shared
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Zeus
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Pistol
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Heavy Pistol
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Submachine Gun
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Rifle
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Shotgun
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Scout
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Auto Sniper
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Sniper
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-			Light Machine Gun
-				Min Damage
-				Min Damage Options
-					Auto Wall
-					Adaptive Damage
-				Hit Chance
-		Hitbox
-			Shared
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Zeus
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Pistol
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Heavy Pistol
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Submachine Gun
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Rifle
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Shotgun
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Scout
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Auto Sniper
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Sniper
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-			Light Machine Gun
-				Head
-					Priority
-					Exposed
-					Center
-				Body
-					Priority
-					Lethal
-					Exposed
-					Center
-				Limbs
-					Exposed
-					Center
-		Automate
-			Shared
-				Auto Fire
-					Auto Pistol
-					Auto Revolver
-				Auto Scope
-					Scope
-					Unscope
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Zeus
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Pistol
-				Auto Fire
-					Auto Pistol
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Heavy Pistol
-				Auto Fire
-					Auto Pistol
-					Auto Revolver
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Submachine Gun
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Rifle
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Shotgun
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Scout
-				Auto Fire
-					Auto Pistol
-				Auto Scope
-					Scope
-					Unscope
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Auto Sniper
-				Auto Scope
-					Scope
-					Unscope
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Sniper
-				Auto Fire
-					Auto Pistol
-				Auto Scope
-					Scope
-					Unscope
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-			Light Machine Gun
-				Auto Stop
-					Stop
-					Slow Walk
-					Duck
-					Between Shots
-		Auto Peek
-			Enable
-				
-					Key
-					Show indicator
+		Weapon
+		
+			
+				Aiming
+					Enabled
+					Fov
+					Silent Aim
+					Refine Shot
+					Target Selection
+					Backtrack
+					Extrapolation
 						
+							Amount
+					Anti-Spread
+					Anti-Recoil
+					Double-Tap
+					Delay Shot
 						
-					Type
-					Maintain Origin
+							More Damage
+							More Accuracy
+							Ticks
+				Anti-Aim
+					Enabled
+					Pitch
+					Custom Pitch
+					Pitch Jitter Range
+					Yaw
+						
+							Auto Adjust
+							Offset
+							
+							Jitter
+							Range
+							
+							Spin
+							Speed
+							
+							Anti Backstab
+					Mouse Override
+						
+							Sensitivity
+							Yaw Base
+							Allow Jitter
+							
+							Key
+						Active Color
+						Deadzone Color
+					Suppress Breathing
+					Silent Actions
+			
+				Target
+					Shared
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Zeus
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Pistol
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Heavy Pistol
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Submachine Gun
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Rifle
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Shotgun
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Scout
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Auto Sniper
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Sniper
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+					Light Machine Gun
+						Hitboxes
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Multipoint
+							Head
+							Chest
+							Stomach
+							Arms
+							Legs
+							Feet
+						Minimum Damage
+						Auto Wall
+				Accuracy
+					Shared
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+						Auto Scope
+							
+								Unscope
+						Auto Fire
+							Auto Pistol
+							Auto Revolver
+					Zeus
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+					Pistol
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+						Auto Fire
+							Auto Pistol
+					Heavy Pistol
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+						Auto Fire
+							Auto Pistol
+							Auto Revolver
+					Submachine Gun
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+					Rifle
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+					Shotgun
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+					Scout
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+						Auto Scope
+							
+								Unscope
+						Auto Fire
+							Auto Pistol
+					Auto Sniper
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+						Auto Scope
+							
+								Unscope
+					Sniper
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+						Auto Scope
+							
+								Unscope
+						Auto Fire
+							Auto Pistol
+					Light Machine Gun
+						Hit Chance
+						Force Shot
+							
+								Threshold
+						Auto Stop
+							
+								In Air
+								On Landing
+								Between Shots
+								
+								Slow Walk
+								Early
+				Assist
+					Auto Peek
+						
+							Retreat
+								On Shot
+								On Key Release
+								On Grenade Throw
+							Jump
+							Distance
+							Allow Movement
+							
+							Key
+							Show indicator
+							Type
+							Maintain Origin
+						Active Color
+						Inactive Color
+					Duck Peek Assist
+					Knifebot
 	Visuals
 		
-		
-		Enemy
-			Overlay
-				
-				Box
-					
-					Style
-					Precision
-					Color
-				Name
-					
-					Color
-					
-				Ammo
-					
-					Ammo Full Color
-					Ammo Empty Color
-					
-				Health
-					
-					Health Bar
-						Health Max Color
-						Health Low Color
-					Health Number
-					
-				Skeleton
-					
-					Color
-				Armor
-					
-					Color
-					
-				Money
-					
-					Color
-					
-				Ping
-					
-					Color
-					
-				Flags
-					
-					Defusing
-						
-					Planting
-						
-					Scoped
-						
-					Reloading
-						
-					Pin Pulled
-						
-					Flashed
-						
-					Has Defuser
-						
-					Has C4
-						
-					
-				Weapon
-					
-					Style
-					Filter
-						Active
-						Inventory
-						Nades
-					Color
-					Important Color
-					
-				Barrel
-					
-					Start
-					End
-			Chams
-				Model Visible
-					
-				Model Occluded
-					
-				Model Glow
-					
-				Attachments Visible
-					
-				Attachments Occluded
-					
-				Ragdoll Visible
-					
-				Ragdoll Occluded
-					
-				Backtrack Visible
-					
-				Backtrack Occluded
-					
-				Shot Visible
-					
-				Shot Occluded
-					
 		Team
-			Overlay
-				
-				Box
+			Players
+				Overlay
 					
-					Style
-					Precision
-					Color
-				Name
-					
-					Color
-					
-				Ammo
-					
-					Ammo Full Color
-					Ammo Empty Color
-					
-				Health
-					
-					Health Bar
-						Health Max Color
-						Health Low Color
-					Health Number
-					
-				Skeleton
-					
-					Color
-				Armor
-					
-					Color
-					
-				Money
-					
-					Color
-					
-				Ping
-					
-					Color
-					
-				Flags
-					
-					Defusing
+					Box
 						
-					Planting
-						
-					Scoped
-						
-					Reloading
-						
-					Pin Pulled
-						
-					Flashed
-						
-					Has Defuser
-						
-					Has C4
-						
-					
-				Weapon
-					
-					Style
-					Filter
-						Active
-						Inventory
-						Nades
-					Color
-					Important Color
-					
-				Barrel
-					
-					Start
-					End
-			Chams
-				Model Visible
-					
-				Model Occluded
-					
-				Model Glow
-					
-				Attachments Visible
-					
-				Attachments Occluded
-					
-				Ragdoll Visible
-					
-				Ragdoll Occluded
-					
-		Weapon
-			Overlay
-				
-				Box
-					
-					Style
-					Precision
-					Color
-				Name
-					
-					Style
-					Color
-					
-				Nades
-					
+						Style
+						Precision
+						Color
 					Name
-					Icon
-					Detonate Timer
-				Ammo
+						
+						Color
+						
+					Ammo
+						
+						Ammo Full Color
+						Ammo Empty Color
+						Glow
+						
+					Shot Timer
+						
+						Shot Timer Full Color
+						Shot Timer Empty Color
+						Glow
+						
+					Health
+						
+						Health Bar
+							Health Max Color
+							Health Low Color
+						Health Number
+						Glow
+						
+					Skeleton
+						
+						Color
+					Armor
+						
+						Color
+						
+					Money
+						
+						Color
+						
+					Ping
+						
+						Color
+						
+					Flags
+						
+						Defusing
+							
+						Planting
+							
+						Scoped
+							
+						Reloading
+							
+						Pin Pulled
+							
+						Flashed
+							
+						Has Defuser
+							
+						Has C4
+							
+						Sim Priority
+							
+						
+					Weapon
+						
+						Style
+						Filter
+							Active
+							Inventory
+							Nades
+						Color
+						Important Color
+						
+					Barrel
+						
+						Start
+						End
+				Chams
+					Model Visible
+						
+					Model Occluded
+						
+					Attachment Visible
+						
+					Attachment Occluded
+						
+					Ragdoll Visible
+						
+					Ragdoll Occluded
+						
+					Glow
+						
+		Enemy
+			Players
+				Overlay
 					
-					Ammo Full Color
-					Ammo Empty Color
-					
-				C4 Timer
-					
-				Defuser
-					
-			Chams
-				Model Visible
-					
-				Model Occluded
-					
-				Model Glow
-					
+					Box
+						
+						Style
+						Precision
+						Color
+					Name
+						
+						Color
+						
+					Ammo
+						
+						Ammo Full Color
+						Ammo Empty Color
+						Glow
+						
+					Shot Timer
+						
+						Shot Timer Full Color
+						Shot Timer Empty Color
+						Glow
+						
+					Health
+						
+						Health Bar
+							Health Max Color
+							Health Low Color
+						Health Number
+						Glow
+						
+					Skeleton
+						
+						Color
+					Armor
+						
+						Color
+						
+					Money
+						
+						Color
+						
+					Ping
+						
+						Color
+						
+					Flags
+						
+						Defusing
+							
+						Planting
+							
+						Scoped
+							
+						Reloading
+							
+						Pin Pulled
+							
+						Flashed
+							
+						Has Defuser
+							
+						Has C4
+							
+						Sim Priority
+							
+						
+					Weapon
+						
+						Style
+						Filter
+							Active
+							Inventory
+							Nades
+						Color
+						Important Color
+						
+					Barrel
+						
+						Start
+						End
+				Chams
+					Model Visible
+						
+					Model Occluded
+						
+					Attachment Visible
+						
+					Attachment Occluded
+						
+					Ragdoll Visible
+						
+					Ragdoll Occluded
+						
+					Backtrack Visible
+						
+					Backtrack Occluded
+						
+					Shot Visible
+						
+					Shot Occluded
+						
+					Glow
+						
 		Local
-			Overlay
-				
-				Box
+			Players
+				Overlay
 					
-					Style
-					Precision
-					Color
-				Name
-					
-					Color
-					
-				Ammo
-					
-					Ammo Full Color
-					Ammo Empty Color
-					
-				Health
-					
-					Health Bar
-						Health Max Color
-						Health Low Color
-					Health Number
-					
-				Skeleton
-					
-					Color
-				Armor
-					
-					Color
-					
-				Money
-					
-					Color
-					
-				Ping
-					
-					Color
-					
-				Flags
-					
-					Defusing
+					Box
 						
-					Planting
+						Style
+						Precision
+						Color
+					Name
 						
-					Scoped
+						Color
 						
-					Reloading
+					Ammo
 						
-					Pin Pulled
+						Ammo Full Color
+						Ammo Empty Color
+						Glow
 						
-					Flashed
+					Shot Timer
 						
-					Has Defuser
+						Shot Timer Full Color
+						Shot Timer Empty Color
+						Glow
 						
-					Has C4
+					Health
 						
+						Health Bar
+							Health Max Color
+							Health Low Color
+						Health Number
+						Glow
+						
+					Skeleton
+						
+						Color
+					Armor
+						
+						Color
+						
+					Money
+						
+						Color
+						
+					Ping
+						
+						Color
+						
+					Flags
+						
+						Defusing
+							
+						Planting
+							
+						Scoped
+							
+						Reloading
+							
+						Pin Pulled
+							
+						Flashed
+							
+						Has Defuser
+							
+						Has C4
+							
+						Sim Priority
+							
+						
+					Weapon
+						
+						Style
+						Filter
+							Active
+							Inventory
+							Nades
+						Color
+						Important Color
+						
+					Barrel
+						
+						Start
+						End
+				Chams
+					Model Visible
+						
+					Model Occluded
+						
+					Attachment Visible
+						
+					Attachment Occluded
+						
+					Weapon Visible
+						
+					Weapon Occluded
+						
+					Arms Visible
+						
+					Arms Occluded
+						
+		Weapon
+			Weapons
+				Overlay
 					
-				Weapon
-					
-					Style
-					Filter
-						Active
-						Inventory
+					Box
+						
+						Style
+						Precision
+						Color
+					Name
+						
+						Style
+						Color
+						
+					Nades
+						
+						Name
+						Icon
+						Detonate Timer
+					Ammo
+						
+						Ammo Full Color
+						Ammo Empty Color
+						Glow
+						
+					C4 Timer
+						
+					Defuser
+						
+				Chams
+					ESP
+						Box
+						Ammo
+						Name
 						Nades
-					Color
-					Important Color
-					
-				Barrel
-					
-					Start
-					End
-			Chams
-				Model Visible
-					
-				Model Occluded
-					
-				Attachments Visible
-					
-				Attachments Occluded
-					
-				Weapon Visible
-					
-				Weapon Occluded
-					
-				Arms Visible
-					
-				Arms Occluded
-					
+						C4 Timer
+						Defuser
+					Chams Visible
+						
+					Chams Occluded
+						
+					Glow
+						
 	World
 		
-		Camera
-			Third Person Enable
-			Third Person Distance
-			View FOV
-			Viewmodel FOV
-		Ambience
-			Apply on Main Menu
-			Weather
-				
-					Color Override
+			
+				Camera
+					Third Person
+						
+							Distance
+							Remove Local Team ID
+					View Override
+						
+							View FOV
+							
+							Override Aspect Ratio
+							Aspect Ratio
+					Viewmodel Override
+						
+							Viewmodel FOV
+							
+							X
+							Y
+							Z
+							
+							Pitch
+							Yaw
+							Roll
+					Scope Override
+						
+							Type
+								
+								
+							1x Zoom
+							2x Zoom
+							Show Viewmodel
+							Instant Zoom
+							Show Crosshair
+							
+							Gap
+							Spread Scale
+							Thickness
+							Length
+							Glow
+				Helper
+					Wallbang Info
+						Damage
+						Circle
+						Crosshair
+					Out Of View
+						
+							Scale
+							Glow
+						
+					ESP Animation Options
+						Fading
+						Easing
+					Molotov Radius
 						
 						
-					Intensity
-					Glow
-					Lightning
-					Color Override
+					Smoke Radius
+						
+					Grenade Prediction
+						Local
+							
+						Friendly
+							
+						Enemy
+							
+					Grenade Warning
+					Bullet Impacts
+						
+							Client Color
+							Server Color
+							Size
+							Duration
+					Bullet Tracers
+						Local
+							
+						Friendly
+							
+						Enemy
+							
+					Hit Effect
+						Damage
+						Marker
+						Sound
+					Kill Effect
+						
+							Primary Color
+							Secondary Color
+							Intensity
+							Dissolve
+					Indicators
+						Double-Tap
+						Anti Spread
+						Min Damage
+						Secure Mode
+			
+				Ambience
+					Weather
+						
+							Color Override
+								
+								
+							Intensity
+							Glow
+							Lightning
+							Color Override
+								
+								
+							Intensity
+							Glow
+							Color Override
+								
+							Intensity
+							Color Override
+								
+								
+							Intensity
+							Glow
+							Lightning
+								
+					Skybox
+					Sky Color
 						
 						
-					Intensity
-					Glow
-					Color Override
 						
-					Intensity
-					Color Override
+					World Color
+						
+					Wall Alpha
+					Light Color
 						
 						
-					Intensity
-					Glow
-					Lightning
+					Fog Override
 						
-			Skybox
-			World Color
-				
-			Sky Color
-				
-			Clouds Color
-				
-			Sun Color
-				
-			Light Color
-				
-			Explosion Color
-				
-			Fire Color
-				
-			Muzzle Flash Color
-				
-			Smoke Color
-				
-				
-			Override Fog
-				
-					Color
-					Distance
-					Exponent
-		Extra
-			Radar
-			Visualize Aimbot
-				
-			Sniper Crosshair
-			Bullet Impacts
-				
-					Client Color
-					Server Color
-					Size
-					Duration
-			Crosshair Recoil
-				
-			Effects Removal
-				No Flash
-				No Smoke
-				No Recoil
-				No Landing Bob
-				No Local Team ID
-				No Team ID
-				No Scope
-				No Scope Overlay
-				No Legs
-				No Sky
-		Helper
-			Wallbang Info
-				Damage
-				Circle
-				Crosshair
-			Out Of View
-			Out Of View Scale
-			Indicators
-				Double-Tap
-				Anti Spread
-				Min Damage
-				Secure Mode
-			Inferno
-				Local
-					
-				Friendly
-					
-				Enemy
-					
-			Smoke
-				
-			Grenade Tracer
-				Local
-					
-				Friendly
-					
-				Enemy
-					
-				Color Fade
-			Grenade Warning
-				Local
-				Friendly
-				Enemy
-			Hit Effects
-				Sound
-				Marker
-			Damage Indicator
-			Kill Effect
-				
-					Primary Color
-					Secondary Color
-					Intensity
-					Dissolve
-			Bullet Tracers
-				Local
-					
-				Friendly
-					
-				Enemy
-					
+							Distance
+							Exponent
+						
+					Override Exposure
+						
+							Exposure
+					Override Bloom
+						
+							Strength
+							Sensitivity
+							Radius
+							Dimming
+						
+					Override Color Correction
+						
+							Contrast
+							Highlights
+							Shadows
+							Saturation
+							Vibrance
+							Temperature
+							Tint
+					Override Depth of Field
+						
+							Distance
+							Falloff
+					Particles Color
+						Explosion
+							
+						Fire
+							
+						Muzzle Flash
+							
+						Smoke
+							
+							
+					Apply on Main Menu
+				Extra
+					Radar
+					Visualize Aimbot
+						
+					Show Spread
+						
+							Follow Recoil
+						
+					Sniper Crosshair
+					Effect Removal
+						Flash
+						Smoke
+						Recoil
+						Landing Bob
+						Team ID
+						Legs
+						Sky
 	Inventory
 		
+			
+				Name
+				Seed
+				Wear
+				StatTrak
+				Colors
+					
+					
+					
+					
+				Extra Colors
+					
+					
+					
+					
+				Style
+				Growth
+				
+				Spawn Pet
+				Idle Behavior
+				Follow Distance
+				Walk Speed
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				
+			Sticker
+				Wear
+				Seed
+			
 		
 			
 				Name
@@ -1285,25 +1648,28 @@
 					
 					
 					
+				Style
+				Growth
+				
+				Spawn Pet
+				Idle Behavior
+				Follow Distance
+				Walk Speed
 			
 			
-		
 			
-				Name
-				Seed
+			
+			
+			
+			
+			
+			
+			
+			
+				
+			Sticker
 				Wear
-				StatTrak
-				Colors
-					
-					
-					
-					
-				Extra Colors
-					
-					
-					
-					
-			
+				Seed
 			
 		
 			
@@ -1322,7 +1688,28 @@
 						
 						
 						
+					Style
+					Growth
+					
+					Spawn Pet
+					Idle Behavior
+					Follow Distance
+					Walk Speed
 				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+					
+				Sticker
+					Wear
+					Seed
 				
 			
 				
@@ -1345,7 +1732,28 @@
 						
 						
 						
+					Style
+					Growth
+					
+					Spawn Pet
+					Idle Behavior
+					Follow Distance
+					Walk Speed
 				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+					
+				Sticker
+					Wear
+					Seed
 				
 			
 				
@@ -1368,7 +1776,28 @@
 						
 						
 						
+					Style
+					Growth
+					
+					Spawn Pet
+					Idle Behavior
+					Follow Distance
+					Walk Speed
 				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+					
+				Sticker
+					Wear
+					Seed
 				
 			
 				
@@ -1376,47 +1805,89 @@
 				
 	Miscellaneous
 		
-		Features
-			Secure Mode
-			Chat Spam
-			Auto-Accept Match
-			Preserve Killfeed
-			Show Spectators
-			Anti-OBS
-			Show Watermark
-			Quick Plant
-			Straight Throw
-			Log
-				Console
-				Purchases
-				Damage
-		Movement
-			Auto Strafe
-				
-					Speed Boost
-					Air Turn Speed
-			Auto Jump
-			Jump Bug
-			Edge Jump
-			Slow Walk Key
-			Slow Walk Speed
-			Fast ladder
-			Quick Stop
+			
+				Features
+					Secure Mode
+					Chat Spam
+					Auto Accept Match
+					Auto Buy
+						
+							Primary
+							Secondary
+							Utility
+								Kevlar
+								Kevlar + Helmet
+								Smoke Grenade
+								HE Grenade
+								Molotov / Incendiary
+								Taser
+								Defuser
+					Quick Plant
+					Unlock Spectator
+						Enemies
+						Free Cam
+					Straight Throw
+					Anti-OBS
+				UI
+					Watermark
+					Watermark Elements
+						Username
+						FPS
+						Velocity
+						Valve Server
+						Cooldown
+					Preserve killfeed
+					Show Spectators
+					Show Binds
+					Logs
+						Console
+						Purchases
+						Damage
+			
+				Movement
+					Auto Jump
+					Auto Strafe
+						
+							Speed Boost
+							Air Turn Speed
+							Avoid Walls
+							Distance
+							Angle Limit
+					Jump Bug
+					Slow Walk
+						
+							Slow Walk Speed
+					Fast Ladder
+					Quick Stop
+					Slide Walk
+					Edge Jump
+				Menu
+					Theme
+						
+							Accent Color
+							UI Opacity
+							Show UI Hints
+					DPI Scale
+					Menu Key
+					Console Key
 	Lua Scripts
-		Local
+		
 			
+				Local
+					
+					
+						Create
+						
+					
 			
-				Create
-				
-			
-		Security
-			Allow scripts to edit lua files
-			Allow scripts to edit cfg files
-			Allow internet connections
-			Allow game scripting
-			Allow insecure FFI
-			Save Lua Permissions
-		Other
-			Load With Configurations
+				Security
+					Allow scripts to edit lua files
+					Allow scripts to edit cfg files
+					Allow internet connections
+					Allow game scripting
+					Allow insecure FFI
+					Save Lua Permissions
+				Other
+					Load With Configurations
 
 --<END>

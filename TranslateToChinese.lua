@@ -39,7 +39,6 @@ Enter = "\n"
 Tab = "\t"
 
 function NewPrint(...)
-    gui.SetValue("misc.master", true)
     gui.SetValue("misc.log.console", true)
     print(..., Enter)
 end
@@ -948,7 +947,7 @@ function CheckTranslated()
 end
 
 if not CheckTranslated() and ValidateOnline() then
-    TranslateToChinese()
+    --TranslateToChinese()
 else
     NewPrint("汉化已阻止")
 end
