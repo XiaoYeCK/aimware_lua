@@ -1,5 +1,3 @@
-callbacks.Register("Draw", function() end)
-
 Space = " "
 Enter = "\n"
 Tab = "\t"
@@ -110,42 +108,42 @@ end
             SN(FR("自瞄", "*", "瞄准", "Enabled"), "总开关")
             SN(FR("自瞄", "*", "瞄准", "Aim Key"), "热键")
             SN(FR("自瞄", "*", "瞄准", "Always On"), "常开")
-
-            for i = 1, #WeaponList do
+            for i = 1, 11, 1 do
                 SN(FR("自瞄", "*", "瞄准", "*", "Smoothing"), "平滑")
                     SN(FR("自瞄", "*", "瞄准", "*", "平滑", "*", "Curve"), "曲线")
                 SN(FR("自瞄", "*", "瞄准", "*", "Smoothing Method"), "平滑方法")
+                    SO(FR("自瞄", "*", "瞄准", WeaponList[i], "平滑方法"), "动态", "静态")
                 SN(FR("自瞄", "*", "瞄准", "*", "Humanize"), "人性化")
             end
-
         SN(FR("自瞄", "*", "Target"), "目标")
-            for i = 1, #WeaponList do
-                SN(FR("自瞄", "*", "目标", "*", "Fov"), "范围")
-                    SN(FR("自瞄", "*", "目标", "*", "范围", "*", "Minimum Fov"), "最小范围")
-                SN(FR("自瞄", "*", "目标", "*", "First Shot Delay"), "首发延迟")
-                SN(FR("自瞄", "*", "目标", "*", "Target Switch Delay"), "目标切换延迟")
-                SN(FR("自瞄", "*", "目标", "*", "Non-Sticky Target"), "超范围中断自瞄")
+            for i = 1, 11, 1 do
+                SN(FR("自瞄", "*", "目标", WeaponList[i], "Fov"), "范围")
+                    SN(FR("自瞄", "*", "目标", WeaponList[i], "范围", "*", "Minimum Fov"), "最小范围")
+                SN(FR("自瞄", "*", "目标", WeaponList[i], "First Shot Delay"), "首发延迟")
+                SN(FR("自瞄", "*", "目标", WeaponList[i], "Target Switch Delay"), "目标切换延迟")
+                SN(FR("自瞄", "*", "目标", WeaponList[i], "Non-Sticky Target"), "超范围中断自瞄")
             end
         SN(FR("自瞄", "*", "Accuracy"), "精度")
-            for i = 1, #WeaponList do
-                SN(FR("自瞄", "*", "精度", "*", "Recoil Control"), "压枪")
-                SN(FR("自瞄", "*", "精度", "*", "Horizontal Recoil"), "水平压枪")
-                SN(FR("自瞄", "*", "精度", "*", "Vertical Recoil"), "垂直压枪")
-                SN(FR("自瞄", "*", "精度", "*", "Auto Stop"), "自动急停")
+            for i = 1, 11, 1 do
+                SN(FR("自瞄", "*", "精度", WeaponList[i], "Recoil Control"), "压枪")
+                    SO(FR("自瞄", "*", "精度", WeaponList[i], "压枪"), "禁用", "自瞄时", "开火时")
+                SN(FR("自瞄", "*", "精度", WeaponList[i], "Horizontal Recoil"), "水平压枪")
+                SN(FR("自瞄", "*", "精度", WeaponList[i], "Vertical Recoil"), "垂直压枪")
+                SN(FR("自瞄", "*", "精度", WeaponList[i], "Auto Stop"), "自动急停")
             end
         SN(FR("自瞄", "*", "Hitbox"), "部位")
-            for i = 1, #WeaponList do
-                SN(FR("自瞄", "*", "部位", "*", "Minimum Damage"), "最低伤害")
-                SN(FR("自瞄", "*", "部位", "*", "Nearest To Crosshair"), "准星距离优先")
-                SN(FR("自瞄", "*", "部位", "*", "Hitbox Advance Multiplier"), "部位切换速度")
-                SN(FR("自瞄", "*", "部位", "*", "Visibility"), "可见性")
-                    SN(FR("自瞄", "*", "部位", "*", "可见性", "Auto Wall"), "穿墙")
-                    SN(FR("自瞄", "*", "部位", "*", "可见性", "Through Smoke"), "穿烟")
-                SN(FR("自瞄", "*", "部位", "*", "Reaction Time"), "反应时间")
+            for i = 1, 11, 1 do
+                SN(FR("自瞄", "*", "部位", WeaponList[i], "Minimum Damage"), "最低伤害")
+                SN(FR("自瞄", "*", "部位", WeaponList[i], "Nearest To Crosshair"), "准星距离优先")
+                SN(FR("自瞄", "*", "部位", WeaponList[i], "Hitbox Advance Multiplier"), "部位切换速度")
+                SN(FR("自瞄", "*", "部位", WeaponList[i], "Visibility"), "可见性")
+                    SN(FR("自瞄", "*", "部位", WeaponList[i], "可见性", "Auto Wall"), "穿墙")
+                    SN(FR("自瞄", "*", "部位", WeaponList[i], "可见性", "Through Smoke"), "穿烟")
+                SN(FR("自瞄", "*", "部位", WeaponList[i], "Reaction Time"), "反应时间")
             end
         SN(FR("自瞄", "*", "Extra"), "增强")
-            for i = 1, #WeaponList do
-                SN(FR("自瞄", "*", "增强", "*", "Backtrack"), "回溯")
+            for i = 1, 11, 1 do
+                SN(FR("自瞄", "*", "增强", WeaponList[i], "Backtrack"), "回溯")
             end
             SN(FR("自瞄", "*", "增强", "Auto Pistol Interval"), "手枪连发间隔")
 
