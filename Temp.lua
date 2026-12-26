@@ -109,7 +109,6 @@ end
 
         SN(FR("自瞄", "*", "Aiming"), "瞄准")
             SN(FR("自瞄", "*", "瞄准", "Enabled"), "总开关")
-
             SN(FR("自瞄", "*", "瞄准", "Aim Key"), "热键")
             SN(FR("自瞄", "*", "瞄准", "Always On"), "常开")
 
@@ -118,4 +117,14 @@ end
                     SN(FR("自瞄", "*", "瞄准", "*", "平滑", "*", "Curve"), "曲线")
                 SN(FR("自瞄", "*", "瞄准", "*", "Smoothing Method"), "平滑方法")
                     SO(FR("自瞄", "*", "瞄准", "*", "平滑方法"), "动态", "静态")
+                SN(FR("自瞄", "*", "瞄准", "*", "Humanize"), "人性化")
+            end
+
+        SN(FR("自瞄", "*", "Target"), "目标")
+            for i = 1, #WeaponList do
+                SN(FR("自瞄", "*", "目标", "*", "Fov"), "范围")
+                    SN(FR("自瞄", "*", "目标", "*", "范围", "*", "Minimum Fov"), "最小范围")
+                SN(FR("自瞄", "*", "目标", "*", "First Shot Delay"), "首发延迟")
+                SN(FR("自瞄", "*", "目标", "*", "Target Switch Delay"), "目标切换延迟")
+                SN(FR("自瞄", "*", "目标", "*", "Non-Sticky Target"), "超范围中断自瞄")
             end
