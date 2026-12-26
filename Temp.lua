@@ -115,7 +115,6 @@ end
                 SN(FR("自瞄", "*", "瞄准", "*", "Smoothing"), "平滑")
                     SN(FR("自瞄", "*", "瞄准", "*", "平滑", "*", "Curve"), "曲线")
                 SN(FR("自瞄", "*", "瞄准", "*", "Smoothing Method"), "平滑方法")
-                    SO(FR("自瞄", "*", "瞄准", "*", "平滑方法"), "动态", "静态")
                 SN(FR("自瞄", "*", "瞄准", "*", "Humanize"), "人性化")
             end
 
@@ -130,7 +129,6 @@ end
         SN(FR("自瞄", "*", "Accuracy"), "精度")
             for i = 1, #WeaponList do
                 SN(FR("自瞄", "*", "精度", "*", "Recoil Control"), "压枪")
-                    SO(FR("自瞄", "*", "精度", "*", "压枪"), "禁用", "自瞄时", "开火时")
                 SN(FR("自瞄", "*", "精度", "*", "Horizontal Recoil"), "水平压枪")
                 SN(FR("自瞄", "*", "精度", "*", "Vertical Recoil"), "垂直压枪")
                 SN(FR("自瞄", "*", "精度", "*", "Auto Stop"), "自动急停")
@@ -150,3 +148,5 @@ end
                 SN(FR("自瞄", "*", "增强", "*", "Backtrack"), "回溯")
             end
             SN(FR("自瞄", "*", "增强", "Auto Pistol Interval"), "手枪连发间隔")
+
+NewPrint("Loaded")
