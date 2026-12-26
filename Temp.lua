@@ -103,33 +103,32 @@ end
             SN(FR("参数", "本地", "*", "Create"), "创建")
 
     SN(FR("Legitbot"), "自瞄")
-
-        SN(FR("自瞄", "*", "Aiming"), "瞄准")
-            SN(FR("自瞄", "*", "瞄准", "Enabled"), "总开关")
-            SN(FR("自瞄", "*", "瞄准", "Aim Key"), "热键")
-            SN(FR("自瞄", "*", "瞄准", "Always On"), "常开")
+        SN(FR("自瞄", "*", "Aiming"), "常规")
+            SN(FR("自瞄", "*", "常规", "Enabled"), "总开关")
+            SN(FR("自瞄", "*", "常规", "Aim Key"), "热键")
+            SN(FR("自瞄", "*", "常规", "Always On"), "常开")
             for i = 1, 11, 1 do
-                SN(FR("自瞄", "*", "瞄准", "*", "Smoothing"), "平滑")
-                    SN(FR("自瞄", "*", "瞄准", "*", "平滑", "*", "Curve"), "曲线")
-                SN(FR("自瞄", "*", "瞄准", "*", "Smoothing Method"), "平滑方法")
-                    SO(FR("自瞄", "*", "瞄准", WeaponList[i], "平滑方法"), "动态", "静态")
-                SN(FR("自瞄", "*", "瞄准", "*", "Humanize"), "人性化")
+                SN(FR("自瞄", "*", "常规", "*", "Smoothing"), "平滑")
+                    SN(FR("自瞄", "*", "常规", "*", "平滑", "*", "Curve"), "曲线")
+                SN(FR("自瞄", "*", "常规", "*", "Smoothing Method"), "平滑方法")
+                    SO(FR("自瞄", "*", "常规", WeaponList[i], "平滑方法"), "动态", "静态")
+                SN(FR("自瞄", "*", "常规", "*", "Humanize"), "人性化")
             end
-        SN(FR("自瞄", "*", "Target"), "目标")
+        SN(FR("自瞄", "*", "Target"), "瞄准")
             for i = 1, 11, 1 do
-                SN(FR("自瞄", "*", "目标", WeaponList[i], "Fov"), "范围")
-                    SN(FR("自瞄", "*", "目标", WeaponList[i], "范围", "*", "Minimum Fov"), "最小范围")
-                SN(FR("自瞄", "*", "目标", WeaponList[i], "First Shot Delay"), "首发延迟")
-                SN(FR("自瞄", "*", "目标", WeaponList[i], "Target Switch Delay"), "目标切换延迟")
-                SN(FR("自瞄", "*", "目标", WeaponList[i], "Non-Sticky Target"), "超范围中断自瞄")
+                SN(FR("自瞄", "*", "瞄准", WeaponList[i], "Fov"), "范围")
+                    SN(FR("自瞄", "*", "瞄准", WeaponList[i], "范围", "*", "Minimum Fov"), "最小范围")
+                SN(FR("自瞄", "*", "瞄准", WeaponList[i], "First Shot Delay"), "首发延迟")
+                SN(FR("自瞄", "*", "瞄准", WeaponList[i], "Target Switch Delay"), "目标切换延迟")
+                SN(FR("自瞄", "*", "瞄准", WeaponList[i], "Non-Sticky Target"), "超范围中断自瞄")
             end
-        SN(FR("自瞄", "*", "Accuracy"), "精度")
+        SN(FR("自瞄", "*", "Accuracy"), "准确性")
             for i = 1, 11, 1 do
-                SN(FR("自瞄", "*", "精度", WeaponList[i], "Recoil Control"), "压枪")
-                    SO(FR("自瞄", "*", "精度", WeaponList[i], "压枪"), "禁用", "自瞄时", "开火时")
-                SN(FR("自瞄", "*", "精度", WeaponList[i], "Horizontal Recoil"), "水平压枪")
-                SN(FR("自瞄", "*", "精度", WeaponList[i], "Vertical Recoil"), "垂直压枪")
-                SN(FR("自瞄", "*", "精度", WeaponList[i], "Auto Stop"), "自动急停")
+                SN(FR("自瞄", "*", "准确性", WeaponList[i], "Recoil Control"), "压枪")
+                    SO(FR("自瞄", "*", "准确性", WeaponList[i], "压枪"), "禁用", "自瞄时", "开火时")
+                SN(FR("自瞄", "*", "准确性", WeaponList[i], "Horizontal Recoil"), "水平压枪")
+                SN(FR("自瞄", "*", "准确性", WeaponList[i], "Vertical Recoil"), "垂直压枪")
+                SN(FR("自瞄", "*", "准确性", WeaponList[i], "Auto Stop"), "自动急停")
             end
         SN(FR("自瞄", "*", "Hitbox"), "部位")
             for i = 1, 11, 1 do
@@ -146,5 +145,13 @@ end
                 SN(FR("自瞄", "*", "增强", WeaponList[i], "Backtrack"), "回溯")
             end
             SN(FR("自瞄", "*", "增强", "Auto Pistol Interval"), "手枪连发间隔")
+
+    SN(FR("Triggerbot"), "扳机")
+        SN(FR("扳机", "*", "Main"), "常规")
+            SN(FR("扳机", "*", "常规", "Enabled"), "总开关")
+            SN(FR("扳机", "*", "常规", "Trigger Key"), "热键")
+            SN(FR("扳机", "*", "常规", "Auto Fire"), "自动开火")
+            SN(FR("扳机", "*", "常规", "Knife Triggerbot"), "自动刀")
+
 
 NewPrint("Loaded")
