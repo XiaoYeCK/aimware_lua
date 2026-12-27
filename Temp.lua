@@ -237,6 +237,223 @@ TransData = [=[
     //Ragebot/-/-/Assist//Duck Peek Assist||蹲起Peek辅助
     //Ragebot/-/-/Assist//Knifebot||自动刀||自动刀模式, 不受总开关影响||关闭||重击||仅背刺||快速
 
+    //Visuals
+    //Visuals//Team
+    //Visuals//Team//Players
+    //Visuals//Team//Players//Overlay
+    //Visuals//Team//Players//Overlay//Box
+    //Visuals//Team//Players//Overlay//Box//Style
+    //Visuals//Team//Players//Overlay//Box//Precision
+    //Visuals//Team//Players//Overlay//Box//Color
+    //Visuals//Team//Players//Overlay//Name
+    //Visuals//Team//Players//Overlay//Name//Color
+    //Visuals//Team//Players//Overlay//Ammo
+    //Visuals//Team//Players//Overlay//Ammo//Ammo Full Color
+    //Visuals//Team//Players//Overlay//Ammo//Ammo Empty Color
+    //Visuals//Team//Players//Overlay//Ammo//Glow
+    //Visuals//Team//Players//Overlay//Shot Timer
+    //Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Full Color
+    //Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Empty Color
+    //Visuals//Team//Players//Overlay//Shot Timer//Glow
+    //Visuals//Team//Players//Overlay//Health
+    //Visuals//Team//Players//Overlay//Health//Health Bar
+    //Visuals//Team//Players//Overlay//Health//Health Bar//Health Max Color
+    //Visuals//Team//Players//Overlay//Health//Health Bar//Health Low Color
+    //Visuals//Team//Players//Overlay//Health//Health Number
+    //Visuals//Team//Players//Overlay//Health//Glow
+    //Visuals//Team//Players//Overlay//Skeleton
+    //Visuals//Team//Players//Overlay//Skeleton//Color
+    //Visuals//Team//Players//Overlay//Armor
+    //Visuals//Team//Players//Overlay//Armor//Color
+    //Visuals//Team//Players//Overlay//Money
+    //Visuals//Team//Players//Overlay//Money//Color
+    //Visuals//Team//Players//Overlay//Ping
+    //Visuals//Team//Players//Overlay//Ping//Color
+    //Visuals//Team//Players//Overlay//Flags
+    //Visuals//Team//Players//Overlay//Flags//Defusing
+    //Visuals//Team//Players//Overlay//Flags//Planting
+    //Visuals//Team//Players//Overlay//Flags//Scoped
+    //Visuals//Team//Players//Overlay//Flags//Reloading
+    //Visuals//Team//Players//Overlay//Flags//Pin Pulled
+    //Visuals//Team//Players//Overlay//Flags//Flashed
+    //Visuals//Team//Players//Overlay//Flags//Has Defuser
+    //Visuals//Team//Players//Overlay//Flags//Has C4
+    //Visuals//Team//Players//Overlay//Flags//Sim Priority
+    //Visuals//Team//Players//Overlay//Weapon
+    //Visuals//Team//Players//Overlay//Weapon//Style
+    //Visuals//Team//Players//Overlay//Weapon//Filter
+    //Visuals//Team//Players//Overlay//Weapon//Filter//Active
+    //Visuals//Team//Players//Overlay//Weapon//Filter//Inventory
+    //Visuals//Team//Players//Overlay//Weapon//Filter//Nades
+    //Visuals//Team//Players//Overlay//Weapon//Color
+    //Visuals//Team//Players//Overlay//Weapon//Important Color
+    //Visuals//Team//Players//Overlay//Barrel
+    //Visuals//Team//Players//Overlay//Barrel//Start
+    //Visuals//Team//Players//Overlay//Barrel//End
+    //Visuals//Team//Players//Chams
+    //Visuals//Team//Players//Chams//Model Visible
+    //Visuals//Team//Players//Chams//Model Occluded
+    //Visuals//Team//Players//Chams//Attachment Visible
+    //Visuals//Team//Players//Chams//Attachment Occluded
+    //Visuals//Team//Players//Chams//Ragdoll Visible
+    //Visuals//Team//Players//Chams//Ragdoll Occluded
+    //Visuals//Team//Players//Chams//Glow
+    //Visuals//Enemy
+    //Visuals//Enemy//Players
+    //Visuals//Enemy//Players//Overlay
+    //Visuals//Enemy//Players//Overlay//Box
+    //Visuals//Enemy//Players//Overlay//Box//Style
+    //Visuals//Enemy//Players//Overlay//Box//Precision
+    //Visuals//Enemy//Players//Overlay//Box//Color
+    //Visuals//Enemy//Players//Overlay//Name
+    //Visuals//Enemy//Players//Overlay//Name//Color
+    //Visuals//Enemy//Players//Overlay//Ammo
+    //Visuals//Enemy//Players//Overlay//Ammo//Ammo Full Color
+    //Visuals//Enemy//Players//Overlay//Ammo//Ammo Empty Color
+    //Visuals//Enemy//Players//Overlay//Ammo//Glow
+    //Visuals//Enemy//Players//Overlay//Shot Timer
+    //Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Full Color
+    //Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Empty Color
+    //Visuals//Enemy//Players//Overlay//Shot Timer//Glow
+    //Visuals//Enemy//Players//Overlay//Health
+    //Visuals//Enemy//Players//Overlay//Health//Health Bar
+    //Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Max Color
+    //Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Low Color
+    //Visuals//Enemy//Players//Overlay//Health//Health Number
+    //Visuals//Enemy//Players//Overlay//Health//Glow
+    //Visuals//Enemy//Players//Overlay//Skeleton
+    //Visuals//Enemy//Players//Overlay//Skeleton//Color
+    //Visuals//Enemy//Players//Overlay//Armor
+    //Visuals//Enemy//Players//Overlay//Armor//Color
+    //Visuals//Enemy//Players//Overlay//Money
+    //Visuals//Enemy//Players//Overlay//Money//Color
+    //Visuals//Enemy//Players//Overlay//Ping
+    //Visuals//Enemy//Players//Overlay//Ping//Color
+    //Visuals//Enemy//Players//Overlay//Flags
+    //Visuals//Enemy//Players//Overlay//Flags//Defusing
+    //Visuals//Enemy//Players//Overlay//Flags//Planting
+    //Visuals//Enemy//Players//Overlay//Flags//Scoped
+    //Visuals//Enemy//Players//Overlay//Flags//Reloading
+    //Visuals//Enemy//Players//Overlay//Flags//Pin Pulled
+    //Visuals//Enemy//Players//Overlay//Flags//Flashed
+    //Visuals//Enemy//Players//Overlay//Flags//Has Defuser
+    //Visuals//Enemy//Players//Overlay//Flags//Has C4
+    //Visuals//Enemy//Players//Overlay//Flags//Sim Priority
+    //Visuals//Enemy//Players//Overlay//Weapon
+    //Visuals//Enemy//Players//Overlay//Weapon//Style
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Active
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Inventory
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Nades
+    //Visuals//Enemy//Players//Overlay//Weapon//Color
+    //Visuals//Enemy//Players//Overlay//Weapon//Important Color
+    //Visuals//Enemy//Players//Overlay//Barrel
+    //Visuals//Enemy//Players//Overlay//Barrel//Start
+    //Visuals//Enemy//Players//Overlay//Barrel//End
+    //Visuals//Enemy//Players//Chams
+    //Visuals//Enemy//Players//Chams//Model Visible
+    //Visuals//Enemy//Players//Chams//Model Occluded
+    //Visuals//Enemy//Players//Chams//Attachment Visible
+    //Visuals//Enemy//Players//Chams//Attachment Occluded
+    //Visuals//Enemy//Players//Chams//Ragdoll Visible
+    //Visuals//Enemy//Players//Chams//Ragdoll Occluded
+    //Visuals//Enemy//Players//Chams//Backtrack Visible
+    //Visuals//Enemy//Players//Chams//Backtrack Occluded
+    //Visuals//Enemy//Players//Chams//Shot Visible
+    //Visuals//Enemy//Players//Chams//Shot Occluded
+    //Visuals//Enemy//Players//Chams//Glow
+    //Visuals//Local
+    //Visuals//Local//Players
+    //Visuals//Local//Players//Overlay
+    //Visuals//Local//Players//Overlay//Box
+    //Visuals//Local//Players//Overlay//Box//Style
+    //Visuals//Local//Players//Overlay//Box//Precision
+    //Visuals//Local//Players//Overlay//Box//Color
+    //Visuals//Local//Players//Overlay//Name
+    //Visuals//Local//Players//Overlay//Name//Color
+    //Visuals//Local//Players//Overlay//Ammo
+    //Visuals//Local//Players//Overlay//Ammo//Ammo Full Color
+    //Visuals//Local//Players//Overlay//Ammo//Ammo Empty Color
+    //Visuals//Local//Players//Overlay//Ammo//Glow
+    //Visuals//Local//Players//Overlay//Shot Timer
+    //Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Full Color
+    //Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Empty Color
+    //Visuals//Local//Players//Overlay//Shot Timer//Glow
+    //Visuals//Local//Players//Overlay//Health
+    //Visuals//Local//Players//Overlay//Health//Health Bar
+    //Visuals//Local//Players//Overlay//Health//Health Bar//Health Max Color
+    //Visuals//Local//Players//Overlay//Health//Health Bar//Health Low Color
+    //Visuals//Local//Players//Overlay//Health//Health Number
+    //Visuals//Local//Players//Overlay//Health//Glow
+    //Visuals//Local//Players//Overlay//Skeleton
+    //Visuals//Local//Players//Overlay//Skeleton//Color
+    //Visuals//Local//Players//Overlay//Armor
+    //Visuals//Local//Players//Overlay//Armor//Color
+    //Visuals//Local//Players//Overlay//Money
+    //Visuals//Local//Players//Overlay//Money//Color
+    //Visuals//Local//Players//Overlay//Ping
+    //Visuals//Local//Players//Overlay//Ping//Color
+    //Visuals//Local//Players//Overlay//Flags
+    //Visuals//Local//Players//Overlay//Flags//Defusing
+    //Visuals//Local//Players//Overlay//Flags//Planting
+    //Visuals//Local//Players//Overlay//Flags//Scoped
+    //Visuals//Local//Players//Overlay//Flags//Reloading
+    //Visuals//Local//Players//Overlay//Flags//Pin Pulled
+    //Visuals//Local//Players//Overlay//Flags//Flashed
+    //Visuals//Local//Players//Overlay//Flags//Has Defuser
+    //Visuals//Local//Players//Overlay//Flags//Has C4
+    //Visuals//Local//Players//Overlay//Flags//Sim Priority
+    //Visuals//Local//Players//Overlay//Weapon
+    //Visuals//Local//Players//Overlay//Weapon//Style
+    //Visuals//Local//Players//Overlay//Weapon//Filter
+    //Visuals//Local//Players//Overlay//Weapon//Filter//Active
+    //Visuals//Local//Players//Overlay//Weapon//Filter//Inventory
+    //Visuals//Local//Players//Overlay//Weapon//Filter//Nades
+    //Visuals//Local//Players//Overlay//Weapon//Color
+    //Visuals//Local//Players//Overlay//Weapon//Important Color
+    //Visuals//Local//Players//Overlay//Barrel
+    //Visuals//Local//Players//Overlay//Barrel//Start
+    //Visuals//Local//Players//Overlay//Barrel//End
+    //Visuals//Local//Players//Chams
+    //Visuals//Local//Players//Chams//Model Visible
+    //Visuals//Local//Players//Chams//Model Occluded
+    //Visuals//Local//Players//Chams//Attachment Visible
+    //Visuals//Local//Players//Chams//Attachment Occluded
+    //Visuals//Local//Players//Chams//Weapon Visible
+    //Visuals//Local//Players//Chams//Weapon Occluded
+    //Visuals//Local//Players//Chams//Arms Visible
+    //Visuals//Local//Players//Chams//Arms Occluded
+    //Visuals//Weapon
+    //Visuals//Weapon//Weapons
+    //Visuals//Weapon//Weapons//Overlay
+    //Visuals//Weapon//Weapons//Overlay//Box
+    //Visuals//Weapon//Weapons//Overlay//Box//Style
+    //Visuals//Weapon//Weapons//Overlay//Box//Precision
+    //Visuals//Weapon//Weapons//Overlay//Box//Color
+    //Visuals//Weapon//Weapons//Overlay//Name
+    //Visuals//Weapon//Weapons//Overlay//Name//Style
+    //Visuals//Weapon//Weapons//Overlay//Name//Color
+    //Visuals//Weapon//Weapons//Overlay//Nades
+    //Visuals//Weapon//Weapons//Overlay//Nades//Name
+    //Visuals//Weapon//Weapons//Overlay//Nades//Icon
+    //Visuals//Weapon//Weapons//Overlay//Nades//Detonate Timer
+    //Visuals//Weapon//Weapons//Overlay//Ammo
+    //Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Full Color
+    //Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Empty Color
+    //Visuals//Weapon//Weapons//Overlay//Ammo//Glow
+    //Visuals//Weapon//Weapons//Overlay//C4 Timer
+    //Visuals//Weapon//Weapons//Overlay//Defuser
+    //Visuals//Weapon//Weapons//Chams
+    //Visuals//Weapon//Weapons//Chams//ESP
+    //Visuals//Weapon//Weapons//Chams//ESP//Box
+    //Visuals//Weapon//Weapons//Chams//ESP//Ammo
+    //Visuals//Weapon//Weapons//Chams//ESP//Name
+    //Visuals//Weapon//Weapons//Chams//ESP//Nades
+    //Visuals//Weapon//Weapons//Chams//ESP//C4 Timer
+    //Visuals//Weapon//Weapons//Chams//ESP//Defuser
+    //Visuals//Weapon//Weapons//Chams//Chams Visible
+    //Visuals//Weapon//Weapons//Chams//Chams Occluded
+    //Visuals//Weapon//Weapons//Chams//Glow
 ]=]
 
 local function splitPath(path)
