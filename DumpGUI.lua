@@ -38,8 +38,8 @@ local function dumpGUI()
 
         pathParts[#pathParts + 1] = name
         local path = formatPath()
-        if not writtenPaths[path] then
-            output = output .. path .. "\n"
+        if name ~= "-" and not writtenPaths[path] then
+            output = output .. "//" .. path .. "\n"
             writtenPaths[path] = true
         end
 
