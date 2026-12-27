@@ -21,54 +21,6 @@ for _, name in ipairs(WeaponList) do
     WeaponNameSet[name] = true
 end
 
-function DumpGUI()
-    local output = ""
-    local writtenPaths = {}
-    local pathParts = {}
-
-    local function formatPath()
-        local path = pathParts[1]
-        for index = 2, #pathParts do
-            local previous = pathParts[index - 1]
-            local current = pathParts[index]
-            local separator = (previous == "-" or current == "-" or previous == "#" or current == "#") and "/" or "//"
-            path = path .. separator .. current
-        end
-        return path
-    end
-
-    local function traverse(obj)
-        local name = obj:GetName()
-        local unnamed = name == nil or name == ""
-        if unnamed then
-            name = "-"
-        elseif WeaponNameSet[name] then
-            name = "#"
-        end
-
-        pathParts[#pathParts + 1] = name
-        local path = formatPath()
-        if not writtenPaths[path] then
-            output = output .. path .. "\n"
-            writtenPaths[path] = true
-        end
-
-        for child in obj:Children() do
-            traverse(child)
-        end
-        pathParts[#pathParts] = nil
-    end
-
-    local root = gui.Reference()
-    for child in root:Children() do
-        traverse(child)
-    end
-
-    return output
-end
-
-file.Write("Dump.txt", DumpGUI())
-
 function NewPrint(...)
     gui.SetValue("misc.log.console", true)
     print(..., Enter)
@@ -160,6 +112,8 @@ Configurations||参数
 Configurations//Local||本地
 Configurations//Local/-/Create||创建
 Legitbot||自瞄
+Legitbot//Weapon||武器
+Legitbot/-/-/Shared||共享
 Legitbot/*/Aiming||常规
 Legitbot/*/Aiming/Enabled||总开关
 Legitbot/*/Aiming/Aim Key||热键
