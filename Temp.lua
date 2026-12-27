@@ -210,7 +210,7 @@ TransData = [=[
     //Ragebot/-/-/Accuracy/#/Force Shot/-/Threshold||阈值
     //Ragebot/-/-/Accuracy/#/Auto Stop||自动急停
     //Ragebot/-/-/Accuracy/#/Auto Stop/-/In Air||空中
-    //Ragebot/-/-/Accuracy/#/Auto Stop/-/On Landing||落地
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/On Landing||地面
     //Ragebot/-/-/Accuracy/#/Auto Stop/-/Between Shots||射击间
     //Ragebot/-/-/Accuracy/#/Auto Stop/-/Slow Walk||慢走
     //Ragebot/-/-/Accuracy/#/Auto Stop/-/Early||提前
@@ -236,6 +236,7 @@ TransData = [=[
     //Ragebot/-/-/Assist//Auto Peek//Inactive Color||未激活颜色
     //Ragebot/-/-/Assist//Duck Peek Assist||蹲起Peek辅助
     //Ragebot/-/-/Assist//Knifebot||自动刀||自动刀模式, 不受总开关影响||关闭||重击||仅背刺||快速
+
 ]=]
 
 local function splitPath(path)
