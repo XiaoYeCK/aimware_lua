@@ -82,43 +82,68 @@ TransData = [=[
     //Legitbot||自瞄
     //Legitbot//Weapon||武器
     //Legitbot/-/-/#
-    //Legitbot/*/Aiming||常规
-    //Legitbot/*/Aiming/Enabled||总开关
-    //Legitbot/*/Aiming/Aim Key||热键
-    //Legitbot/*/Aiming/Always On||常开
-    //Legitbot/*/Aiming/#/Smoothing||平滑
-    //Legitbot/*/Aiming/#/Smoothing/*/Curve||曲线
-    //Legitbot/*/Aiming/#/Smoothing Method||平滑方法||选择平滑工作的模式||动态||静态
-    //Legitbot/*/Aiming/#/Humanize||人性化
-    //Legitbot/*/Target||瞄准
-    //Legitbot/*/Target/#/Fov||范围
-    //Legitbot/*/Target/#/Fov/*/Minimum Fov||最小范围
-    //Legitbot/*/Target/#/First Shot Delay||首发延迟
-    //Legitbot/*/Target/#/Target Switch Delay||目标切换延迟
-    //Legitbot/*/Target/#/Non-Sticky Target||超范围中断自瞄
-    //Legitbot/*/Accuracy||准确性
-    //Legitbot/*/Accuracy/#/Recoil Control||压枪||||禁用||自瞄时||开火时
-    //Legitbot/*/Accuracy/#/Horizontal Recoil||水平压枪
-    //Legitbot/*/Accuracy/#/Vertical Recoil||垂直压枪
-    //Legitbot/*/Accuracy/#/Auto Stop||自动急停
-    //Legitbot/*/Hitbox||部位
-    //Legitbot/*/Hitbox/#/Minimum Damage||最低伤害
-    //Legitbot/*/Hitbox/#/Nearest To Crosshair||准星距离优先
-    //Legitbot/*/Hitbox/#/Hitbox Advance Multiplier||部位切换速度
-    //Legitbot/*/Hitbox/#/Visibility||可见性
-    //Legitbot/*/Hitbox/#/Visibility/Auto Wall||穿墙
-    //Legitbot/*/Hitbox/#/Visibility/Through Smoke||穿烟
-    //Legitbot/*/Hitbox/#/Reaction Time||反应时间
-    //Legitbot/*/Extra||增强
-    //Legitbot/*/Extra/#/Backtrack||回溯
-    //Legitbot/*/Extra/Auto Pistol Interval||手枪连发间隔
+    //Legitbot/-/-/Aiming||常规
+    //Legitbot/-/-/Aiming/Enabled||总开关
+    //Legitbot/-/-/Aiming/Aim Key||热键
+    //Legitbot/-/-/Aiming/Always On||常开
+    //Legitbot/-/-/Aiming/#
+    //Legitbot/-/-/Aiming/#/Smoothing||平滑
+    //Legitbot/-/-/Aiming/#/Smoothing/*/Curve||曲线
+    //Legitbot/-/-/Aiming/#/Smoothing Method||平滑方法||选择平滑工作的模式||动态||静态
+    //Legitbot/-/-/Aiming/#/Humanize||人性化
+    //Legitbot/-/-/Target||瞄准
+    //Legitbot/-/-/Target/#
+    //Legitbot/-/-/Target/#/Fov||范围
+    //Legitbot/-/-/Target/#/Fov/*/Minimum Fov||最小范围
+    //Legitbot/-/-/Target/#/First Shot Delay||首发延迟
+    //Legitbot/-/-/Target/#/Target Switch Delay||目标切换延迟
+    //Legitbot/-/-/Target/#/Non-Sticky Target||超范围中断自瞄
+    //Legitbot/-/-/Accuracy||准确性
+    //Legitbot/-/-/Accuracy/#
+    //Legitbot/-/-/Accuracy/#/Recoil Control||压枪||||禁用||自瞄时||开火时
+    //Legitbot/-/-/Accuracy/#/Horizontal Recoil||水平压枪
+    //Legitbot/-/-/Accuracy/#/Vertical Recoil||垂直压枪
+    //Legitbot/-/-/Accuracy/#/Auto Stop||自动急停
+    //Legitbot/-/-/Hitbox||部位
+    //Legitbot/-/-/Hitbox/#
+    //Legitbot/-/-/Hitbox/#/Minimum Damage||最低伤害
+    //Legitbot/-/-/Hitbox/#/Nearest To Crosshair||准星距离优先
+    //Legitbot/-/-/Hitbox/#/Hitbox Advance Multiplier||部位切换速度
+    //Legitbot/-/-/Hitbox/#/Visibility||可见性
+    //Legitbot/-/-/Hitbox/#/Visibility/Auto Wall||穿墙
+    //Legitbot/-/-/Hitbox/#/Visibility/Through Smoke||穿烟
+    //Legitbot/-/-/Hitbox/#/Reaction Time||反应时间
+    //Legitbot/-/-/Extra||增强
+    //Legitbot/-/-/Extra/#
+    //Legitbot/-/-/Extra/#/Backtrack||回溯
+    //Legitbot/-/-/Extra/Auto Pistol Interval||手枪连发间隔
 
     //Triggerbot||扳机
+    //Triggerbot//Weapon||武器
+    //Triggerbot/-/#
     //Triggerbot/*/Main||常规
     //Triggerbot/*/Main/Enabled||总开关
     //Triggerbot/*/Main/Trigger Key||热键
     //Triggerbot/*/Main/Auto Fire||自动开火
     //Triggerbot/*/Main/Knife Triggerbot||自动刀
+    //Triggerbot/-/-/Accuracy||准确性
+    //Triggerbot/-/-/Accuracy/#
+    //Triggerbot/-/-/Accuracy/#/Hit Chance||命中率
+    //Triggerbot/-/-/Accuracy/#/Reaction Time||反应时间
+    //Triggerbot/-/-/Accuracy/#/Trigger Delay||延迟
+    //Triggerbot/-/-/Accuracy/#/Trigger Burst||连发时间
+    //Triggerbot/-/-/Accuracy/#/Anti Spread||扩散处理||选择处理扩散的方式||无||预测||移除
+    //Triggerbot/-/-/Accuracy/#/Accuracy||额外
+    //Triggerbot/-/-/Accuracy/#/Accuracy//Anti-Recoil||考虑后坐
+    //Triggerbot/-/-/Extra||增强
+    //Triggerbot/-/-/Extra/#
+    //Triggerbot/-/-/Extra/#/Backtrack||回溯
+    //Triggerbot/-/-/Hitbox||部位
+    //Triggerbot/-/-/Hitbox/#
+    //Triggerbot/-/-/Hitbox/#/Minimum Damage||最低伤害
+    //Triggerbot/-/-/Hitbox/#/Visibility||可见性
+    //Triggerbot/-/-/Hitbox/#/Visibility//Auto Wall||穿墙
+    //Triggerbot/-/-/Hitbox/#/Visibility//Through Smoke||穿烟
 ]=]
 
 local function splitPath(path)
