@@ -161,81 +161,81 @@ TransData = [=[
     //Ragebot/-/-/Aiming//Double-Tap||双发速射
     //Ragebot/-/-/Aiming//Delay Shot||延迟射击
     //Ragebot/-/-/Aiming//Delay Shot/-/More Damage||更多伤害
-    //Ragebot/-/-/Aiming//Delay Shot/-/More Accuracy||更高精度
+    //Ragebot/-/-/Aiming//Delay Shot/-/More Accuracy||更高准度
     //Ragebot/-/-/Aiming//Delay Shot/-/Ticks||延迟刻数
     //Ragebot/-/-/Anti-Aim||反瞄准
     //Ragebot/-/-/Anti-Aim//Enabled||总开关
     //Ragebot/-/-/Anti-Aim//Pitch||俯仰角度模式||选择反瞄准的俯仰角度模式||禁用||低头||抬头||抖动||自定义
     //Ragebot/-/-/Anti-Aim//Custom Pitch||自定义俯仰角度
     //Ragebot/-/-/Anti-Aim//Pitch Jitter Range||俯仰角度抖动范围
-    //Ragebot/-/-/Anti-Aim//Yaw||偏航角度模式||偏航角度以此为基准||禁用||基于目标||基于视角||旋转
+    //Ragebot/-/-/Anti-Aim//Yaw||偏航角度基准模式||偏航角度以此为基准||禁用||基于目标||基于视角||旋转
     //Ragebot/-/-/Anti-Aim//Yaw/-/Auto Adjust||自动调整
     //Ragebot/-/-/Anti-Aim//Yaw/-/Offset||偏移角度
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Jitter
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Range
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Spin
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Speed
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Anti Backstab
-    //Ragebot/-/-/Anti-Aim//Mouse Override
-    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Sensitivity
-    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Yaw Base
-    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Allow Jitter
-    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Key
-    //Ragebot/-/-/Anti-Aim//Mouse Override//Active Color
-    //Ragebot/-/-/Anti-Aim//Mouse Override//Deadzone Color
-    //Ragebot/-/-/Anti-Aim//Suppress Breathing
-    //Ragebot/-/-/Anti-Aim//Silent Actions
-    //Ragebot/-/-/Target
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Jitter||抖动模式||选择偏航角度抖动的模式||禁用||中心||偏移||钟摆
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Range||抖动范围
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Spin||旋转
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Speed||转速
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Anti Backstab||防背刺
+    //Ragebot/-/-/Anti-Aim//Mouse Override||鼠标控制||鼠标控制反瞄准偏航角度
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Sensitivity||灵敏度||鼠标控制的灵敏度
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Yaw Base||偏航角度基准模式||当鼠标控制偏航角度时, 偏航角度以此为基准||静态||基于目标||基于视角
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Allow Jitter||允许偏航角度抖动
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Key||热键
+    //Ragebot/-/-/Anti-Aim//Mouse Override//Active Color||激活颜色
+    //Ragebot/-/-/Anti-Aim//Mouse Override//Deadzone Color||死区颜色
+    //Ragebot/-/-/Anti-Aim//Suppress Breathing||抑制呼吸动画
+    //Ragebot/-/-/Anti-Aim//Silent Actions||静默动作
+    //Ragebot/-/-/Target||目标
     //Ragebot/-/-/Target/#
-    //Ragebot/-/-/Target/#/Hitboxes
-    //Ragebot/-/-/Target/#/Hitboxes//Head
-    //Ragebot/-/-/Target/#/Hitboxes//Chest
-    //Ragebot/-/-/Target/#/Hitboxes//Stomach
-    //Ragebot/-/-/Target/#/Hitboxes//Arms
-    //Ragebot/-/-/Target/#/Hitboxes//Legs
-    //Ragebot/-/-/Target/#/Hitboxes//Feet
-    //Ragebot/-/-/Target/#/Multipoint
-    //Ragebot/-/-/Target/#/Multipoint//Head
-    //Ragebot/-/-/Target/#/Multipoint//Chest
-    //Ragebot/-/-/Target/#/Multipoint//Stomach
-    //Ragebot/-/-/Target/#/Multipoint//Arms
-    //Ragebot/-/-/Target/#/Multipoint//Legs
-    //Ragebot/-/-/Target/#/Multipoint//Feet
-    //Ragebot/-/-/Target/#/Minimum Damage
-    //Ragebot/-/-/Target/#/Auto Wall
-    //Ragebot/-/-/Accuracy
+    //Ragebot/-/-/Target/#/Hitboxes||部位
+    //Ragebot/-/-/Target/#/Hitboxes//Head||头
+    //Ragebot/-/-/Target/#/Hitboxes//Chest||胸
+    //Ragebot/-/-/Target/#/Hitboxes//Stomach||腹
+    //Ragebot/-/-/Target/#/Hitboxes//Arms||手臂
+    //Ragebot/-/-/Target/#/Hitboxes//Legs||腿
+    //Ragebot/-/-/Target/#/Hitboxes//Feet||脚
+    //Ragebot/-/-/Target/#/Multipoint||多点扫描部位
+    //Ragebot/-/-/Target/#/Multipoint//Head||头
+    //Ragebot/-/-/Target/#/Multipoint//Chest||胸
+    //Ragebot/-/-/Target/#/Multipoint//Stomach||腹
+    //Ragebot/-/-/Target/#/Multipoint//Arms||手臂
+    //Ragebot/-/-/Target/#/Multipoint//Legs||腿
+    //Ragebot/-/-/Target/#/Multipoint//Feet||脚
+    //Ragebot/-/-/Target/#/Minimum Damage||最低伤害
+    //Ragebot/-/-/Target/#/Auto Wall||穿墙
+    //Ragebot/-/-/Accuracy||准确性
     //Ragebot/-/-/Accuracy/#
-    //Ragebot/-/-/Accuracy/#/Hit Chance
-    //Ragebot/-/-/Accuracy/#/Force Shot
-    //Ragebot/-/-/Accuracy/#/Force Shot/-/Threshold
-    //Ragebot/-/-/Accuracy/#/Auto Stop
-    //Ragebot/-/-/Accuracy/#/Auto Stop/-/In Air
-    //Ragebot/-/-/Accuracy/#/Auto Stop/-/On Landing
-    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Between Shots
-    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Slow Walk
-    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Early
-    //Ragebot/-/-/Accuracy/#/Auto Scope
-    //Ragebot/-/-/Accuracy/#/Auto Scope/-/Unscope
-    //Ragebot/-/-/Accuracy/#/Auto Fire
-    //Ragebot/-/-/Accuracy/#/Auto Fire//Auto Pistol
-    //Ragebot/-/-/Accuracy/#/Auto Fire//Auto Revolver
-    //Ragebot/-/-/Assist
-    //Ragebot/-/-/Assist//Auto Peek
-    //Ragebot/-/-/Assist//Auto Peek/-/Retreat
-    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Shot
-    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Key Release
-    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Grenade Throw
-    //Ragebot/-/-/Assist//Auto Peek/-/Jump
-    //Ragebot/-/-/Assist//Auto Peek/-/Distance
-    //Ragebot/-/-/Assist//Auto Peek/-/Allow Movement
-    //Ragebot/-/-/Assist//Auto Peek/-/Key
-    //Ragebot/-/-/Assist//Auto Peek/-/Show indicator
-    //Ragebot/-/-/Assist//Auto Peek/-/Type
-    //Ragebot/-/-/Assist//Auto Peek/-/Maintain Origin
-    //Ragebot/-/-/Assist//Auto Peek//Active Color
-    //Ragebot/-/-/Assist//Auto Peek//Inactive Color
-    //Ragebot/-/-/Assist//Duck Peek Assist
-    //Ragebot/-/-/Assist//Knifebot
+    //Ragebot/-/-/Accuracy/#/Hit Chance||命中率
+    //Ragebot/-/-/Accuracy/#/Force Shot||强制射击
+    //Ragebot/-/-/Accuracy/#/Force Shot/-/Threshold||阈值
+    //Ragebot/-/-/Accuracy/#/Auto Stop||自动急停
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/In Air||空中
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/On Landing||落地
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Between Shots||射击间
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Slow Walk||慢走
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Early||提前
+    //Ragebot/-/-/Accuracy/#/Auto Scope||自动开镜
+    //Ragebot/-/-/Accuracy/#/Auto Scope/-/Unscope||取消开镜
+    //Ragebot/-/-/Accuracy/#/Auto Fire||杂项
+    //Ragebot/-/-/Accuracy/#/Auto Fire//Auto Pistol||长按连发
+    //Ragebot/-/-/Accuracy/#/Auto Fire//Auto Revolver||左轮预热
+    //Ragebot/-/-/Assist||辅助
+    //Ragebot/-/-/Assist//Auto Peek||自动Peek
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat||回撤条件
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Shot||射击后
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Key Release||松开热键
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Grenade Throw||投掷手雷后
+    //Ragebot/-/-/Assist//Auto Peek/-/Jump||跳跃
+    //Ragebot/-/-/Assist//Auto Peek/-/Distance||距离
+    //Ragebot/-/-/Assist//Auto Peek/-/Allow Movement||允许中断
+    //Ragebot/-/-/Assist//Auto Peek/-/Key||热键
+    //Ragebot/-/-/Assist//Auto Peek/-/Show indicator||显示指示器
+    //Ragebot/-/-/Assist//Auto Peek/-/Type||热键模式||选择热键的工作模式||按住生效||开关切换
+    //Ragebot/-/-/Assist//Auto Peek/-/Maintain Origin||持续Peek
+    //Ragebot/-/-/Assist//Auto Peek//Active Color||激活颜色
+    //Ragebot/-/-/Assist//Auto Peek//Inactive Color||未激活颜色
+    //Ragebot/-/-/Assist//Duck Peek Assist||蹲起Peek辅助
+    //Ragebot/-/-/Assist//Knifebot||自动刀||自动刀模式, 不受总开关影响||关闭||重击||仅背刺||快速
 ]=]
 
 local function splitPath(path)
