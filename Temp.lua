@@ -144,32 +144,33 @@ TransData = [=[
     //Triggerbot/-/-/Hitbox/#/Visibility||可见性
     //Triggerbot/-/-/Hitbox/#/Visibility//Auto Wall||穿墙
     //Triggerbot/-/-/Hitbox/#/Visibility//Through Smoke||穿烟
-    //Ragebot
-    //Ragebot//Weapon
-    //Ragebot/-/-/Aiming
-    //Ragebot/-/-/Aiming//Enabled
-    //Ragebot/-/-/Aiming//Fov
-    //Ragebot/-/-/Aiming//Silent Aim
-    //Ragebot/-/-/Aiming//Refine Shot
-    //Ragebot/-/-/Aiming//Target Selection
-    //Ragebot/-/-/Aiming//Backtrack
-    //Ragebot/-/-/Aiming//Extrapolation
-    //Ragebot/-/-/Aiming//Extrapolation/-/Amount
-    //Ragebot/-/-/Aiming//Anti-Spread
-    //Ragebot/-/-/Aiming//Anti-Recoil
-    //Ragebot/-/-/Aiming//Double-Tap
-    //Ragebot/-/-/Aiming//Delay Shot
-    //Ragebot/-/-/Aiming//Delay Shot/-/More Damage
-    //Ragebot/-/-/Aiming//Delay Shot/-/More Accuracy
-    //Ragebot/-/-/Aiming//Delay Shot/-/Ticks
-    //Ragebot/-/-/Anti-Aim
-    //Ragebot/-/-/Anti-Aim//Enabled
-    //Ragebot/-/-/Anti-Aim//Pitch
-    //Ragebot/-/-/Anti-Aim//Custom Pitch
-    //Ragebot/-/-/Anti-Aim//Pitch Jitter Range
-    //Ragebot/-/-/Anti-Aim//Yaw
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Auto Adjust
-    //Ragebot/-/-/Anti-Aim//Yaw/-/Offset
+
+    //Ragebot||暴力
+    //Ragebot//Weapon||武器
+    //Ragebot/-/-/Aiming||常规
+    //Ragebot/-/-/Aiming//Enabled||总开关
+    //Ragebot/-/-/Aiming//Fov||范围
+    //Ragebot/-/-/Aiming//Silent Aim||静默自瞄
+    //Ragebot/-/-/Aiming//Refine Shot||射击优化
+    //Ragebot/-/-/Aiming//Target Selection||目标选择||选择多目标时的目标优先级||最低血量||距离最近||离准星最近
+    //Ragebot/-/-/Aiming//Backtrack||回溯挡位||击中敌人曾经的位置也造成伤害||禁用||低||中||高||最大
+    //Ragebot/-/-/Aiming//Extrapolation||预测
+    //Ragebot/-/-/Aiming//Extrapolation/-/Amount||准确度||越高越准, 但预测范围越小
+    //Ragebot/-/-/Aiming//Anti-Spread||扩散处理||选择处理扩散的方式||无||移除||预测
+    //Ragebot/-/-/Aiming//Anti-Recoil||移除后坐
+    //Ragebot/-/-/Aiming//Double-Tap||双发速射
+    //Ragebot/-/-/Aiming//Delay Shot||延迟射击
+    //Ragebot/-/-/Aiming//Delay Shot/-/More Damage||更多伤害
+    //Ragebot/-/-/Aiming//Delay Shot/-/More Accuracy||更高精度
+    //Ragebot/-/-/Aiming//Delay Shot/-/Ticks||延迟刻数
+    //Ragebot/-/-/Anti-Aim||反瞄准
+    //Ragebot/-/-/Anti-Aim//Enabled||总开关
+    //Ragebot/-/-/Anti-Aim//Pitch||俯仰角度模式||选择反瞄准的俯仰角度模式||禁用||低头||抬头||抖动||自定义
+    //Ragebot/-/-/Anti-Aim//Custom Pitch||自定义俯仰角度
+    //Ragebot/-/-/Anti-Aim//Pitch Jitter Range||俯仰角度抖动范围
+    //Ragebot/-/-/Anti-Aim//Yaw||偏航角度模式||偏航角度以此为基准||禁用||基于目标||基于视角||旋转
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Auto Adjust||自动调整
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Offset||偏移角度
     //Ragebot/-/-/Anti-Aim//Yaw/-/Jitter
     //Ragebot/-/-/Anti-Aim//Yaw/-/Range
     //Ragebot/-/-/Anti-Aim//Yaw/-/Spin
