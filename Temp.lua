@@ -3,23 +3,70 @@ Enter = "\n"
 Tab = "\t"
 
 WeaponList = {
-    "Shared",
-    "Zeus",
-    "Pistol",
-    "Heavy Pistol",
-    "Submachine Gun",
-    "Rifle",
-    "Shotgun",
-    "Scout",
-    "Auto Sniper",
-    "Sniper",
-    "Light Machine Gun"
+    ["Shared"] = "共享",
+    ["Zeus"] = "电击枪",
+    ["Pistol"] = "手枪",
+    ["Heavy Pistol"] = "左轮与沙鹰",
+    ["Submachine Gun"] = "冲锋枪",
+    ["Rifle"] = "步枪",
+    ["Shotgun"] = "霰弹枪",
+    ["Scout"] = "鸟狙",
+    ["Auto Sniper"] = "连狙",
+    ["Sniper"] = "大狙",
+    ["Light Machine Gun"] = "机枪"
 }
 
 local WeaponNameSet = {}
-for _, name in ipairs(WeaponList) do
+for name in pairs(WeaponList) do
     WeaponNameSet[name] = true
 end
+
+function DumpGUI()
+    local output = ""
+    local writtenPaths = {}
+    local pathParts = {}
+
+    local function formatPath()
+        local path = pathParts[1]
+        for index = 2, #pathParts do
+            local previous = pathParts[index - 1]
+            local current = pathParts[index]
+            local separator = (previous == "-" or current == "-" or previous == "#" or current == "#") and "/" or "//"
+            path = path .. separator .. current
+        end
+        return path
+    end
+
+    local function traverse(obj)
+        local name = obj:GetName()
+        if name == nil or name == "" then
+            name = "-"
+        elseif WeaponNameSet[name] then
+            name = "#"
+        end
+
+        pathParts[#pathParts + 1] = name
+        local path = formatPath()
+        if not writtenPaths[path] then
+            output = output .. path .. "\n"
+            writtenPaths[path] = true
+        end
+
+        for child in obj:Children() do
+            traverse(child)
+        end
+        pathParts[#pathParts] = nil
+    end
+
+    local root = gui.Reference()
+    for child in root:Children() do
+        traverse(child)
+    end
+
+    return output
+end
+
+file.Write("Dump.txt", DumpGUI())
 
 function NewPrint(...)
     gui.SetValue("misc.log.console", true)
@@ -113,7 +160,7 @@ Configurations//Local||本地
 Configurations//Local/-/Create||创建
 Legitbot||自瞄
 Legitbot//Weapon||武器
-Legitbot/-/-/Shared||共享
+Legitbot/-/-/#
 Legitbot/*/Aiming||常规
 Legitbot/*/Aiming/Enabled||总开关
 Legitbot/*/Aiming/Aim Key||热键
@@ -152,11 +199,6 @@ Triggerbot/*/Main/Auto Fire||自动开火
 Triggerbot/*/Main/Knife Triggerbot||自动刀
 ]=]
 
-    local weaponNames = {}
-    for _, name in ipairs(WeaponList) do
-        weaponNames[name] = true
-    end
-
     local function splitPath(path)
         local parts = {}
         for part in string.gmatch(path .. "/", "(.-)/") do
@@ -180,7 +222,7 @@ Triggerbot/*/Main/Knife Triggerbot||自动刀
         if part == "*" then
             return true
         elseif part == "#" then
-            return weaponNames[name] == true
+            return WeaponNameSet[name] == true
         elseif part == "-" then
             return name == nil or name == ""
         end
@@ -239,15 +281,24 @@ Triggerbot/*/Main/Knife Triggerbot||自动刀
     end
 
     local entries = {}
+    local translateWeaponNames = false
     for line in string.gmatch(TransData, "[^\r\n]+") do
-        local fields = splitFields(line)
-        if #fields >= 2 then
-            entries[#entries + 1] = {
-                path = fields[1],
-                name = fields[2],
-                description = fields[3],
-                options = fields[4] and {unpack(fields, 4)} or nil
-            }
+        local separator = string.find(line, "||", 1, true)
+        local path = separator and string.sub(line, 1, separator - 1) or line
+        if string.find(path, "#", 1, true) then
+            translateWeaponNames = true
+        end
+
+        if separator then
+            local fields = splitFields(line)
+            if fields[2] and fields[2] ~= "" then
+                entries[#entries + 1] = {
+                    path = fields[1],
+                    name = fields[2],
+                    description = fields[3],
+                    options = fields[4] and {unpack(fields, 4)} or nil
+                }
+            end
         end
     end
 
@@ -258,9 +309,32 @@ Triggerbot/*/Main/Knife Triggerbot||自动刀
         end
     end
 
+    local originalWeaponNames = {}
+    if translateWeaponNames then
+        local function translateWeapons(parent)
+            for _, child in ipairs(collectChildren(parent)) do
+                local originalName = child:GetName()
+                local translatedName = WeaponList[originalName]
+                if translatedName then
+                    originalWeaponNames[child] = originalName
+                    child:SetName(translatedName)
+                end
+                translateWeapons(child)
+            end
+        end
+
+        translateWeapons(gui.Reference())
+    end
+
     for _, entry in ipairs(entries) do
         for _, control in ipairs(entry.matches) do
-            control:SetName(entry.name)
+            local name = entry.name
+            if name == "#" then
+                name = WeaponList[originalWeaponNames[control] or control:GetName()] or name
+            end
+            if name ~= "" then
+                control:SetName(name)
+            end
             if entry.description and entry.description ~= "" then
                 control:SetDescription(entry.description)
             end
