@@ -144,6 +144,97 @@ TransData = [=[
     //Triggerbot/-/-/Hitbox/#/Visibility||可见性
     //Triggerbot/-/-/Hitbox/#/Visibility//Auto Wall||穿墙
     //Triggerbot/-/-/Hitbox/#/Visibility//Through Smoke||穿烟
+    //Ragebot
+    //Ragebot//Weapon
+    //Ragebot/-/-/Aiming
+    //Ragebot/-/-/Aiming//Enabled
+    //Ragebot/-/-/Aiming//Fov
+    //Ragebot/-/-/Aiming//Silent Aim
+    //Ragebot/-/-/Aiming//Refine Shot
+    //Ragebot/-/-/Aiming//Target Selection
+    //Ragebot/-/-/Aiming//Backtrack
+    //Ragebot/-/-/Aiming//Extrapolation
+    //Ragebot/-/-/Aiming//Extrapolation/-/Amount
+    //Ragebot/-/-/Aiming//Anti-Spread
+    //Ragebot/-/-/Aiming//Anti-Recoil
+    //Ragebot/-/-/Aiming//Double-Tap
+    //Ragebot/-/-/Aiming//Delay Shot
+    //Ragebot/-/-/Aiming//Delay Shot/-/More Damage
+    //Ragebot/-/-/Aiming//Delay Shot/-/More Accuracy
+    //Ragebot/-/-/Aiming//Delay Shot/-/Ticks
+    //Ragebot/-/-/Anti-Aim
+    //Ragebot/-/-/Anti-Aim//Enabled
+    //Ragebot/-/-/Anti-Aim//Pitch
+    //Ragebot/-/-/Anti-Aim//Custom Pitch
+    //Ragebot/-/-/Anti-Aim//Pitch Jitter Range
+    //Ragebot/-/-/Anti-Aim//Yaw
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Auto Adjust
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Offset
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Jitter
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Range
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Spin
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Speed
+    //Ragebot/-/-/Anti-Aim//Yaw/-/Anti Backstab
+    //Ragebot/-/-/Anti-Aim//Mouse Override
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Sensitivity
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Yaw Base
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Allow Jitter
+    //Ragebot/-/-/Anti-Aim//Mouse Override/-/Key
+    //Ragebot/-/-/Anti-Aim//Mouse Override//Active Color
+    //Ragebot/-/-/Anti-Aim//Mouse Override//Deadzone Color
+    //Ragebot/-/-/Anti-Aim//Suppress Breathing
+    //Ragebot/-/-/Anti-Aim//Silent Actions
+    //Ragebot/-/-/Target
+    //Ragebot/-/-/Target/#
+    //Ragebot/-/-/Target/#/Hitboxes
+    //Ragebot/-/-/Target/#/Hitboxes//Head
+    //Ragebot/-/-/Target/#/Hitboxes//Chest
+    //Ragebot/-/-/Target/#/Hitboxes//Stomach
+    //Ragebot/-/-/Target/#/Hitboxes//Arms
+    //Ragebot/-/-/Target/#/Hitboxes//Legs
+    //Ragebot/-/-/Target/#/Hitboxes//Feet
+    //Ragebot/-/-/Target/#/Multipoint
+    //Ragebot/-/-/Target/#/Multipoint//Head
+    //Ragebot/-/-/Target/#/Multipoint//Chest
+    //Ragebot/-/-/Target/#/Multipoint//Stomach
+    //Ragebot/-/-/Target/#/Multipoint//Arms
+    //Ragebot/-/-/Target/#/Multipoint//Legs
+    //Ragebot/-/-/Target/#/Multipoint//Feet
+    //Ragebot/-/-/Target/#/Minimum Damage
+    //Ragebot/-/-/Target/#/Auto Wall
+    //Ragebot/-/-/Accuracy
+    //Ragebot/-/-/Accuracy/#
+    //Ragebot/-/-/Accuracy/#/Hit Chance
+    //Ragebot/-/-/Accuracy/#/Force Shot
+    //Ragebot/-/-/Accuracy/#/Force Shot/-/Threshold
+    //Ragebot/-/-/Accuracy/#/Auto Stop
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/In Air
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/On Landing
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Between Shots
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Slow Walk
+    //Ragebot/-/-/Accuracy/#/Auto Stop/-/Early
+    //Ragebot/-/-/Accuracy/#/Auto Scope
+    //Ragebot/-/-/Accuracy/#/Auto Scope/-/Unscope
+    //Ragebot/-/-/Accuracy/#/Auto Fire
+    //Ragebot/-/-/Accuracy/#/Auto Fire//Auto Pistol
+    //Ragebot/-/-/Accuracy/#/Auto Fire//Auto Revolver
+    //Ragebot/-/-/Assist
+    //Ragebot/-/-/Assist//Auto Peek
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Shot
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Key Release
+    //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Grenade Throw
+    //Ragebot/-/-/Assist//Auto Peek/-/Jump
+    //Ragebot/-/-/Assist//Auto Peek/-/Distance
+    //Ragebot/-/-/Assist//Auto Peek/-/Allow Movement
+    //Ragebot/-/-/Assist//Auto Peek/-/Key
+    //Ragebot/-/-/Assist//Auto Peek/-/Show indicator
+    //Ragebot/-/-/Assist//Auto Peek/-/Type
+    //Ragebot/-/-/Assist//Auto Peek/-/Maintain Origin
+    //Ragebot/-/-/Assist//Auto Peek//Active Color
+    //Ragebot/-/-/Assist//Auto Peek//Inactive Color
+    //Ragebot/-/-/Assist//Duck Peek Assist
+    //Ragebot/-/-/Assist//Knifebot
 ]=]
 
 local function splitPath(path)
