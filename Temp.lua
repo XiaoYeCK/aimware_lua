@@ -225,7 +225,7 @@ TransData = [=[
     //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Shot||射击后
     //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Key Release||松开热键
     //Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Grenade Throw||投掷手雷后
-    //Ragebot/-/-/Assist//Auto Peek/-/Jump||跳跃
+    //Ragebot/-/-/Assist//Auto Peek/-/Jump||跳跃时机||||禁用||总是||静止时
     //Ragebot/-/-/Assist//Auto Peek/-/Distance||距离
     //Ragebot/-/-/Assist//Auto Peek/-/Allow Movement||允许中断
     //Ragebot/-/-/Assist//Auto Peek/-/Key||热键
@@ -237,223 +237,450 @@ TransData = [=[
     //Ragebot/-/-/Assist//Duck Peek Assist||蹲起Peek辅助
     //Ragebot/-/-/Assist//Knifebot||自动刀||自动刀模式, 不受总开关影响||关闭||重击||仅背刺||快速
 
-    //Visuals
-    //Visuals//Team
-    //Visuals//Team//Players
-    //Visuals//Team//Players//Overlay
-    //Visuals//Team//Players//Overlay//Box
-    //Visuals//Team//Players//Overlay//Box//Style
-    //Visuals//Team//Players//Overlay//Box//Precision
-    //Visuals//Team//Players//Overlay//Box//Color
-    //Visuals//Team//Players//Overlay//Name
-    //Visuals//Team//Players//Overlay//Name//Color
-    //Visuals//Team//Players//Overlay//Ammo
-    //Visuals//Team//Players//Overlay//Ammo//Ammo Full Color
-    //Visuals//Team//Players//Overlay//Ammo//Ammo Empty Color
-    //Visuals//Team//Players//Overlay//Ammo//Glow
-    //Visuals//Team//Players//Overlay//Shot Timer
-    //Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Full Color
-    //Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Empty Color
-    //Visuals//Team//Players//Overlay//Shot Timer//Glow
-    //Visuals//Team//Players//Overlay//Health
-    //Visuals//Team//Players//Overlay//Health//Health Bar
-    //Visuals//Team//Players//Overlay//Health//Health Bar//Health Max Color
-    //Visuals//Team//Players//Overlay//Health//Health Bar//Health Low Color
-    //Visuals//Team//Players//Overlay//Health//Health Number
-    //Visuals//Team//Players//Overlay//Health//Glow
-    //Visuals//Team//Players//Overlay//Skeleton
-    //Visuals//Team//Players//Overlay//Skeleton//Color
-    //Visuals//Team//Players//Overlay//Armor
-    //Visuals//Team//Players//Overlay//Armor//Color
-    //Visuals//Team//Players//Overlay//Money
-    //Visuals//Team//Players//Overlay//Money//Color
-    //Visuals//Team//Players//Overlay//Ping
-    //Visuals//Team//Players//Overlay//Ping//Color
-    //Visuals//Team//Players//Overlay//Flags
-    //Visuals//Team//Players//Overlay//Flags//Defusing
-    //Visuals//Team//Players//Overlay//Flags//Planting
-    //Visuals//Team//Players//Overlay//Flags//Scoped
-    //Visuals//Team//Players//Overlay//Flags//Reloading
-    //Visuals//Team//Players//Overlay//Flags//Pin Pulled
-    //Visuals//Team//Players//Overlay//Flags//Flashed
-    //Visuals//Team//Players//Overlay//Flags//Has Defuser
-    //Visuals//Team//Players//Overlay//Flags//Has C4
-    //Visuals//Team//Players//Overlay//Flags//Sim Priority
-    //Visuals//Team//Players//Overlay//Weapon
-    //Visuals//Team//Players//Overlay//Weapon//Style
-    //Visuals//Team//Players//Overlay//Weapon//Filter
-    //Visuals//Team//Players//Overlay//Weapon//Filter//Active
-    //Visuals//Team//Players//Overlay//Weapon//Filter//Inventory
-    //Visuals//Team//Players//Overlay//Weapon//Filter//Nades
-    //Visuals//Team//Players//Overlay//Weapon//Color
-    //Visuals//Team//Players//Overlay//Weapon//Important Color
-    //Visuals//Team//Players//Overlay//Barrel
-    //Visuals//Team//Players//Overlay//Barrel//Start
-    //Visuals//Team//Players//Overlay//Barrel//End
-    //Visuals//Team//Players//Chams
-    //Visuals//Team//Players//Chams//Model Visible
-    //Visuals//Team//Players//Chams//Model Occluded
-    //Visuals//Team//Players//Chams//Attachment Visible
-    //Visuals//Team//Players//Chams//Attachment Occluded
-    //Visuals//Team//Players//Chams//Ragdoll Visible
-    //Visuals//Team//Players//Chams//Ragdoll Occluded
-    //Visuals//Team//Players//Chams//Glow
-    //Visuals//Enemy
-    //Visuals//Enemy//Players
-    //Visuals//Enemy//Players//Overlay
-    //Visuals//Enemy//Players//Overlay//Box
-    //Visuals//Enemy//Players//Overlay//Box//Style
-    //Visuals//Enemy//Players//Overlay//Box//Precision
-    //Visuals//Enemy//Players//Overlay//Box//Color
-    //Visuals//Enemy//Players//Overlay//Name
-    //Visuals//Enemy//Players//Overlay//Name//Color
-    //Visuals//Enemy//Players//Overlay//Ammo
-    //Visuals//Enemy//Players//Overlay//Ammo//Ammo Full Color
-    //Visuals//Enemy//Players//Overlay//Ammo//Ammo Empty Color
-    //Visuals//Enemy//Players//Overlay//Ammo//Glow
-    //Visuals//Enemy//Players//Overlay//Shot Timer
-    //Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Full Color
-    //Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Empty Color
-    //Visuals//Enemy//Players//Overlay//Shot Timer//Glow
-    //Visuals//Enemy//Players//Overlay//Health
-    //Visuals//Enemy//Players//Overlay//Health//Health Bar
-    //Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Max Color
-    //Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Low Color
-    //Visuals//Enemy//Players//Overlay//Health//Health Number
-    //Visuals//Enemy//Players//Overlay//Health//Glow
-    //Visuals//Enemy//Players//Overlay//Skeleton
-    //Visuals//Enemy//Players//Overlay//Skeleton//Color
-    //Visuals//Enemy//Players//Overlay//Armor
-    //Visuals//Enemy//Players//Overlay//Armor//Color
-    //Visuals//Enemy//Players//Overlay//Money
-    //Visuals//Enemy//Players//Overlay//Money//Color
-    //Visuals//Enemy//Players//Overlay//Ping
-    //Visuals//Enemy//Players//Overlay//Ping//Color
-    //Visuals//Enemy//Players//Overlay//Flags
-    //Visuals//Enemy//Players//Overlay//Flags//Defusing
-    //Visuals//Enemy//Players//Overlay//Flags//Planting
-    //Visuals//Enemy//Players//Overlay//Flags//Scoped
-    //Visuals//Enemy//Players//Overlay//Flags//Reloading
-    //Visuals//Enemy//Players//Overlay//Flags//Pin Pulled
-    //Visuals//Enemy//Players//Overlay//Flags//Flashed
-    //Visuals//Enemy//Players//Overlay//Flags//Has Defuser
-    //Visuals//Enemy//Players//Overlay//Flags//Has C4
-    //Visuals//Enemy//Players//Overlay//Flags//Sim Priority
-    //Visuals//Enemy//Players//Overlay//Weapon
-    //Visuals//Enemy//Players//Overlay//Weapon//Style
-    //Visuals//Enemy//Players//Overlay//Weapon//Filter
-    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Active
-    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Inventory
-    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Nades
-    //Visuals//Enemy//Players//Overlay//Weapon//Color
-    //Visuals//Enemy//Players//Overlay//Weapon//Important Color
-    //Visuals//Enemy//Players//Overlay//Barrel
-    //Visuals//Enemy//Players//Overlay//Barrel//Start
-    //Visuals//Enemy//Players//Overlay//Barrel//End
-    //Visuals//Enemy//Players//Chams
-    //Visuals//Enemy//Players//Chams//Model Visible
-    //Visuals//Enemy//Players//Chams//Model Occluded
-    //Visuals//Enemy//Players//Chams//Attachment Visible
-    //Visuals//Enemy//Players//Chams//Attachment Occluded
-    //Visuals//Enemy//Players//Chams//Ragdoll Visible
-    //Visuals//Enemy//Players//Chams//Ragdoll Occluded
-    //Visuals//Enemy//Players//Chams//Backtrack Visible
-    //Visuals//Enemy//Players//Chams//Backtrack Occluded
-    //Visuals//Enemy//Players//Chams//Shot Visible
-    //Visuals//Enemy//Players//Chams//Shot Occluded
-    //Visuals//Enemy//Players//Chams//Glow
-    //Visuals//Local
-    //Visuals//Local//Players
-    //Visuals//Local//Players//Overlay
-    //Visuals//Local//Players//Overlay//Box
-    //Visuals//Local//Players//Overlay//Box//Style
-    //Visuals//Local//Players//Overlay//Box//Precision
-    //Visuals//Local//Players//Overlay//Box//Color
-    //Visuals//Local//Players//Overlay//Name
-    //Visuals//Local//Players//Overlay//Name//Color
-    //Visuals//Local//Players//Overlay//Ammo
-    //Visuals//Local//Players//Overlay//Ammo//Ammo Full Color
-    //Visuals//Local//Players//Overlay//Ammo//Ammo Empty Color
-    //Visuals//Local//Players//Overlay//Ammo//Glow
-    //Visuals//Local//Players//Overlay//Shot Timer
-    //Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Full Color
-    //Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Empty Color
-    //Visuals//Local//Players//Overlay//Shot Timer//Glow
-    //Visuals//Local//Players//Overlay//Health
-    //Visuals//Local//Players//Overlay//Health//Health Bar
-    //Visuals//Local//Players//Overlay//Health//Health Bar//Health Max Color
-    //Visuals//Local//Players//Overlay//Health//Health Bar//Health Low Color
-    //Visuals//Local//Players//Overlay//Health//Health Number
-    //Visuals//Local//Players//Overlay//Health//Glow
-    //Visuals//Local//Players//Overlay//Skeleton
-    //Visuals//Local//Players//Overlay//Skeleton//Color
-    //Visuals//Local//Players//Overlay//Armor
-    //Visuals//Local//Players//Overlay//Armor//Color
-    //Visuals//Local//Players//Overlay//Money
-    //Visuals//Local//Players//Overlay//Money//Color
-    //Visuals//Local//Players//Overlay//Ping
-    //Visuals//Local//Players//Overlay//Ping//Color
-    //Visuals//Local//Players//Overlay//Flags
-    //Visuals//Local//Players//Overlay//Flags//Defusing
-    //Visuals//Local//Players//Overlay//Flags//Planting
-    //Visuals//Local//Players//Overlay//Flags//Scoped
-    //Visuals//Local//Players//Overlay//Flags//Reloading
-    //Visuals//Local//Players//Overlay//Flags//Pin Pulled
-    //Visuals//Local//Players//Overlay//Flags//Flashed
-    //Visuals//Local//Players//Overlay//Flags//Has Defuser
-    //Visuals//Local//Players//Overlay//Flags//Has C4
-    //Visuals//Local//Players//Overlay//Flags//Sim Priority
-    //Visuals//Local//Players//Overlay//Weapon
-    //Visuals//Local//Players//Overlay//Weapon//Style
-    //Visuals//Local//Players//Overlay//Weapon//Filter
-    //Visuals//Local//Players//Overlay//Weapon//Filter//Active
-    //Visuals//Local//Players//Overlay//Weapon//Filter//Inventory
-    //Visuals//Local//Players//Overlay//Weapon//Filter//Nades
-    //Visuals//Local//Players//Overlay//Weapon//Color
-    //Visuals//Local//Players//Overlay//Weapon//Important Color
-    //Visuals//Local//Players//Overlay//Barrel
-    //Visuals//Local//Players//Overlay//Barrel//Start
-    //Visuals//Local//Players//Overlay//Barrel//End
-    //Visuals//Local//Players//Chams
-    //Visuals//Local//Players//Chams//Model Visible
-    //Visuals//Local//Players//Chams//Model Occluded
-    //Visuals//Local//Players//Chams//Attachment Visible
-    //Visuals//Local//Players//Chams//Attachment Occluded
-    //Visuals//Local//Players//Chams//Weapon Visible
-    //Visuals//Local//Players//Chams//Weapon Occluded
-    //Visuals//Local//Players//Chams//Arms Visible
-    //Visuals//Local//Players//Chams//Arms Occluded
-    //Visuals//Weapon
-    //Visuals//Weapon//Weapons
-    //Visuals//Weapon//Weapons//Overlay
-    //Visuals//Weapon//Weapons//Overlay//Box
-    //Visuals//Weapon//Weapons//Overlay//Box//Style
-    //Visuals//Weapon//Weapons//Overlay//Box//Precision
-    //Visuals//Weapon//Weapons//Overlay//Box//Color
-    //Visuals//Weapon//Weapons//Overlay//Name
-    //Visuals//Weapon//Weapons//Overlay//Name//Style
-    //Visuals//Weapon//Weapons//Overlay//Name//Color
-    //Visuals//Weapon//Weapons//Overlay//Nades
-    //Visuals//Weapon//Weapons//Overlay//Nades//Name
-    //Visuals//Weapon//Weapons//Overlay//Nades//Icon
-    //Visuals//Weapon//Weapons//Overlay//Nades//Detonate Timer
-    //Visuals//Weapon//Weapons//Overlay//Ammo
-    //Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Full Color
-    //Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Empty Color
-    //Visuals//Weapon//Weapons//Overlay//Ammo//Glow
-    //Visuals//Weapon//Weapons//Overlay//C4 Timer
-    //Visuals//Weapon//Weapons//Overlay//Defuser
-    //Visuals//Weapon//Weapons//Chams
-    //Visuals//Weapon//Weapons//Chams//ESP
-    //Visuals//Weapon//Weapons//Chams//ESP//Box
-    //Visuals//Weapon//Weapons//Chams//ESP//Ammo
-    //Visuals//Weapon//Weapons//Chams//ESP//Name
-    //Visuals//Weapon//Weapons//Chams//ESP//Nades
-    //Visuals//Weapon//Weapons//Chams//ESP//C4 Timer
-    //Visuals//Weapon//Weapons//Chams//ESP//Defuser
-    //Visuals//Weapon//Weapons//Chams//Chams Visible
-    //Visuals//Weapon//Weapons//Chams//Chams Occluded
-    //Visuals//Weapon//Weapons//Chams//Glow
+    //Visuals||视觉
+    //Visuals//Team||队友
+    //Visuals//Team//Players||玩家
+    //Visuals//Team//Players//Overlay||叠加显示
+    //Visuals//Team//Players//Overlay//Box||方框
+    //Visuals//Team//Players//Overlay//Box//Style||样式
+    //Visuals//Team//Players//Overlay//Box//Precision||精度
+    //Visuals//Team//Players//Overlay//Box//Color||颜色
+    //Visuals//Team//Players//Overlay//Name||名称
+    //Visuals//Team//Players//Overlay//Name//Color||颜色
+    //Visuals//Team//Players//Overlay//Ammo||弹药
+    //Visuals//Team//Players//Overlay//Ammo//Ammo Full Color||满弹匣颜色
+    //Visuals//Team//Players//Overlay//Ammo//Ammo Empty Color||空弹匣颜色
+    //Visuals//Team//Players//Overlay//Ammo//Glow||发光
+    //Visuals//Team//Players//Overlay//Shot Timer||射击计时条
+    //Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Full Color||计时条满时颜色
+    //Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Empty Color||计时条空时颜色
+    //Visuals//Team//Players//Overlay//Shot Timer//Glow||发光
+    //Visuals//Team//Players//Overlay//Health||生命值
+    //Visuals//Team//Players//Overlay//Health//Health Bar||血条
+    //Visuals//Team//Players//Overlay//Health//Health Bar//Health Max Color||满血颜色
+    //Visuals//Team//Players//Overlay//Health//Health Bar//Health Low Color||低血量颜色
+    //Visuals//Team//Players//Overlay//Health//Health Number||血量数值
+    //Visuals//Team//Players//Overlay//Health//Glow||发光
+    //Visuals//Team//Players//Overlay//Skeleton||骨骼
+    //Visuals//Team//Players//Overlay//Skeleton//Color||颜色
+    //Visuals//Team//Players//Overlay//Armor||护甲
+    //Visuals//Team//Players//Overlay//Armor//Color||颜色
+    //Visuals//Team//Players//Overlay//Money||金钱
+    //Visuals//Team//Players//Overlay//Money//Color||颜色
+    //Visuals//Team//Players//Overlay//Ping||网络延迟
+    //Visuals//Team//Players//Overlay//Ping//Color||颜色
+    //Visuals//Team//Players//Overlay//Flags||状态标记
+    //Visuals//Team//Players//Overlay//Flags//Defusing||正在拆弹
+    //Visuals//Team//Players//Overlay//Flags//Planting||正在安放炸弹
+    //Visuals//Team//Players//Overlay//Flags//Scoped||已开镜
+    //Visuals//Team//Players//Overlay//Flags//Reloading||正在换弹
+    //Visuals//Team//Players//Overlay//Flags//Pin Pulled||已拔出保险销
+    //Visuals//Team//Players//Overlay//Flags//Flashed||致盲中
+    //Visuals//Team//Players//Overlay//Flags//Has Defuser||携带拆弹器
+    //Visuals//Team//Players//Overlay//Flags//Has C4||携带 C4
+    //Visuals//Team//Players//Overlay//Flags//Sim Priority||模拟优先级
+    //Visuals//Team//Players//Overlay//Weapon||武器
+    //Visuals//Team//Players//Overlay//Weapon//Style||样式
+    //Visuals//Team//Players//Overlay//Weapon//Filter||筛选
+    //Visuals//Team//Players//Overlay//Weapon//Filter//Active||当前武器
+    //Visuals//Team//Players//Overlay//Weapon//Filter//Inventory||携带的武器
+    //Visuals//Team//Players//Overlay//Weapon//Filter//Nades||投掷物
+    //Visuals//Team//Players//Overlay//Weapon//Color||颜色
+    //Visuals//Team//Players//Overlay//Weapon//Important Color||重要武器颜色
+    //Visuals//Team//Players//Overlay//Barrel||枪口指向线
+    //Visuals//Team//Players//Overlay//Barrel//Start||起点
+    //Visuals//Team//Players//Overlay//Barrel//End||终点
+    //Visuals//Team//Players//Chams||模型着色
+    //Visuals//Team//Players//Chams//Model Visible||模型（可见）
+    //Visuals//Team//Players//Chams//Model Occluded||模型（被遮挡）
+    //Visuals//Team//Players//Chams//Attachment Visible||附件（可见）
+    //Visuals//Team//Players//Chams//Attachment Occluded||附件（被遮挡）
+    //Visuals//Team//Players//Chams//Ragdoll Visible||尸体模型（可见）
+    //Visuals//Team//Players//Chams//Ragdoll Occluded||尸体模型（被遮挡）
+    //Visuals//Team//Players//Chams//Glow||发光
+    //Visuals//Enemy||敌人
+    //Visuals//Enemy//Players||玩家
+    //Visuals//Enemy//Players//Overlay||叠加显示
+    //Visuals//Enemy//Players//Overlay//Box||方框
+    //Visuals//Enemy//Players//Overlay//Box//Style||样式
+    //Visuals//Enemy//Players//Overlay//Box//Precision||精度
+    //Visuals//Enemy//Players//Overlay//Box//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Name||名称
+    //Visuals//Enemy//Players//Overlay//Name//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Ammo||弹药
+    //Visuals//Enemy//Players//Overlay//Ammo//Ammo Full Color||满弹匣颜色
+    //Visuals//Enemy//Players//Overlay//Ammo//Ammo Empty Color||空弹匣颜色
+    //Visuals//Enemy//Players//Overlay//Ammo//Glow||发光
+    //Visuals//Enemy//Players//Overlay//Shot Timer||射击计时条
+    //Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Full Color||计时条满时颜色
+    //Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Empty Color||计时条空时颜色
+    //Visuals//Enemy//Players//Overlay//Shot Timer//Glow||发光
+    //Visuals//Enemy//Players//Overlay//Health||生命值
+    //Visuals//Enemy//Players//Overlay//Health//Health Bar||血条
+    //Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Max Color||满血颜色
+    //Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Low Color||低血量颜色
+    //Visuals//Enemy//Players//Overlay//Health//Health Number||血量数值
+    //Visuals//Enemy//Players//Overlay//Health//Glow||发光
+    //Visuals//Enemy//Players//Overlay//Skeleton||骨骼
+    //Visuals//Enemy//Players//Overlay//Skeleton//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Armor||护甲
+    //Visuals//Enemy//Players//Overlay//Armor//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Money||金钱
+    //Visuals//Enemy//Players//Overlay//Money//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Ping||网络延迟
+    //Visuals//Enemy//Players//Overlay//Ping//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Flags||状态标记
+    //Visuals//Enemy//Players//Overlay//Flags//Defusing||正在拆弹
+    //Visuals//Enemy//Players//Overlay//Flags//Planting||正在安放炸弹
+    //Visuals//Enemy//Players//Overlay//Flags//Scoped||已开镜
+    //Visuals//Enemy//Players//Overlay//Flags//Reloading||正在换弹
+    //Visuals//Enemy//Players//Overlay//Flags//Pin Pulled||已拔出保险销
+    //Visuals//Enemy//Players//Overlay//Flags//Flashed||致盲中
+    //Visuals//Enemy//Players//Overlay//Flags//Has Defuser||携带拆弹器
+    //Visuals//Enemy//Players//Overlay//Flags//Has C4||携带 C4
+    //Visuals//Enemy//Players//Overlay//Flags//Sim Priority||模拟优先级
+    //Visuals//Enemy//Players//Overlay//Weapon||武器
+    //Visuals//Enemy//Players//Overlay//Weapon//Style||样式
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter||筛选
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Active||当前武器
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Inventory||携带的武器
+    //Visuals//Enemy//Players//Overlay//Weapon//Filter//Nades||投掷物
+    //Visuals//Enemy//Players//Overlay//Weapon//Color||颜色
+    //Visuals//Enemy//Players//Overlay//Weapon//Important Color||重要武器颜色
+    //Visuals//Enemy//Players//Overlay//Barrel||枪口指向线
+    //Visuals//Enemy//Players//Overlay//Barrel//Start||起点
+    //Visuals//Enemy//Players//Overlay//Barrel//End||终点
+    //Visuals//Enemy//Players//Chams||模型着色
+    //Visuals//Enemy//Players//Chams//Model Visible||模型（可见）
+    //Visuals//Enemy//Players//Chams//Model Occluded||模型（被遮挡）
+    //Visuals//Enemy//Players//Chams//Attachment Visible||附件（可见）
+    //Visuals//Enemy//Players//Chams//Attachment Occluded||附件（被遮挡）
+    //Visuals//Enemy//Players//Chams//Ragdoll Visible||尸体模型（可见）
+    //Visuals//Enemy//Players//Chams//Ragdoll Occluded||尸体模型（被遮挡）
+    //Visuals//Enemy//Players//Chams//Backtrack Visible||回溯模型（可见）
+    //Visuals//Enemy//Players//Chams//Backtrack Occluded||回溯模型（被遮挡）
+    //Visuals//Enemy//Players//Chams//Shot Visible||开火瞬间模型（可见）
+    //Visuals//Enemy//Players//Chams//Shot Occluded||开火瞬间模型（被遮挡）
+    //Visuals//Enemy//Players//Chams//Glow||发光
+    //Visuals//Local||自身
+    //Visuals//Local//Players||玩家
+    //Visuals//Local//Players//Overlay||叠加显示
+    //Visuals//Local//Players//Overlay//Box||方框
+    //Visuals//Local//Players//Overlay//Box//Style||样式
+    //Visuals//Local//Players//Overlay//Box//Precision||精度
+    //Visuals//Local//Players//Overlay//Box//Color||颜色
+    //Visuals//Local//Players//Overlay//Name||名称
+    //Visuals//Local//Players//Overlay//Name//Color||颜色
+    //Visuals//Local//Players//Overlay//Ammo||弹药
+    //Visuals//Local//Players//Overlay//Ammo//Ammo Full Color||满弹匣颜色
+    //Visuals//Local//Players//Overlay//Ammo//Ammo Empty Color||空弹匣颜色
+    //Visuals//Local//Players//Overlay//Ammo//Glow||发光
+    //Visuals//Local//Players//Overlay//Shot Timer||射击计时条
+    //Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Full Color||计时条满时颜色
+    //Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Empty Color||计时条空时颜色
+    //Visuals//Local//Players//Overlay//Shot Timer//Glow||发光
+    //Visuals//Local//Players//Overlay//Health||生命值
+    //Visuals//Local//Players//Overlay//Health//Health Bar||血条
+    //Visuals//Local//Players//Overlay//Health//Health Bar//Health Max Color||满血颜色
+    //Visuals//Local//Players//Overlay//Health//Health Bar//Health Low Color||低血量颜色
+    //Visuals//Local//Players//Overlay//Health//Health Number||血量数值
+    //Visuals//Local//Players//Overlay//Health//Glow||发光
+    //Visuals//Local//Players//Overlay//Skeleton||骨骼
+    //Visuals//Local//Players//Overlay//Skeleton//Color||颜色
+    //Visuals//Local//Players//Overlay//Armor||护甲
+    //Visuals//Local//Players//Overlay//Armor//Color||颜色
+    //Visuals//Local//Players//Overlay//Money||金钱
+    //Visuals//Local//Players//Overlay//Money//Color||颜色
+    //Visuals//Local//Players//Overlay//Ping||网络延迟
+    //Visuals//Local//Players//Overlay//Ping//Color||颜色
+    //Visuals//Local//Players//Overlay//Flags||状态标记
+    //Visuals//Local//Players//Overlay//Flags//Defusing||正在拆弹
+    //Visuals//Local//Players//Overlay//Flags//Planting||正在安放炸弹
+    //Visuals//Local//Players//Overlay//Flags//Scoped||已开镜
+    //Visuals//Local//Players//Overlay//Flags//Reloading||正在换弹
+    //Visuals//Local//Players//Overlay//Flags//Pin Pulled||已拔出保险销
+    //Visuals//Local//Players//Overlay//Flags//Flashed||致盲中
+    //Visuals//Local//Players//Overlay//Flags//Has Defuser||携带拆弹器
+    //Visuals//Local//Players//Overlay//Flags//Has C4||携带 C4
+    //Visuals//Local//Players//Overlay//Flags//Sim Priority||模拟优先级
+    //Visuals//Local//Players//Overlay//Weapon||武器
+    //Visuals//Local//Players//Overlay//Weapon//Style||样式
+    //Visuals//Local//Players//Overlay//Weapon//Filter||筛选
+    //Visuals//Local//Players//Overlay//Weapon//Filter//Active||当前武器
+    //Visuals//Local//Players//Overlay//Weapon//Filter//Inventory||携带的武器
+    //Visuals//Local//Players//Overlay//Weapon//Filter//Nades||投掷物
+    //Visuals//Local//Players//Overlay//Weapon//Color||颜色
+    //Visuals//Local//Players//Overlay//Weapon//Important Color||重要武器颜色
+    //Visuals//Local//Players//Overlay//Barrel||枪口指向线
+    //Visuals//Local//Players//Overlay//Barrel//Start||起点
+    //Visuals//Local//Players//Overlay//Barrel//End||终点
+    //Visuals//Local//Players//Chams||模型着色
+    //Visuals//Local//Players//Chams//Model Visible||模型（可见）
+    //Visuals//Local//Players//Chams//Model Occluded||模型（被遮挡）
+    //Visuals//Local//Players//Chams//Attachment Visible||附件（可见）
+    //Visuals//Local//Players//Chams//Attachment Occluded||附件（被遮挡）
+    //Visuals//Local//Players//Chams//Weapon Visible||武器（可见）
+    //Visuals//Local//Players//Chams//Weapon Occluded||武器（被遮挡）
+    //Visuals//Local//Players//Chams//Arms Visible||手臂（可见）
+    //Visuals//Local//Players//Chams//Arms Occluded||手臂（被遮挡）
+    //Visuals//Weapon||武器
+    //Visuals//Weapon//Weapons||武器
+    //Visuals//Weapon//Weapons//Overlay||叠加显示
+    //Visuals//Weapon//Weapons//Overlay//Box||方框
+    //Visuals//Weapon//Weapons//Overlay//Box//Style||样式
+    //Visuals//Weapon//Weapons//Overlay//Box//Precision||精度
+    //Visuals//Weapon//Weapons//Overlay//Box//Color||颜色
+    //Visuals//Weapon//Weapons//Overlay//Name||名称
+    //Visuals//Weapon//Weapons//Overlay//Name//Style||样式
+    //Visuals//Weapon//Weapons//Overlay//Name//Color||颜色
+    //Visuals//Weapon//Weapons//Overlay//Nades||投掷物
+    //Visuals//Weapon//Weapons//Overlay//Nades//Name||名称
+    //Visuals//Weapon//Weapons//Overlay//Nades//Icon||图标
+    //Visuals//Weapon//Weapons//Overlay//Nades//Detonate Timer||引爆倒计时
+    //Visuals//Weapon//Weapons//Overlay//Ammo||弹药
+    //Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Full Color||满弹匣颜色
+    //Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Empty Color||空弹匣颜色
+    //Visuals//Weapon//Weapons//Overlay//Ammo//Glow||发光
+    //Visuals//Weapon//Weapons//Overlay//C4 Timer||C4 爆炸倒计时
+    //Visuals//Weapon//Weapons//Overlay//Defuser||拆弹器
+    //Visuals//Weapon//Weapons//Chams||模型着色
+    //Visuals//Weapon//Weapons//Chams//ESP||透视
+    //Visuals//Weapon//Weapons//Chams//ESP//Box||方框
+    //Visuals//Weapon//Weapons//Chams//ESP//Ammo||弹药
+    //Visuals//Weapon//Weapons//Chams//ESP//Name||名称
+    //Visuals//Weapon//Weapons//Chams//ESP//Nades||投掷物
+    //Visuals//Weapon//Weapons//Chams//ESP//C4 Timer||C4 爆炸倒计时
+    //Visuals//Weapon//Weapons//Chams//ESP//Defuser||拆弹器
+    //Visuals//Weapon//Weapons//Chams//Chams Visible||模型着色（可见）
+    //Visuals//Weapon//Weapons//Chams//Chams Occluded||模型着色（被遮挡）
+    //Visuals//Weapon//Weapons//Chams//Glow||发光
+
+    //World||场景
+    //World/-/-/Camera||镜头
+    //World/-/-/Camera//Third Person||第三人称
+    //World/-/-/Camera//Third Person/-/Distance||镜头距离
+    //World/-/-/Camera//Third Person/-/Remove Local Team ID||隐藏自身队伍标识
+    //World/-/-/Camera//View Override||自定义视角
+    //World/-/-/Camera//View Override/-/View FOV||视野角度
+    //World/-/-/Camera//View Override/-/Override Aspect Ratio||自定义宽高比
+    //World/-/-/Camera//View Override/-/Aspect Ratio||宽高比
+    //World/-/-/Camera//Viewmodel Override||自定义第一人称模型
+    //World/-/-/Camera//Viewmodel Override/-/Viewmodel FOV||第一人称模型视野角度
+    //World/-/-/Camera//Viewmodel Override/-/X||X 轴偏移
+    //World/-/-/Camera//Viewmodel Override/-/Y||Y 轴偏移
+    //World/-/-/Camera//Viewmodel Override/-/Z||Z 轴偏移
+    //World/-/-/Camera//Viewmodel Override/-/Pitch||俯仰角
+    //World/-/-/Camera//Viewmodel Override/-/Yaw||偏航角
+    //World/-/-/Camera//Viewmodel Override/-/Roll||滚转角
+    //World/-/-/Camera//Scope Override||自定义瞄准镜
+    //World/-/-/Camera//Scope Override/-/Type||类型
+    //World/-/-/Camera//Scope Override/-/1x Zoom||1 倍变焦
+    //World/-/-/Camera//Scope Override/-/2x Zoom||2 倍变焦
+    //World/-/-/Camera//Scope Override/-/Show Viewmodel||显示第一人称模型
+    //World/-/-/Camera//Scope Override/-/Instant Zoom||瞬间开镜
+    //World/-/-/Camera//Scope Override/-/Show Crosshair||显示准星
+    //World/-/-/Camera//Scope Override/-/Gap||准星间距
+    //World/-/-/Camera//Scope Override/-/Spread Scale||散布缩放比例
+    //World/-/-/Camera//Scope Override/-/Thickness||线条粗细
+    //World/-/-/Camera//Scope Override/-/Length||线条长度
+    //World/-/-/Camera//Scope Override/-/Glow||发光
+    //World/-/-/Helper||辅助
+    //World/-/-/Helper//Wallbang Info||穿墙信息
+    //World/-/-/Helper//Wallbang Info//Damage||伤害
+    //World/-/-/Helper//Wallbang Info//Circle||圆圈
+    //World/-/-/Helper//Wallbang Info//Crosshair||准星
+    //World/-/-/Helper//Out Of View||屏外提示
+    //World/-/-/Helper//Out Of View/-/Scale||缩放比例
+    //World/-/-/Helper//Out Of View/-/Glow||发光
+    //World/-/-/Helper//ESP Animation Options||透视动画设置
+    //World/-/-/Helper//ESP Animation Options//Fading||淡入淡出
+    //World/-/-/Helper//ESP Animation Options//Easing||缓动
+    //World/-/-/Helper//Molotov Radius||燃烧瓶作用半径
+    //World/-/-/Helper//Smoke Radius||烟雾弹作用半径
+    //World/-/-/Helper//Grenade Prediction||投掷物轨迹预测
+    //World/-/-/Helper//Grenade Prediction//Local||自身
+    //World/-/-/Helper//Grenade Prediction//Friendly||队友
+    //World/-/-/Helper//Grenade Prediction//Enemy||敌人
+    //World/-/-/Helper//Grenade Warning||投掷物预警
+    //World/-/-/Helper//Bullet Impacts||子弹落点
+    //World/-/-/Helper//Bullet Impacts/-/Client Color||客户端颜色
+    //World/-/-/Helper//Bullet Impacts/-/Server Color||服务器颜色
+    //World/-/-/Helper//Bullet Impacts/-/Size||大小
+    //World/-/-/Helper//Bullet Impacts/-/Duration||持续时间
+    //World/-/-/Helper//Bullet Tracers||子弹轨迹
+    //World/-/-/Helper//Bullet Tracers//Local||自身
+    //World/-/-/Helper//Bullet Tracers//Friendly||队友
+    //World/-/-/Helper//Bullet Tracers//Enemy||敌人
+    //World/-/-/Helper//Hit Effect||命中特效
+    //World/-/-/Helper//Hit Effect//Damage||伤害
+    //World/-/-/Helper//Hit Effect//Marker||命中标记
+    //World/-/-/Helper//Hit Effect//Sound||命中音效
+    //World/-/-/Helper//Kill Effect||击杀特效
+    //World/-/-/Helper//Kill Effect/-/Primary Color||主色
+    //World/-/-/Helper//Kill Effect/-/Secondary Color||辅助色
+    //World/-/-/Helper//Kill Effect/-/Intensity||强度
+    //World/-/-/Helper//Kill Effect/-/Dissolve||溶解效果
+    //World/-/-/Helper//Indicators||指示器
+    //World/-/-/Helper//Indicators//Double-Tap||双发连射
+    //World/-/-/Helper//Indicators//Anti Spread||消除散布
+    //World/-/-/Helper//Indicators//Min Damage||最低伤害
+    //World/-/-/Helper//Indicators//Secure Mode||安全模式
+    //World/-/-/Ambience||环境
+    //World/-/-/Ambience//Weather||天气
+    //World/-/-/Ambience//Weather/-/Color Override||自定义颜色
+    //World/-/-/Ambience//Weather/-/Intensity||强度
+    //World/-/-/Ambience//Weather/-/Glow||发光
+    //World/-/-/Ambience//Weather/-/Lightning||闪电
+    //World/-/-/Ambience//Skybox||天空盒
+    //World/-/-/Ambience//Sky Color||天空颜色
+    //World/-/-/Ambience//World Color||场景颜色
+    //World/-/-/Ambience//Wall Alpha||墙体不透明度
+    //World/-/-/Ambience//Light Color||光照颜色
+    //World/-/-/Ambience//Fog Override||自定义雾效
+    //World/-/-/Ambience//Fog Override/-/Distance||雾效距离
+    //World/-/-/Ambience//Fog Override/-/Exponent||雾效指数
+    //World/-/-/Ambience//Override Exposure||自定义曝光
+    //World/-/-/Ambience//Override Exposure/-/Exposure||曝光度
+    //World/-/-/Ambience//Override Bloom||自定义辉光
+    //World/-/-/Ambience//Override Bloom/-/Strength||强度
+    //World/-/-/Ambience//Override Bloom/-/Sensitivity||灵敏度
+    //World/-/-/Ambience//Override Bloom/-/Radius||半径
+    //World/-/-/Ambience//Override Bloom/-/Dimming||调暗程度
+    //World/-/-/Ambience//Override Color Correction||自定义色彩校正
+    //World/-/-/Ambience//Override Color Correction/-/Contrast||对比度
+    //World/-/-/Ambience//Override Color Correction/-/Highlights||高光
+    //World/-/-/Ambience//Override Color Correction/-/Shadows||阴影
+    //World/-/-/Ambience//Override Color Correction/-/Saturation||饱和度
+    //World/-/-/Ambience//Override Color Correction/-/Vibrance||自然饱和度
+    //World/-/-/Ambience//Override Color Correction/-/Temperature||色温
+    //World/-/-/Ambience//Override Color Correction/-/Tint||色调
+    //World/-/-/Ambience//Override Depth of Field||自定义景深
+    //World/-/-/Ambience//Override Depth of Field/-/Distance||对焦距离
+    //World/-/-/Ambience//Override Depth of Field/-/Falloff||衰减
+    //World/-/-/Ambience//Particles Color||粒子颜色
+    //World/-/-/Ambience//Particles Color//Explosion||爆炸
+    //World/-/-/Ambience//Particles Color//Fire||火焰
+    //World/-/-/Ambience//Particles Color//Muzzle Flash||枪口火光
+    //World/-/-/Ambience//Particles Color//Smoke||烟雾
+    //World/-/-/Ambience//Apply on Main Menu||在主菜单中应用
+    //World/-/-/Extra||增强
+    //World/-/-/Extra//Radar||雷达
+    //World/-/-/Extra//Visualize Aimbot||自瞄可视化
+    //World/-/-/Extra//Show Spread||显示散布范围
+    //World/-/-/Extra//Show Spread/-/Follow Recoil||跟随后坐力
+    //World/-/-/Extra//Sniper Crosshair||狙击枪准星
+    //World/-/-/Extra//Effect Removal||移除效果
+    //World/-/-/Extra//Effect Removal//Flash||闪光致盲
+    //World/-/-/Extra//Effect Removal//Smoke||烟雾
+    //World/-/-/Extra//Effect Removal//Recoil||后坐力
+    //World/-/-/Extra//Effect Removal//Landing Bob||落地晃动
+    //World/-/-/Extra//Effect Removal//Team ID||队伍标识
+    //World/-/-/Extra//Effect Removal//Legs||腿部
+    //World/-/-/Extra//Effect Removal//Sky||天空
+    //Inventory||库存
+    //Inventory/-/-/Name||名称
+    //Inventory/-/-/Seed||图案模板
+    //Inventory/-/-/Wear||磨损度
+    //Inventory/-/-/StatTrak||StatTrak 计数器
+    //Inventory/-/-/Colors||颜色
+    //Inventory/-/-/Extra Colors||附加颜色
+    //Inventory/-/-/Style||样式
+    //Inventory/-/-/Growth||成长度
+    //Inventory/-/-/Spawn Pet||生成宠物
+    //Inventory/-/-/Idle Behavior||待机动作
+    //Inventory/-/-/Follow Distance||跟随距离
+    //Inventory/-/-/Walk Speed||行走速度
+    //Inventory/-/Sticker||印花
+    //Inventory/-/Sticker//Wear||磨损度
+    //Inventory/-/Sticker//Seed||图案模板
+    //Inventory/-/-/-/Name||名称
+    //Inventory/-/-/-/Seed||图案模板
+    //Inventory/-/-/-/Wear||磨损度
+    //Inventory/-/-/-/StatTrak||StatTrak 计数器
+    //Inventory/-/-/-/Colors||颜色
+    //Inventory/-/-/-/Extra Colors||附加颜色
+    //Inventory/-/-/-/Style||样式
+    //Inventory/-/-/-/Growth||成长度
+    //Inventory/-/-/-/Spawn Pet||生成宠物
+    //Inventory/-/-/-/Idle Behavior||待机动作
+    //Inventory/-/-/-/Follow Distance||跟随距离
+    //Inventory/-/-/-/Walk Speed||行走速度
+    //Inventory/-/-/Sticker||印花
+    //Inventory/-/-/Sticker//Wear||磨损度
+    //Inventory/-/-/Sticker//Seed||图案模板
+    //Miscellaneous||杂项
+    //Miscellaneous/-/-/Features||功能
+    //Miscellaneous/-/-/Features//Secure Mode||安全模式
+    //Miscellaneous/-/-/Features//Chat Spam||聊天刷屏
+    //Miscellaneous/-/-/Features//Auto Accept Match||自动接受比赛
+    //Miscellaneous/-/-/Features//Auto Buy||自动购买
+    //Miscellaneous/-/-/Features//Auto Buy/-/Primary||主武器
+    //Miscellaneous/-/-/Features//Auto Buy/-/Secondary||副武器
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility||装备与道具
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//Kevlar||防弹衣
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//Kevlar + Helmet||防弹衣和头盔
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//Smoke Grenade||烟雾弹
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//HE Grenade||高爆手雷
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//Molotov / Incendiary||燃烧瓶 / 燃烧弹
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//Taser||电击枪
+    //Miscellaneous/-/-/Features//Auto Buy/-/Utility//Defuser||拆弹器
+    //Miscellaneous/-/-/Features//Quick Plant||快速下包
+    //Miscellaneous/-/-/Features//Unlock Spectator||解锁观战
+    //Miscellaneous/-/-/Features//Unlock Spectator//Enemies||观战敌人
+    //Miscellaneous/-/-/Features//Unlock Spectator//Free Cam||自由视角
+    //Miscellaneous/-/-/Features//Straight Throw||直线投掷
+    //Miscellaneous/-/-/Features//Anti-OBS||防止 OBS 捕获
+    //Miscellaneous/-/-/UI||界面
+    //Miscellaneous/-/-/UI//Watermark||水印
+    //Miscellaneous/-/-/UI//Watermark Elements||水印内容
+    //Miscellaneous/-/-/UI//Watermark Elements//Username||用户名
+    //Miscellaneous/-/-/UI//Watermark Elements//FPS||帧率
+    //Miscellaneous/-/-/UI//Watermark Elements//Velocity||移动速度
+    //Miscellaneous/-/-/UI//Watermark Elements//Valve Server||Valve 官方服务器
+    //Miscellaneous/-/-/UI//Watermark Elements//Cooldown||冷却时间
+    //Miscellaneous/-/-/UI//Preserve killfeed||保留击杀信息
+    //Miscellaneous/-/-/UI//Show Spectators||显示观战者
+    //Miscellaneous/-/-/UI//Show Binds||显示快捷键
+    //Miscellaneous/-/-/UI//Logs||日志
+    //Miscellaneous/-/-/UI//Logs//Console||控制台
+    //Miscellaneous/-/-/UI//Logs//Purchases||购买记录
+    //Miscellaneous/-/-/UI//Logs//Damage||伤害
+    //Miscellaneous/-/-/Movement||移动
+    //Miscellaneous/-/-/Movement//Auto Jump||自动跳跃
+    //Miscellaneous/-/-/Movement//Auto Strafe||自动空中加速
+    //Miscellaneous/-/-/Movement//Auto Strafe/-/Speed Boost||速度提升
+    //Miscellaneous/-/-/Movement//Auto Strafe/-/Air Turn Speed||空中转向速度
+    //Miscellaneous/-/-/Movement//Auto Strafe/-/Avoid Walls||避开墙壁
+    //Miscellaneous/-/-/Movement//Auto Strafe/-/Distance||避墙距离
+    //Miscellaneous/-/-/Movement//Auto Strafe/-/Angle Limit||角度限制
+    //Miscellaneous/-/-/Movement//Jump Bug||落地跳
+    //Miscellaneous/-/-/Movement//Slow Walk||慢走
+    //Miscellaneous/-/-/Movement//Slow Walk/-/Slow Walk Speed||慢走速度
+    //Miscellaneous/-/-/Movement//Fast Ladder||快速爬梯
+    //Miscellaneous/-/-/Movement//Quick Stop||急停
+    //Miscellaneous/-/-/Movement//Slide Walk||滑步
+    //Miscellaneous/-/-/Movement//Edge Jump||边缘跳
+    //Miscellaneous/-/-/Menu||菜单
+    //Miscellaneous/-/-/Menu//Theme||主题
+    //Miscellaneous/-/-/Menu//Theme/-/Accent Color||强调色
+    //Miscellaneous/-/-/Menu//Theme/-/UI Opacity||界面不透明度
+    //Miscellaneous/-/-/Menu//Theme/-/Show UI Hints||显示界面提示
+    //Miscellaneous/-/-/Menu//DPI Scale||DPI 缩放
+    //Miscellaneous/-/-/Menu//Menu Key||菜单热键
+    //Miscellaneous/-/-/Menu//Console Key||控制台热键
+    //Lua Scripts||Lua 脚本
+    //Lua Scripts/-/-/Local||本地脚本
+    //Lua Scripts/-/-/Local/-/Create||新建脚本
+    //Lua Scripts/-/-/Security||安全设置
+    //Lua Scripts/-/-/Security//Allow scripts to edit lua files||允许脚本编辑 Lua 文件
+    //Lua Scripts/-/-/Security//Allow scripts to edit cfg files||允许脚本编辑 CFG 文件
+    //Lua Scripts/-/-/Security//Allow internet connections||允许连接互联网
+    //Lua Scripts/-/-/Security//Allow game scripting||允许执行游戏脚本
+    //Lua Scripts/-/-/Security//Allow insecure FFI||允许使用不安全的 FFI
+    //Lua Scripts/-/-/Security//Save Lua Permissions||保存 Lua 权限
+    //Lua Scripts/-/-/Other||其他
+    //Lua Scripts/-/-/Other//Load With Configurations||随配置加载
+
 ]=]
 
 local function splitPath(path)
