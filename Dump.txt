@@ -1,0 +1,600 @@
+//Configurations
+//Configurations//Local
+//Configurations//Local/-/Create
+//Legitbot
+//Legitbot//Weapon
+//Legitbot/-/-/#
+//Legitbot/-/-/Aiming
+//Legitbot/-/-/Aiming//Enabled
+//Legitbot/-/-/Aiming//Aim Key
+//Legitbot/-/-/Aiming//Always On
+//Legitbot/-/-/Aiming/#
+//Legitbot/-/-/Aiming/#/Smoothing
+//Legitbot/-/-/Aiming/#/Smoothing/-/Curve
+//Legitbot/-/-/Aiming/#/Smoothing Method
+//Legitbot/-/-/Aiming/#/Humanize
+//Legitbot/-/-/Target
+//Legitbot/-/-/Target/#
+//Legitbot/-/-/Target/#/Fov
+//Legitbot/-/-/Target/#/Fov/-/Minimum Fov
+//Legitbot/-/-/Target/#/First Shot Delay
+//Legitbot/-/-/Target/#/Target Switch Delay
+//Legitbot/-/-/Target/#/Non-Sticky Target
+//Legitbot/-/-/Accuracy
+//Legitbot/-/-/Accuracy/#
+//Legitbot/-/-/Accuracy/#/Recoil Control
+//Legitbot/-/-/Accuracy/#/Horizontal Recoil
+//Legitbot/-/-/Accuracy/#/Vertical Recoil
+//Legitbot/-/-/Accuracy/#/Auto Stop
+//Legitbot/-/-/Hitbox
+//Legitbot/-/-/Hitbox/#
+//Legitbot/-/-/Hitbox/#/Minimum Damage
+//Legitbot/-/-/Hitbox/#/Nearest To Crosshair
+//Legitbot/-/-/Hitbox/#/Hitbox Advance Multiplier
+//Legitbot/-/-/Hitbox/#/Visibility
+//Legitbot/-/-/Hitbox/#/Visibility//Auto Wall
+//Legitbot/-/-/Hitbox/#/Visibility//Through Smoke
+//Legitbot/-/-/Hitbox/#/Reaction Time
+//Legitbot/-/-/Extra
+//Legitbot/-/-/Extra/#
+//Legitbot/-/-/Extra/#/Backtrack
+//Legitbot/-/-/Extra//Auto Pistol Interval
+//Triggerbot
+//Triggerbot//Weapon
+//Triggerbot/-/#
+//Triggerbot/-/-/Main
+//Triggerbot/-/-/Main//Enabled
+//Triggerbot/-/-/Main//Trigger Key
+//Triggerbot/-/-/Main//Auto Fire
+//Triggerbot/-/-/Main//Knife Triggerbot
+//Triggerbot/-/-/Accuracy
+//Triggerbot/-/-/Accuracy/#
+//Triggerbot/-/-/Accuracy/#/Hit Chance
+//Triggerbot/-/-/Accuracy/#/Reaction Time
+//Triggerbot/-/-/Accuracy/#/Trigger Delay
+//Triggerbot/-/-/Accuracy/#/Trigger Burst
+//Triggerbot/-/-/Accuracy/#/Anti Spread
+//Triggerbot/-/-/Accuracy/#/Accuracy
+//Triggerbot/-/-/Accuracy/#/Accuracy//Anti-Recoil
+//Triggerbot/-/-/Extra
+//Triggerbot/-/-/Extra/#
+//Triggerbot/-/-/Extra/#/Backtrack
+//Triggerbot/-/-/Hitbox
+//Triggerbot/-/-/Hitbox/#
+//Triggerbot/-/-/Hitbox/#/Minimum Damage
+//Triggerbot/-/-/Hitbox/#/Visibility
+//Triggerbot/-/-/Hitbox/#/Visibility//Auto Wall
+//Triggerbot/-/-/Hitbox/#/Visibility//Through Smoke
+//Ragebot
+//Ragebot//Weapon
+//Ragebot/-/-/Aiming
+//Ragebot/-/-/Aiming//Enabled
+//Ragebot/-/-/Aiming//Fov
+//Ragebot/-/-/Aiming//Silent Aim
+//Ragebot/-/-/Aiming//Refine Shot
+//Ragebot/-/-/Aiming//Target Selection
+//Ragebot/-/-/Aiming//Backtrack
+//Ragebot/-/-/Aiming//Extrapolation
+//Ragebot/-/-/Aiming//Extrapolation/-/Amount
+//Ragebot/-/-/Aiming//Anti-Spread
+//Ragebot/-/-/Aiming//Anti-Recoil
+//Ragebot/-/-/Aiming//Double-Tap
+//Ragebot/-/-/Aiming//Delay Shot
+//Ragebot/-/-/Aiming//Delay Shot/-/More Damage
+//Ragebot/-/-/Aiming//Delay Shot/-/More Accuracy
+//Ragebot/-/-/Aiming//Delay Shot/-/Ticks
+//Ragebot/-/-/Anti-Aim
+//Ragebot/-/-/Anti-Aim//Enabled
+//Ragebot/-/-/Anti-Aim//Pitch
+//Ragebot/-/-/Anti-Aim//Custom Pitch
+//Ragebot/-/-/Anti-Aim//Pitch Jitter Range
+//Ragebot/-/-/Anti-Aim//Yaw
+//Ragebot/-/-/Anti-Aim//Yaw/-/Auto Adjust
+//Ragebot/-/-/Anti-Aim//Yaw/-/Offset
+//Ragebot/-/-/Anti-Aim//Yaw/-/Jitter
+//Ragebot/-/-/Anti-Aim//Yaw/-/Range
+//Ragebot/-/-/Anti-Aim//Yaw/-/Spin
+//Ragebot/-/-/Anti-Aim//Yaw/-/Speed
+//Ragebot/-/-/Anti-Aim//Yaw/-/Anti Backstab
+//Ragebot/-/-/Anti-Aim//Mouse Override
+//Ragebot/-/-/Anti-Aim//Mouse Override/-/Sensitivity
+//Ragebot/-/-/Anti-Aim//Mouse Override/-/Yaw Base
+//Ragebot/-/-/Anti-Aim//Mouse Override/-/Allow Jitter
+//Ragebot/-/-/Anti-Aim//Mouse Override/-/Key
+//Ragebot/-/-/Anti-Aim//Mouse Override//Active Color
+//Ragebot/-/-/Anti-Aim//Mouse Override//Deadzone Color
+//Ragebot/-/-/Anti-Aim//Suppress Breathing
+//Ragebot/-/-/Anti-Aim//Silent Actions
+//Ragebot/-/-/Target
+//Ragebot/-/-/Target/#
+//Ragebot/-/-/Target/#/Hitboxes
+//Ragebot/-/-/Target/#/Hitboxes//Head
+//Ragebot/-/-/Target/#/Hitboxes//Chest
+//Ragebot/-/-/Target/#/Hitboxes//Stomach
+//Ragebot/-/-/Target/#/Hitboxes//Arms
+//Ragebot/-/-/Target/#/Hitboxes//Legs
+//Ragebot/-/-/Target/#/Hitboxes//Feet
+//Ragebot/-/-/Target/#/Multipoint
+//Ragebot/-/-/Target/#/Multipoint//Head
+//Ragebot/-/-/Target/#/Multipoint//Chest
+//Ragebot/-/-/Target/#/Multipoint//Stomach
+//Ragebot/-/-/Target/#/Multipoint//Arms
+//Ragebot/-/-/Target/#/Multipoint//Legs
+//Ragebot/-/-/Target/#/Multipoint//Feet
+//Ragebot/-/-/Target/#/Minimum Damage
+//Ragebot/-/-/Target/#/Auto Wall
+//Ragebot/-/-/Accuracy
+//Ragebot/-/-/Accuracy/#
+//Ragebot/-/-/Accuracy/#/Hit Chance
+//Ragebot/-/-/Accuracy/#/Force Shot
+//Ragebot/-/-/Accuracy/#/Force Shot/-/Threshold
+//Ragebot/-/-/Accuracy/#/Auto Stop
+//Ragebot/-/-/Accuracy/#/Auto Stop/-/In Air
+//Ragebot/-/-/Accuracy/#/Auto Stop/-/On Landing
+//Ragebot/-/-/Accuracy/#/Auto Stop/-/Between Shots
+//Ragebot/-/-/Accuracy/#/Auto Stop/-/Slow Walk
+//Ragebot/-/-/Accuracy/#/Auto Stop/-/Early
+//Ragebot/-/-/Accuracy/#/Auto Scope
+//Ragebot/-/-/Accuracy/#/Auto Scope/-/Unscope
+//Ragebot/-/-/Accuracy/#/Auto Fire
+//Ragebot/-/-/Accuracy/#/Auto Fire//Auto Pistol
+//Ragebot/-/-/Accuracy/#/Auto Fire//Auto Revolver
+//Ragebot/-/-/Assist
+//Ragebot/-/-/Assist//Auto Peek
+//Ragebot/-/-/Assist//Auto Peek/-/Retreat
+//Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Shot
+//Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Key Release
+//Ragebot/-/-/Assist//Auto Peek/-/Retreat//On Grenade Throw
+//Ragebot/-/-/Assist//Auto Peek/-/Jump
+//Ragebot/-/-/Assist//Auto Peek/-/Distance
+//Ragebot/-/-/Assist//Auto Peek/-/Allow Movement
+//Ragebot/-/-/Assist//Auto Peek/-/Key
+//Ragebot/-/-/Assist//Auto Peek/-/Show indicator
+//Ragebot/-/-/Assist//Auto Peek/-/Type
+//Ragebot/-/-/Assist//Auto Peek/-/Maintain Origin
+//Ragebot/-/-/Assist//Auto Peek//Active Color
+//Ragebot/-/-/Assist//Auto Peek//Inactive Color
+//Ragebot/-/-/Assist//Duck Peek Assist
+//Ragebot/-/-/Assist//Knifebot
+//Visuals
+//Visuals//Team
+//Visuals//Team//Players
+//Visuals//Team//Players//Overlay
+//Visuals//Team//Players//Overlay//Box
+//Visuals//Team//Players//Overlay//Box//Style
+//Visuals//Team//Players//Overlay//Box//Precision
+//Visuals//Team//Players//Overlay//Box//Color
+//Visuals//Team//Players//Overlay//Name
+//Visuals//Team//Players//Overlay//Name//Color
+//Visuals//Team//Players//Overlay//Ammo
+//Visuals//Team//Players//Overlay//Ammo//Ammo Full Color
+//Visuals//Team//Players//Overlay//Ammo//Ammo Empty Color
+//Visuals//Team//Players//Overlay//Ammo//Glow
+//Visuals//Team//Players//Overlay//Shot Timer
+//Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Full Color
+//Visuals//Team//Players//Overlay//Shot Timer//Shot Timer Empty Color
+//Visuals//Team//Players//Overlay//Shot Timer//Glow
+//Visuals//Team//Players//Overlay//Health
+//Visuals//Team//Players//Overlay//Health//Health Bar
+//Visuals//Team//Players//Overlay//Health//Health Bar//Health Max Color
+//Visuals//Team//Players//Overlay//Health//Health Bar//Health Low Color
+//Visuals//Team//Players//Overlay//Health//Health Number
+//Visuals//Team//Players//Overlay//Health//Glow
+//Visuals//Team//Players//Overlay//Skeleton
+//Visuals//Team//Players//Overlay//Skeleton//Color
+//Visuals//Team//Players//Overlay//Armor
+//Visuals//Team//Players//Overlay//Armor//Color
+//Visuals//Team//Players//Overlay//Money
+//Visuals//Team//Players//Overlay//Money//Color
+//Visuals//Team//Players//Overlay//Ping
+//Visuals//Team//Players//Overlay//Ping//Color
+//Visuals//Team//Players//Overlay//Flags
+//Visuals//Team//Players//Overlay//Flags//Defusing
+//Visuals//Team//Players//Overlay//Flags//Planting
+//Visuals//Team//Players//Overlay//Flags//Scoped
+//Visuals//Team//Players//Overlay//Flags//Reloading
+//Visuals//Team//Players//Overlay//Flags//Pin Pulled
+//Visuals//Team//Players//Overlay//Flags//Flashed
+//Visuals//Team//Players//Overlay//Flags//Has Defuser
+//Visuals//Team//Players//Overlay//Flags//Has C4
+//Visuals//Team//Players//Overlay//Flags//Sim Priority
+//Visuals//Team//Players//Overlay//Weapon
+//Visuals//Team//Players//Overlay//Weapon//Style
+//Visuals//Team//Players//Overlay//Weapon//Filter
+//Visuals//Team//Players//Overlay//Weapon//Filter//Active
+//Visuals//Team//Players//Overlay//Weapon//Filter//Inventory
+//Visuals//Team//Players//Overlay//Weapon//Filter//Nades
+//Visuals//Team//Players//Overlay//Weapon//Color
+//Visuals//Team//Players//Overlay//Weapon//Important Color
+//Visuals//Team//Players//Overlay//Barrel
+//Visuals//Team//Players//Overlay//Barrel//Start
+//Visuals//Team//Players//Overlay//Barrel//End
+//Visuals//Team//Players//Chams
+//Visuals//Team//Players//Chams//Model Visible
+//Visuals//Team//Players//Chams//Model Occluded
+//Visuals//Team//Players//Chams//Attachment Visible
+//Visuals//Team//Players//Chams//Attachment Occluded
+//Visuals//Team//Players//Chams//Ragdoll Visible
+//Visuals//Team//Players//Chams//Ragdoll Occluded
+//Visuals//Team//Players//Chams//Glow
+//Visuals//Enemy
+//Visuals//Enemy//Players
+//Visuals//Enemy//Players//Overlay
+//Visuals//Enemy//Players//Overlay//Box
+//Visuals//Enemy//Players//Overlay//Box//Style
+//Visuals//Enemy//Players//Overlay//Box//Precision
+//Visuals//Enemy//Players//Overlay//Box//Color
+//Visuals//Enemy//Players//Overlay//Name
+//Visuals//Enemy//Players//Overlay//Name//Color
+//Visuals//Enemy//Players//Overlay//Ammo
+//Visuals//Enemy//Players//Overlay//Ammo//Ammo Full Color
+//Visuals//Enemy//Players//Overlay//Ammo//Ammo Empty Color
+//Visuals//Enemy//Players//Overlay//Ammo//Glow
+//Visuals//Enemy//Players//Overlay//Shot Timer
+//Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Full Color
+//Visuals//Enemy//Players//Overlay//Shot Timer//Shot Timer Empty Color
+//Visuals//Enemy//Players//Overlay//Shot Timer//Glow
+//Visuals//Enemy//Players//Overlay//Health
+//Visuals//Enemy//Players//Overlay//Health//Health Bar
+//Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Max Color
+//Visuals//Enemy//Players//Overlay//Health//Health Bar//Health Low Color
+//Visuals//Enemy//Players//Overlay//Health//Health Number
+//Visuals//Enemy//Players//Overlay//Health//Glow
+//Visuals//Enemy//Players//Overlay//Skeleton
+//Visuals//Enemy//Players//Overlay//Skeleton//Color
+//Visuals//Enemy//Players//Overlay//Armor
+//Visuals//Enemy//Players//Overlay//Armor//Color
+//Visuals//Enemy//Players//Overlay//Money
+//Visuals//Enemy//Players//Overlay//Money//Color
+//Visuals//Enemy//Players//Overlay//Ping
+//Visuals//Enemy//Players//Overlay//Ping//Color
+//Visuals//Enemy//Players//Overlay//Flags
+//Visuals//Enemy//Players//Overlay//Flags//Defusing
+//Visuals//Enemy//Players//Overlay//Flags//Planting
+//Visuals//Enemy//Players//Overlay//Flags//Scoped
+//Visuals//Enemy//Players//Overlay//Flags//Reloading
+//Visuals//Enemy//Players//Overlay//Flags//Pin Pulled
+//Visuals//Enemy//Players//Overlay//Flags//Flashed
+//Visuals//Enemy//Players//Overlay//Flags//Has Defuser
+//Visuals//Enemy//Players//Overlay//Flags//Has C4
+//Visuals//Enemy//Players//Overlay//Flags//Sim Priority
+//Visuals//Enemy//Players//Overlay//Weapon
+//Visuals//Enemy//Players//Overlay//Weapon//Style
+//Visuals//Enemy//Players//Overlay//Weapon//Filter
+//Visuals//Enemy//Players//Overlay//Weapon//Filter//Active
+//Visuals//Enemy//Players//Overlay//Weapon//Filter//Inventory
+//Visuals//Enemy//Players//Overlay//Weapon//Filter//Nades
+//Visuals//Enemy//Players//Overlay//Weapon//Color
+//Visuals//Enemy//Players//Overlay//Weapon//Important Color
+//Visuals//Enemy//Players//Overlay//Barrel
+//Visuals//Enemy//Players//Overlay//Barrel//Start
+//Visuals//Enemy//Players//Overlay//Barrel//End
+//Visuals//Enemy//Players//Chams
+//Visuals//Enemy//Players//Chams//Model Visible
+//Visuals//Enemy//Players//Chams//Model Occluded
+//Visuals//Enemy//Players//Chams//Attachment Visible
+//Visuals//Enemy//Players//Chams//Attachment Occluded
+//Visuals//Enemy//Players//Chams//Ragdoll Visible
+//Visuals//Enemy//Players//Chams//Ragdoll Occluded
+//Visuals//Enemy//Players//Chams//Backtrack Visible
+//Visuals//Enemy//Players//Chams//Backtrack Occluded
+//Visuals//Enemy//Players//Chams//Shot Visible
+//Visuals//Enemy//Players//Chams//Shot Occluded
+//Visuals//Enemy//Players//Chams//Glow
+//Visuals//Local
+//Visuals//Local//Players
+//Visuals//Local//Players//Overlay
+//Visuals//Local//Players//Overlay//Box
+//Visuals//Local//Players//Overlay//Box//Style
+//Visuals//Local//Players//Overlay//Box//Precision
+//Visuals//Local//Players//Overlay//Box//Color
+//Visuals//Local//Players//Overlay//Name
+//Visuals//Local//Players//Overlay//Name//Color
+//Visuals//Local//Players//Overlay//Ammo
+//Visuals//Local//Players//Overlay//Ammo//Ammo Full Color
+//Visuals//Local//Players//Overlay//Ammo//Ammo Empty Color
+//Visuals//Local//Players//Overlay//Ammo//Glow
+//Visuals//Local//Players//Overlay//Shot Timer
+//Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Full Color
+//Visuals//Local//Players//Overlay//Shot Timer//Shot Timer Empty Color
+//Visuals//Local//Players//Overlay//Shot Timer//Glow
+//Visuals//Local//Players//Overlay//Health
+//Visuals//Local//Players//Overlay//Health//Health Bar
+//Visuals//Local//Players//Overlay//Health//Health Bar//Health Max Color
+//Visuals//Local//Players//Overlay//Health//Health Bar//Health Low Color
+//Visuals//Local//Players//Overlay//Health//Health Number
+//Visuals//Local//Players//Overlay//Health//Glow
+//Visuals//Local//Players//Overlay//Skeleton
+//Visuals//Local//Players//Overlay//Skeleton//Color
+//Visuals//Local//Players//Overlay//Armor
+//Visuals//Local//Players//Overlay//Armor//Color
+//Visuals//Local//Players//Overlay//Money
+//Visuals//Local//Players//Overlay//Money//Color
+//Visuals//Local//Players//Overlay//Ping
+//Visuals//Local//Players//Overlay//Ping//Color
+//Visuals//Local//Players//Overlay//Flags
+//Visuals//Local//Players//Overlay//Flags//Defusing
+//Visuals//Local//Players//Overlay//Flags//Planting
+//Visuals//Local//Players//Overlay//Flags//Scoped
+//Visuals//Local//Players//Overlay//Flags//Reloading
+//Visuals//Local//Players//Overlay//Flags//Pin Pulled
+//Visuals//Local//Players//Overlay//Flags//Flashed
+//Visuals//Local//Players//Overlay//Flags//Has Defuser
+//Visuals//Local//Players//Overlay//Flags//Has C4
+//Visuals//Local//Players//Overlay//Flags//Sim Priority
+//Visuals//Local//Players//Overlay//Weapon
+//Visuals//Local//Players//Overlay//Weapon//Style
+//Visuals//Local//Players//Overlay//Weapon//Filter
+//Visuals//Local//Players//Overlay//Weapon//Filter//Active
+//Visuals//Local//Players//Overlay//Weapon//Filter//Inventory
+//Visuals//Local//Players//Overlay//Weapon//Filter//Nades
+//Visuals//Local//Players//Overlay//Weapon//Color
+//Visuals//Local//Players//Overlay//Weapon//Important Color
+//Visuals//Local//Players//Overlay//Barrel
+//Visuals//Local//Players//Overlay//Barrel//Start
+//Visuals//Local//Players//Overlay//Barrel//End
+//Visuals//Local//Players//Chams
+//Visuals//Local//Players//Chams//Model Visible
+//Visuals//Local//Players//Chams//Model Occluded
+//Visuals//Local//Players//Chams//Attachment Visible
+//Visuals//Local//Players//Chams//Attachment Occluded
+//Visuals//Local//Players//Chams//Weapon Visible
+//Visuals//Local//Players//Chams//Weapon Occluded
+//Visuals//Local//Players//Chams//Arms Visible
+//Visuals//Local//Players//Chams//Arms Occluded
+//Visuals//Weapon
+//Visuals//Weapon//Weapons
+//Visuals//Weapon//Weapons//Overlay
+//Visuals//Weapon//Weapons//Overlay//Box
+//Visuals//Weapon//Weapons//Overlay//Box//Style
+//Visuals//Weapon//Weapons//Overlay//Box//Precision
+//Visuals//Weapon//Weapons//Overlay//Box//Color
+//Visuals//Weapon//Weapons//Overlay//Name
+//Visuals//Weapon//Weapons//Overlay//Name//Style
+//Visuals//Weapon//Weapons//Overlay//Name//Color
+//Visuals//Weapon//Weapons//Overlay//Nades
+//Visuals//Weapon//Weapons//Overlay//Nades//Name
+//Visuals//Weapon//Weapons//Overlay//Nades//Icon
+//Visuals//Weapon//Weapons//Overlay//Nades//Detonate Timer
+//Visuals//Weapon//Weapons//Overlay//Ammo
+//Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Full Color
+//Visuals//Weapon//Weapons//Overlay//Ammo//Ammo Empty Color
+//Visuals//Weapon//Weapons//Overlay//Ammo//Glow
+//Visuals//Weapon//Weapons//Overlay//C4 Timer
+//Visuals//Weapon//Weapons//Overlay//Defuser
+//Visuals//Weapon//Weapons//Chams
+//Visuals//Weapon//Weapons//Chams//ESP
+//Visuals//Weapon//Weapons//Chams//ESP//Box
+//Visuals//Weapon//Weapons//Chams//ESP//Ammo
+//Visuals//Weapon//Weapons//Chams//ESP//Name
+//Visuals//Weapon//Weapons//Chams//ESP//Nades
+//Visuals//Weapon//Weapons//Chams//ESP//C4 Timer
+//Visuals//Weapon//Weapons//Chams//ESP//Defuser
+//Visuals//Weapon//Weapons//Chams//Chams Visible
+//Visuals//Weapon//Weapons//Chams//Chams Occluded
+//Visuals//Weapon//Weapons//Chams//Glow
+//World
+//World/-/-/Camera
+//World/-/-/Camera//Third Person
+//World/-/-/Camera//Third Person/-/Distance
+//World/-/-/Camera//Third Person/-/Remove Local Team ID
+//World/-/-/Camera//View Override
+//World/-/-/Camera//View Override/-/View FOV
+//World/-/-/Camera//View Override/-/Override Aspect Ratio
+//World/-/-/Camera//View Override/-/Aspect Ratio
+//World/-/-/Camera//Viewmodel Override
+//World/-/-/Camera//Viewmodel Override/-/Viewmodel FOV
+//World/-/-/Camera//Viewmodel Override/-/X
+//World/-/-/Camera//Viewmodel Override/-/Y
+//World/-/-/Camera//Viewmodel Override/-/Z
+//World/-/-/Camera//Viewmodel Override/-/Pitch
+//World/-/-/Camera//Viewmodel Override/-/Yaw
+//World/-/-/Camera//Viewmodel Override/-/Roll
+//World/-/-/Camera//Scope Override
+//World/-/-/Camera//Scope Override/-/Type
+//World/-/-/Camera//Scope Override/-/1x Zoom
+//World/-/-/Camera//Scope Override/-/2x Zoom
+//World/-/-/Camera//Scope Override/-/Show Viewmodel
+//World/-/-/Camera//Scope Override/-/Instant Zoom
+//World/-/-/Camera//Scope Override/-/Show Crosshair
+//World/-/-/Camera//Scope Override/-/Gap
+//World/-/-/Camera//Scope Override/-/Spread Scale
+//World/-/-/Camera//Scope Override/-/Thickness
+//World/-/-/Camera//Scope Override/-/Length
+//World/-/-/Camera//Scope Override/-/Glow
+//World/-/-/Helper
+//World/-/-/Helper//Wallbang Info
+//World/-/-/Helper//Wallbang Info//Damage
+//World/-/-/Helper//Wallbang Info//Circle
+//World/-/-/Helper//Wallbang Info//Crosshair
+//World/-/-/Helper//Out Of View
+//World/-/-/Helper//Out Of View/-/Scale
+//World/-/-/Helper//Out Of View/-/Glow
+//World/-/-/Helper//ESP Animation Options
+//World/-/-/Helper//ESP Animation Options//Fading
+//World/-/-/Helper//ESP Animation Options//Easing
+//World/-/-/Helper//Molotov Radius
+//World/-/-/Helper//Smoke Radius
+//World/-/-/Helper//Grenade Prediction
+//World/-/-/Helper//Grenade Prediction//Local
+//World/-/-/Helper//Grenade Prediction//Friendly
+//World/-/-/Helper//Grenade Prediction//Enemy
+//World/-/-/Helper//Grenade Warning
+//World/-/-/Helper//Bullet Impacts
+//World/-/-/Helper//Bullet Impacts/-/Client Color
+//World/-/-/Helper//Bullet Impacts/-/Server Color
+//World/-/-/Helper//Bullet Impacts/-/Size
+//World/-/-/Helper//Bullet Impacts/-/Duration
+//World/-/-/Helper//Bullet Tracers
+//World/-/-/Helper//Bullet Tracers//Local
+//World/-/-/Helper//Bullet Tracers//Friendly
+//World/-/-/Helper//Bullet Tracers//Enemy
+//World/-/-/Helper//Hit Effect
+//World/-/-/Helper//Hit Effect//Damage
+//World/-/-/Helper//Hit Effect//Marker
+//World/-/-/Helper//Hit Effect//Sound
+//World/-/-/Helper//Kill Effect
+//World/-/-/Helper//Kill Effect/-/Primary Color
+//World/-/-/Helper//Kill Effect/-/Secondary Color
+//World/-/-/Helper//Kill Effect/-/Intensity
+//World/-/-/Helper//Kill Effect/-/Dissolve
+//World/-/-/Helper//Indicators
+//World/-/-/Helper//Indicators//Double-Tap
+//World/-/-/Helper//Indicators//Anti Spread
+//World/-/-/Helper//Indicators//Min Damage
+//World/-/-/Helper//Indicators//Secure Mode
+//World/-/-/Ambience
+//World/-/-/Ambience//Weather
+//World/-/-/Ambience//Weather/-/Color Override
+//World/-/-/Ambience//Weather/-/Intensity
+//World/-/-/Ambience//Weather/-/Glow
+//World/-/-/Ambience//Weather/-/Lightning
+//World/-/-/Ambience//Skybox
+//World/-/-/Ambience//Sky Color
+//World/-/-/Ambience//World Color
+//World/-/-/Ambience//Wall Alpha
+//World/-/-/Ambience//Light Color
+//World/-/-/Ambience//Fog Override
+//World/-/-/Ambience//Fog Override/-/Distance
+//World/-/-/Ambience//Fog Override/-/Exponent
+//World/-/-/Ambience//Override Exposure
+//World/-/-/Ambience//Override Exposure/-/Exposure
+//World/-/-/Ambience//Override Bloom
+//World/-/-/Ambience//Override Bloom/-/Strength
+//World/-/-/Ambience//Override Bloom/-/Sensitivity
+//World/-/-/Ambience//Override Bloom/-/Radius
+//World/-/-/Ambience//Override Bloom/-/Dimming
+//World/-/-/Ambience//Override Color Correction
+//World/-/-/Ambience//Override Color Correction/-/Contrast
+//World/-/-/Ambience//Override Color Correction/-/Highlights
+//World/-/-/Ambience//Override Color Correction/-/Shadows
+//World/-/-/Ambience//Override Color Correction/-/Saturation
+//World/-/-/Ambience//Override Color Correction/-/Vibrance
+//World/-/-/Ambience//Override Color Correction/-/Temperature
+//World/-/-/Ambience//Override Color Correction/-/Tint
+//World/-/-/Ambience//Override Depth of Field
+//World/-/-/Ambience//Override Depth of Field/-/Distance
+//World/-/-/Ambience//Override Depth of Field/-/Falloff
+//World/-/-/Ambience//Particles Color
+//World/-/-/Ambience//Particles Color//Explosion
+//World/-/-/Ambience//Particles Color//Fire
+//World/-/-/Ambience//Particles Color//Muzzle Flash
+//World/-/-/Ambience//Particles Color//Smoke
+//World/-/-/Ambience//Apply on Main Menu
+//World/-/-/Extra
+//World/-/-/Extra//Radar
+//World/-/-/Extra//Visualize Aimbot
+//World/-/-/Extra//Show Spread
+//World/-/-/Extra//Show Spread/-/Follow Recoil
+//World/-/-/Extra//Sniper Crosshair
+//World/-/-/Extra//Effect Removal
+//World/-/-/Extra//Effect Removal//Flash
+//World/-/-/Extra//Effect Removal//Smoke
+//World/-/-/Extra//Effect Removal//Recoil
+//World/-/-/Extra//Effect Removal//Landing Bob
+//World/-/-/Extra//Effect Removal//Team ID
+//World/-/-/Extra//Effect Removal//Legs
+//World/-/-/Extra//Effect Removal//Sky
+//Inventory
+//Inventory/-/-/Name
+//Inventory/-/-/Seed
+//Inventory/-/-/Wear
+//Inventory/-/-/StatTrak
+//Inventory/-/-/Colors
+//Inventory/-/-/Extra Colors
+//Inventory/-/-/Style
+//Inventory/-/-/Growth
+//Inventory/-/-/Spawn Pet
+//Inventory/-/-/Idle Behavior
+//Inventory/-/-/Follow Distance
+//Inventory/-/-/Walk Speed
+//Inventory/-/Sticker
+//Inventory/-/Sticker//Wear
+//Inventory/-/Sticker//Seed
+//Inventory/-/-/-/Name
+//Inventory/-/-/-/Seed
+//Inventory/-/-/-/Wear
+//Inventory/-/-/-/StatTrak
+//Inventory/-/-/-/Colors
+//Inventory/-/-/-/Extra Colors
+//Inventory/-/-/-/Style
+//Inventory/-/-/-/Growth
+//Inventory/-/-/-/Spawn Pet
+//Inventory/-/-/-/Idle Behavior
+//Inventory/-/-/-/Follow Distance
+//Inventory/-/-/-/Walk Speed
+//Inventory/-/-/Sticker
+//Inventory/-/-/Sticker//Wear
+//Inventory/-/-/Sticker//Seed
+//Miscellaneous
+//Miscellaneous/-/-/Features
+//Miscellaneous/-/-/Features//Secure Mode
+//Miscellaneous/-/-/Features//Chat Spam
+//Miscellaneous/-/-/Features//Auto Accept Match
+//Miscellaneous/-/-/Features//Auto Buy
+//Miscellaneous/-/-/Features//Auto Buy/-/Primary
+//Miscellaneous/-/-/Features//Auto Buy/-/Secondary
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//Kevlar
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//Kevlar + Helmet
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//Smoke Grenade
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//HE Grenade
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//Molotov / Incendiary
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//Taser
+//Miscellaneous/-/-/Features//Auto Buy/-/Utility//Defuser
+//Miscellaneous/-/-/Features//Quick Plant
+//Miscellaneous/-/-/Features//Unlock Spectator
+//Miscellaneous/-/-/Features//Unlock Spectator//Enemies
+//Miscellaneous/-/-/Features//Unlock Spectator//Free Cam
+//Miscellaneous/-/-/Features//Straight Throw
+//Miscellaneous/-/-/Features//Anti-OBS
+//Miscellaneous/-/-/UI
+//Miscellaneous/-/-/UI//Watermark
+//Miscellaneous/-/-/UI//Watermark Elements
+//Miscellaneous/-/-/UI//Watermark Elements//Username
+//Miscellaneous/-/-/UI//Watermark Elements//FPS
+//Miscellaneous/-/-/UI//Watermark Elements//Velocity
+//Miscellaneous/-/-/UI//Watermark Elements//Valve Server
+//Miscellaneous/-/-/UI//Watermark Elements//Cooldown
+//Miscellaneous/-/-/UI//Preserve killfeed
+//Miscellaneous/-/-/UI//Show Spectators
+//Miscellaneous/-/-/UI//Show Binds
+//Miscellaneous/-/-/UI//Logs
+//Miscellaneous/-/-/UI//Logs//Console
+//Miscellaneous/-/-/UI//Logs//Purchases
+//Miscellaneous/-/-/UI//Logs//Damage
+//Miscellaneous/-/-/Movement
+//Miscellaneous/-/-/Movement//Auto Jump
+//Miscellaneous/-/-/Movement//Auto Strafe
+//Miscellaneous/-/-/Movement//Auto Strafe/-/Speed Boost
+//Miscellaneous/-/-/Movement//Auto Strafe/-/Air Turn Speed
+//Miscellaneous/-/-/Movement//Auto Strafe/-/Avoid Walls
+//Miscellaneous/-/-/Movement//Auto Strafe/-/Distance
+//Miscellaneous/-/-/Movement//Auto Strafe/-/Angle Limit
+//Miscellaneous/-/-/Movement//Jump Bug
+//Miscellaneous/-/-/Movement//Slow Walk
+//Miscellaneous/-/-/Movement//Slow Walk/-/Slow Walk Speed
+//Miscellaneous/-/-/Movement//Fast Ladder
+//Miscellaneous/-/-/Movement//Quick Stop
+//Miscellaneous/-/-/Movement//Slide Walk
+//Miscellaneous/-/-/Movement//Edge Jump
+//Miscellaneous/-/-/Menu
+//Miscellaneous/-/-/Menu//Theme
+//Miscellaneous/-/-/Menu//Theme/-/Accent Color
+//Miscellaneous/-/-/Menu//Theme/-/UI Opacity
+//Miscellaneous/-/-/Menu//Theme/-/Show UI Hints
+//Miscellaneous/-/-/Menu//DPI Scale
+//Miscellaneous/-/-/Menu//Menu Key
+//Miscellaneous/-/-/Menu//Console Key
+//Lua Scripts
+//Lua Scripts/-/-/Local
+//Lua Scripts/-/-/Local/-/Create
+//Lua Scripts/-/-/Security
+//Lua Scripts/-/-/Security//Allow scripts to edit lua files
+//Lua Scripts/-/-/Security//Allow scripts to edit cfg files
+//Lua Scripts/-/-/Security//Allow internet connections
+//Lua Scripts/-/-/Security//Allow game scripting
+//Lua Scripts/-/-/Security//Allow insecure FFI
+//Lua Scripts/-/-/Security//Save Lua Permissions
+//Lua Scripts/-/-/Other
+//Lua Scripts/-/-/Other//Load With Configurations
